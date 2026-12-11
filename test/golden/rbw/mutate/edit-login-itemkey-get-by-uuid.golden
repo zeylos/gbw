@@ -1,0 +1,12 @@
+-- name --
+mutate/edit-login-itemkey-get-by-uuid
+-- args --
+get
+<id:alice/itemkey-entry@keyed>
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for '<id:alice/itemkey-entry@keyed>': failed to decrypt: failed to decrypt encrypted secret: invalid mac

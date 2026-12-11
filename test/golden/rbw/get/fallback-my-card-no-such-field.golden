@@ -1,0 +1,13 @@
+-- name --
+get/fallback-my-card-no-such-field
+-- args --
+get
+my-card
+--field
+no-such-field
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

@@ -1,0 +1,13 @@
+-- name --
+get/login-field-username-none
+-- args --
+get
+nouser
+--field
+username
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

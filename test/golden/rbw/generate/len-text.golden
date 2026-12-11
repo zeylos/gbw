@@ -1,0 +1,14 @@
+-- name --
+generate/len-text
+-- args --
+generate
+abc
+-- account --
+alice
+-- exit --
+2
+-- stdout --
+-- stderr --
+error: invalid value 'abc' for '<LEN>': invalid digit found in string
+
+For more information, try '--help'.

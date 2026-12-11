@@ -1,0 +1,12 @@
+-- name --
+mutate/generate-named-locked-get
+-- args --
+get
+gen-locked
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+<generated:gen8>
+-- stderr --

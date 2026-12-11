@@ -1,0 +1,13 @@
+-- name --
+list/fields-uris
+-- args --
+list
+--fields
+uris
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw list: unknown field uris

@@ -1,0 +1,12 @@
+-- name --
+get/uuid-named-entry-simple
+-- args --
+get
+5f2d8e1a3b4c4d6e8f701a2b3c4d5e6f
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for '5f2d8e1a3b4c4d6e8f701a2b3c4d5e6f': no entry found

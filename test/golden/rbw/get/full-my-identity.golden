@@ -1,0 +1,26 @@
+-- name --
+get/full-my-identity
+-- args --
+get
+my-identity
+--full
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+Ms Alice Q Example
+Address: 1 Test Street
+Address: Floor 2
+Address: Room 3
+City: Testville
+State: TS
+Postcode: 12345
+Country: FR
+Phone: +33 1 23 45 67 89
+Email: alice.identity@example.com
+SSN: 078-05-1120
+License: D9876543
+Passport: X1234567
+Username: alice-id
+-- stderr --

@@ -1,0 +1,12 @@
+-- name --
+get/uri-hostport-other-port
+-- args --
+get
+https://hostport.example.org:9090/
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'https://hostport.example.org:9090/': no entry found

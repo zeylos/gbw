@@ -1,0 +1,19 @@
+-- name --
+get/reprompt-wrong3
+-- args --
+get
+reprompt-entry
+-- account --
+alice
+-- pinentry --
+wrong3
+-- dialogue --
+GETPIN title="rbw" prompt="Master Password" desc="Accessing this entry requires the master password" error="" reply=pin
+GETPIN title="rbw" prompt="Master Password" desc="Accessing this entry requires the master password" error="Password is incorrect. Try again. (attempt 2/3)" reply=pin
+GETPIN title="rbw" prompt="Master Password" desc="Accessing this entry requires the master password" error="Password is incorrect. Try again. (attempt 3/3)" reply=pin
+-- exit --
+0
+-- stdout --
+-- stderr --
+WARN: failed to decrypt password: failed to decrypt: failed to unlock database: Password is incorrect. Try again.
+entry for 'reprompt-entry' had no password

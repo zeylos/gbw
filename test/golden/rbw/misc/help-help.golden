@@ -1,0 +1,19 @@
+-- name --
+misc/help-help
+-- args --
+help
+help
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+0
+-- stdout --
+Print this message or the help of the given subcommand(s)
+
+Usage: rbw help [COMMAND]...
+
+Arguments:
+  [COMMAND]...  Print help for the subcommand(s)
+-- stderr --

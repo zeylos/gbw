@@ -1,0 +1,14 @@
+-- name --
+generate/default-locked
+-- args --
+generate
+16
+-- account --
+alice
+-- setup --
+locked
+-- exit --
+0
+-- stdout --
+<generated:all:16>
+-- stderr --

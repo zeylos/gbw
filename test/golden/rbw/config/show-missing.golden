@@ -1,0 +1,14 @@
+-- name --
+config/show-missing
+-- args --
+config
+show
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw config show: failed to load config from <tmp>/config/rbw/config.json: No such file or directory (os error 2)

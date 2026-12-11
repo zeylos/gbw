@@ -1,0 +1,14 @@
+-- name --
+get/folder-missing
+-- args --
+get
+github
+--folder
+nope
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'github': no entry found

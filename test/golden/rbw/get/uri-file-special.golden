@@ -1,0 +1,12 @@
+-- name --
+get/uri-file-special
+-- args --
+get
+file:///etc/passwd
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'file:///etc/passwd': no entry found

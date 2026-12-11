@@ -1,0 +1,18 @@
+-- name --
+search/fields-folder
+-- args --
+search
+github
+--fields
+folder
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+
+
+personal
+work
+work
+-- stderr --

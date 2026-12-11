@@ -1,0 +1,13 @@
+-- name --
+mutate/edit-note-get
+-- args --
+get
+my-note
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+new note content
+second note line
+-- stderr --

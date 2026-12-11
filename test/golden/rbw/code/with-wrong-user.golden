@@ -1,0 +1,13 @@
+-- name --
+code/with-wrong-user
+-- args --
+code
+totp-bare
+nobody
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw code: couldn't find entry for 'nobody@totp-bare': no entry found

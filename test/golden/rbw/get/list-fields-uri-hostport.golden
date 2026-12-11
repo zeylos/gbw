@@ -1,0 +1,15 @@
+-- name --
+get/list-fields-uri-hostport
+-- args --
+get
+uri-hostport
+--list-fields
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+username
+uris
+password
+-- stderr --

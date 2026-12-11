@@ -1,0 +1,16 @@
+-- name --
+config/unset-identity-url
+-- args --
+config
+unset
+identity_url
+-- account --
+alice
+-- setup --
+configured
+-- prep --
+config set identity_url value-identity-url
+-- exit --
+0
+-- stdout --
+-- stderr --

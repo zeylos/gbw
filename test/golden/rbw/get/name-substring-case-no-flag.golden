@@ -1,0 +1,12 @@
+-- name --
+get/name-substring-case-no-flag
+-- args --
+get
+mixed
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'mixed': no entry found

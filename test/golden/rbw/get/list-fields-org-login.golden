@@ -1,0 +1,16 @@
+-- name --
+get/list-fields-org-login
+-- args --
+get
+org-login
+--list-fields
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+username
+uris
+password
+notes
+-- stderr --

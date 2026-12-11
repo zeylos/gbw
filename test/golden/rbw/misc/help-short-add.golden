@@ -1,0 +1,25 @@
+-- name --
+misc/help-short-add
+-- args --
+add
+-h
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+0
+-- stdout --
+Add a new password to the database
+
+Usage: rbw add [OPTIONS] <NAME> [USER]
+
+Arguments:
+  <NAME>  Name of the password entry
+  [USER]  Username for the password entry
+
+Options:
+      --uri <URI>        URI for the password entry
+      --folder <FOLDER>  Folder for the password entry
+  -h, --help             Print help (see more with '--help')
+-- stderr --

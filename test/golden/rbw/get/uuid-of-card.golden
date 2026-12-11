@@ -1,0 +1,12 @@
+-- name --
+get/uuid-of-card
+-- args --
+get
+<id:alice/personal/my-card>
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+4111111111111111
+-- stderr --

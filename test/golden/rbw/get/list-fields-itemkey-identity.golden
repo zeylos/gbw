@@ -1,0 +1,16 @@
+-- name --
+get/list-fields-itemkey-identity
+-- args --
+get
+itemkey-identity
+--list-fields
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+name
+email
+city
+notes
+-- stderr --

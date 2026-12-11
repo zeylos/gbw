@@ -1,0 +1,16 @@
+-- name --
+history/missing-arg
+-- args --
+history
+-- account --
+alice
+-- exit --
+2
+-- stdout --
+-- stderr --
+error: the following required arguments were not provided:
+  <NEEDLE>
+
+Usage: rbw history <NEEDLE> [USER]
+
+For more information, try '--help'.

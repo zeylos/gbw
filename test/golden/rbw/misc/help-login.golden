@@ -1,0 +1,19 @@
+-- name --
+misc/help-login
+-- args --
+login
+--help
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+0
+-- stdout --
+Log in to the Bitwarden server
+
+Usage: rbw login
+
+Options:
+  -h, --help  Print help
+-- stderr --

@@ -1,0 +1,12 @@
+-- name --
+mutate/edit-login-itemkey-get-other
+-- args --
+get
+gitlab
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'gitlab': failed to decrypt: failed to decrypt encrypted secret: invalid mac

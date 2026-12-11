@@ -1,0 +1,17 @@
+-- name --
+auth/2fa-unlock-configured-cancel
+-- args --
+unlock
+-- account --
+dave
+-- setup --
+configured
+-- pinentry --
+cancel
+-- dialogue --
+GETPIN title="rbw" prompt="Master Password" desc="Log in to 127.0.0.1" error="" reply=cancel
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw unlock: failed to read password from pinentry: pinentry cancelled

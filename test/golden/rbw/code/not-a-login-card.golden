@@ -1,0 +1,12 @@
+-- name --
+code/not-a-login-card
+-- args --
+code
+my-card
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw code: not a login entry

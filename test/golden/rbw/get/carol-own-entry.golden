@@ -1,0 +1,12 @@
+-- name --
+get/carol-own-entry
+-- args --
+get
+carol-login
+-- account --
+carol
+-- exit --
+0
+-- stdout --
+pw-carol
+-- stderr --

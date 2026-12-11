@@ -1,0 +1,17 @@
+-- name --
+mutate/edit-login-org-carol-get-full
+-- args --
+get
+org-login
+--full
+-- account --
+carol
+-- exit --
+0
+-- stdout --
+pw-org-edited
+Username: orguser
+URI: https://org.example.com
+
+org notes edited
+-- stderr --

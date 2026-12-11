@@ -1,0 +1,22 @@
+-- name --
+auth/unlock-pinentry-env-tty
+-- args --
+unlock
+-- env --
+@TTY=/dev/pts/99
+DISPLAY=:99
+TERM=xterm-test
+WAYLAND_DISPLAY=wayland-test
+HARNESS_NOT_FORWARDED=1
+-- account --
+alice
+-- setup --
+locked
+-- dialogue --
+GETPIN title="rbw" prompt="Master Password" desc="Unlock the local database for 'rbw'" error="" reply=pin
+-- pinentry-process --
+argv=["--timeout" "0" "--ttyname" "/dev/pts/99" "--display" ":99"] env=["DISPLAY=:99" "TERM=xterm-test" "WAYLAND_DISPLAY=wayland-test"]
+-- exit --
+0
+-- stdout --
+-- stderr --

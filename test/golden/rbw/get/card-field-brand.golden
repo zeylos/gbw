@@ -1,0 +1,14 @@
+-- name --
+get/card-field-brand
+-- args --
+get
+my-card
+--field
+brand
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+Visa
+-- stderr --

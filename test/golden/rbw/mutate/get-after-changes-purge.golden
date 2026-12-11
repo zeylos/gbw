@@ -1,0 +1,21 @@
+-- name --
+mutate/get-after-changes-purge
+-- args --
+get
+history-entry
+--full
+-- account --
+alice
+-- setup --
+loggedout
+-- dialogue --
+GETPIN title="rbw" prompt="Master Password" desc="Log in to 127.0.0.1" error="" reply=pin
+-- exit --
+0
+-- stdout --
+edited-pw
+Username: hist
+
+edited notes
+second edited line
+-- stderr --

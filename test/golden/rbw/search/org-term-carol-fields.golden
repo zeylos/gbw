@@ -1,0 +1,16 @@
+-- name --
+search/org-term-carol-fields
+-- args --
+search
+org
+--fields
+id,name,user,folder,type
+-- account --
+carol
+-- exit --
+0
+-- stdout --
+<id:org/github@orguser>	github	orguser		Login
+<id:org/org-login@orguser>	org-login	orguser		Login
+<id:org/org-reprompt-entry@orgcareful>	org-reprompt-entry	orgcareful		Login
+-- stderr --

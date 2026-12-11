@@ -1,0 +1,22 @@
+-- name --
+misc/help-via-help-gen-completions
+-- args --
+help
+gen-completions
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+0
+-- stdout --
+Generate completion script for the given shell
+
+Usage: rbw gen-completions <SHELL>
+
+Arguments:
+  <SHELL>  [possible values: bash, zsh, fish, powershell, elvish, nushell, fig]
+
+Options:
+  -h, --help  Print help
+-- stderr --

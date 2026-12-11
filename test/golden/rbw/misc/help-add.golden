@@ -1,0 +1,37 @@
+-- name --
+misc/help-add
+-- args --
+add
+--help
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+0
+-- stdout --
+Add a new password to the database
+
+This command will open a text editor to enter the password and notes. The editor to use is
+determined by the value of the $VISUAL or $EDITOR environment variables.
+            The first line will be saved as the password and the remainder will be saved as a note.
+
+Usage: rbw add [OPTIONS] <NAME> [USER]
+
+Arguments:
+  <NAME>
+          Name of the password entry
+
+  [USER]
+          Username for the password entry
+
+Options:
+      --uri <URI>
+          URI for the password entry
+
+      --folder <FOLDER>
+          Folder for the password entry
+
+  -h, --help
+          Print help (see a summary with '-h')
+-- stderr --

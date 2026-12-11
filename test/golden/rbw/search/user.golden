@@ -1,0 +1,13 @@
+-- name --
+search/user
+-- args --
+search
+foo
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+github
+github
+-- stderr --

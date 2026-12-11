@@ -1,0 +1,16 @@
+-- name --
+get/folder-case-flag
+-- args --
+get
+-i
+github
+foo
+--folder
+PERSONAL
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-github-personal-foo
+-- stderr --

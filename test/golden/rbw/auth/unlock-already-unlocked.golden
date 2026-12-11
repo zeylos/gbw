@@ -1,0 +1,10 @@
+-- name --
+auth/unlock-already-unlocked
+-- args --
+unlock
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

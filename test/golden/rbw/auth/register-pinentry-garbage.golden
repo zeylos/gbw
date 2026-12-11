@@ -1,0 +1,17 @@
+-- name --
+auth/register-pinentry-garbage
+-- args --
+register
+-- account --
+alice
+-- setup --
+configured
+-- pinentry --
+garbage
+-- pinentry-process --
+argv=["--timeout" "0" "--no-global-grab"] env=[]
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw register: failed to read client_id from pinentry: failed to parse pinentry output ("this is not an assuan reply\n")

@@ -1,0 +1,57 @@
+#!/bin/sh
+# Based on rbw's pass-import (MIT, Copyright (c) 2021 by Jesse Luehrs).
+#
+# Import all entries of the "pass" password store into gbw.
+# The first line of each entry becomes the password. The other lines become notes.
+# The script skips a path that git quotes (a tab, a newline, a quote or a backslash).
+set -eu
+
+dir=$(mktemp -d)
+trap 'rm -rf "$dir"' EXIT
+trap 'exit 1' HUP INT TERM
+cat > "$dir/editor" <<'EOS'
+#!/bin/sh
+cat > "$1"
+EOS
+chmod 700 "$dir/editor"
+EDITOR=$dir/editor
+VISUAL=$dir/editor
+export EDITOR VISUAL
+
+pass git -c core.quotePath=false ls-files > "$dir/list"
+
+while IFS= read -r file; do
+	case $file in
+		\"*)
+			printf 'pass-import: skip a path that git quotes\n' >&2
+			continue
+			;;
+		*.gpg) ;;
+		*) continue ;;
+	esac
+	entry=${file%.gpg}
+	printf '%s\n' "$entry"
+	pw=$(pass show -- "$entry" </dev/null)
+
+	user=${entry##*/}
+	full_name=${entry%/*}
+	case $full_name in
+		*/*)
+			name=${full_name##*/}
+			folder=${full_name%/*}
+			;;
+		*)
+			name=$full_name
+			folder=
+			;;
+	esac
+
+	set --
+	case $name in
+		*.*) set -- "--uri=$name" ;;
+	esac
+	if [ -n "$folder" ]; then
+		set -- "$@" "--folder=$folder"
+	fi
+	printf '%s\n' "$pw" | gbw add "$@" -- "$name" "$user"
+done < "$dir/list"

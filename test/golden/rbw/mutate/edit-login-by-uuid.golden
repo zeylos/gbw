@@ -1,0 +1,13 @@
+-- name --
+mutate/edit-login-by-uuid
+-- args --
+edit
+<id:alice/git@gituser>
+-- stdin --
+pw-by-uuid
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

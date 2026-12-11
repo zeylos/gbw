@@ -1,0 +1,13 @@
+-- name --
+generate/zero-diceware
+-- args --
+generate
+0
+--diceware
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+
+-- stderr --

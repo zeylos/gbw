@@ -1,0 +1,12 @@
+-- name --
+code/clipboard
+-- args --
+code
+--clipboard
+totp-bare
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

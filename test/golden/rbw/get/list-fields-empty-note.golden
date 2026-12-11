@@ -1,0 +1,12 @@
+-- name --
+get/list-fields-empty-note
+-- args --
+get
+empty-note
+--list-fields
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

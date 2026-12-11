@@ -1,0 +1,15 @@
+-- name --
+mutate/add-bob
+-- args --
+add
+bob-added
+bu
+-- stdin --
+pw-bob-added
+bob notes
+-- account --
+bob
+-- exit --
+0
+-- stdout --
+-- stderr --

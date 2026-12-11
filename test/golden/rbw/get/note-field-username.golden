@@ -1,0 +1,13 @@
+-- name --
+get/note-field-username
+-- args --
+get
+my-note
+--field
+username
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

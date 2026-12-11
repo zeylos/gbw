@@ -1,0 +1,12 @@
+-- name --
+mutate/remove-same-again
+-- args --
+remove
+added-one-uri
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw remove: couldn't find entry for 'added-one-uri': no entry found

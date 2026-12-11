@@ -1,0 +1,35 @@
+-- name --
+get/raw-history-entry
+-- args --
+get
+history-entry
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/history-entry@hist>",
+  "folder": null,
+  "name": "history-entry",
+  "data": {
+    "username": "hist",
+    "password": "pw-history-current",
+    "totp": null,
+    "uris": []
+  },
+  "fields": [],
+  "notes": null,
+  "history": [
+    {
+      "last_used_date": "2024-06-01T12:00:00.000000Z",
+      "password": "pw-history-old-2"
+    },
+    {
+      "last_used_date": "2023-01-15T08:30:00.000000Z",
+      "password": "pw-history-old-1"
+    }
+  ]
+}
+-- stderr --

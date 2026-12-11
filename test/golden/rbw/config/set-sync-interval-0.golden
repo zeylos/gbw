@@ -1,0 +1,15 @@
+-- name --
+config/set-sync-interval-0
+-- args --
+config
+set
+sync_interval
+0
+-- account --
+alice
+-- setup --
+configured
+-- exit --
+0
+-- stdout --
+-- stderr --

@@ -1,0 +1,14 @@
+-- name --
+get/identity-field-country
+-- args --
+get
+my-identity
+--field
+country
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+FR
+-- stderr --

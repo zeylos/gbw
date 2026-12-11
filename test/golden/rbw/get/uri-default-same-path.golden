@@ -1,0 +1,12 @@
+-- name --
+get/uri-default-same-path
+-- args --
+get
+https://default.example.com/path
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-uri
+-- stderr --

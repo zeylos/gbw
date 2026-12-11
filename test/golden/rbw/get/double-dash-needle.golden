@@ -1,0 +1,13 @@
+-- name --
+get/double-dash-needle
+-- args --
+get
+--
+-weird
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for '-weird': no entry found

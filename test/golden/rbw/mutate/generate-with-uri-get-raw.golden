@@ -1,0 +1,35 @@
+-- name --
+mutate/generate-with-uri-get-raw
+-- args --
+get
+https://gen.example.com/x
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/gen-uri@gu>",
+  "folder": null,
+  "name": "gen-uri",
+  "data": {
+    "username": "gu",
+    "password": "<generated:gen6>",
+    "totp": null,
+    "uris": [
+      {
+        "uri": "https://gen.example.com",
+        "match_type": null
+      },
+      {
+        "uri": "https://gen2.example.com",
+        "match_type": null
+      }
+    ]
+  },
+  "fields": [],
+  "notes": null,
+  "history": []
+}
+-- stderr --

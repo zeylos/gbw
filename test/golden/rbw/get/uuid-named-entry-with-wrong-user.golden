@@ -1,0 +1,13 @@
+-- name --
+get/uuid-named-entry-with-wrong-user
+-- args --
+get
+5f2d8e1a-3b4c-4d6e-8f70-1a2b3c4d5e6f
+nobody
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'nobody@5f2d8e1a-3b4c-4d6e-8f70-1a2b3c4d5e6f': no entry found

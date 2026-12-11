@@ -1,0 +1,36 @@
+-- name --
+get/raw-ssh-ed25519
+-- args --
+get
+ssh-ed25519
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/ssh-ed25519>",
+  "folder": null,
+  "name": "ssh-ed25519",
+  "data": {
+    "public_key": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIN757L7L0Wf1tZfDs9rZjat7U2fDcshD54PNEVo3Oc5n",
+    "fingerprint": "SHA256:ow8nMcam60WSBPX/NEtYzwv/1kDRV0FnMIeoRiCyRrA",
+    "private_key": "<random:ssh-ed25519:private_key>"
+  },
+  "fields": [
+    {
+      "name": "custom-text",
+      "value": "custom text value",
+      "type": "text"
+    },
+    {
+      "name": "custom-hidden",
+      "value": "custom hidden value",
+      "type": "hidden"
+    }
+  ],
+  "notes": null,
+  "history": []
+}
+-- stderr --

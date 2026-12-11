@@ -1,0 +1,14 @@
+-- name --
+get/card-field-cvv
+-- args --
+get
+my-card
+--field
+cvv
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+123
+-- stderr --

@@ -1,0 +1,12 @@
+-- name --
+get/uri-mailto-not-special
+-- args --
+get
+mailto:someone@example.com
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'mailto:someone@example.com': no entry found

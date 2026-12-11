@@ -1,0 +1,23 @@
+-- name --
+get/fallback-my-card-list-fields
+-- args --
+get
+my-card
+--list-fields
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+number
+exp_month
+exp_year
+cvv
+cardholder
+brand
+notes
+custom-text
+custom-hidden
+code
+number
+-- stderr --

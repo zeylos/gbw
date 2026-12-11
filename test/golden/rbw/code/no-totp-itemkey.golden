@@ -1,0 +1,12 @@
+-- name --
+code/no-totp-itemkey
+-- args --
+code
+itemkey-entry
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw code: entry does not contain a totp secret

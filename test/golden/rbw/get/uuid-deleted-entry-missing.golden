@@ -1,0 +1,12 @@
+-- name --
+get/uuid-deleted-entry-missing
+-- args --
+get
+<id:alice/deleted-entry@gone>
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for '<id:alice/deleted-entry@gone>': no entry found

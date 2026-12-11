@@ -1,0 +1,20 @@
+-- name --
+misc/help-config-show
+-- args --
+config
+show
+--help
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+0
+-- stdout --
+Show the values of all configuration settings
+
+Usage: rbw config show
+
+Options:
+  -h, --help  Print help
+-- stderr --

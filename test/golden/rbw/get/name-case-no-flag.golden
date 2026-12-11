@@ -1,0 +1,12 @@
+-- name --
+get/name-case-no-flag
+-- args --
+get
+mixed case name
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'mixed case name': no entry found

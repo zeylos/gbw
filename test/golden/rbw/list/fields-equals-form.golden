@@ -1,0 +1,62 @@
+-- name --
+list/fields-equals-form
+-- args --
+list
+--fields=name,type
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+5f2d8e1a-3b4c-4d6e-8f70-1a2b3c4d5e6f	Login
+Café Ünïcödé 日本語	Login
+MiXeD CaSe Name	Login
+empty-card	Card
+empty-identity	Identity
+empty-note	Note
+fields-entry	Login
+git	Login
+github	Login
+github	Login
+github	Login
+github	Login
+github	Login
+gitlab	Login
+history-entry	Login
+history-six	Login
+itemkey-card	Card
+itemkey-entry	Login
+itemkey-identity	Identity
+itemkey-note	Note
+my-card	Card
+my-identity	Identity
+my-note	Note
+name with  spaces	Login
+nopassword-entry	Login
+notes-entry	Login
+nouser	Login
+org-login	Login
+org-reprompt-entry	Login
+reprompt-entry	Login
+ssh-ed25519	SSH Key
+ssh-rsa3072	SSH Key
+totp-bare	Login
+totp-otpauth	Login
+totp-spaced	Login
+totp-steam	Login
+uri-barehost	Login
+uri-barehost-host	Login
+uri-default	Login
+uri-domain	Login
+uri-exact	Login
+uri-host	Login
+uri-hostport	Login
+uri-ip	Login
+uri-multi	Login
+uri-never	Login
+uri-port	Login
+uri-regex	Login
+uri-schemeless	Login
+uri-startswith	Login
+work-infra-server	Login
+-- stderr --

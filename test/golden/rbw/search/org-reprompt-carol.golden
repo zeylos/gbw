@@ -1,0 +1,14 @@
+-- name --
+search/org-reprompt-carol
+-- args --
+search
+reprompt
+--fields
+id,name,user
+-- account --
+carol
+-- exit --
+0
+-- stdout --
+<id:org/org-reprompt-entry@orgcareful>	org-reprompt-entry	orgcareful
+-- stderr --

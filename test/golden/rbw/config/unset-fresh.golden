@@ -1,0 +1,14 @@
+-- name --
+config/unset-fresh
+-- args --
+config
+unset
+email
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+0
+-- stdout --
+-- stderr --

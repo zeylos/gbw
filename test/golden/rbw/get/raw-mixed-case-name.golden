@@ -1,0 +1,26 @@
+-- name --
+get/raw-mixed-case-name
+-- args --
+get
+MiXeD CaSe Name
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/MiXeD CaSe Name@mixed>",
+  "folder": null,
+  "name": "MiXeD CaSe Name",
+  "data": {
+    "username": "mixed",
+    "password": "pw-mixed",
+    "totp": null,
+    "uris": []
+  },
+  "fields": [],
+  "notes": null,
+  "history": []
+}
+-- stderr --

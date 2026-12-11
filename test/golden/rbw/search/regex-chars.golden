@@ -1,0 +1,12 @@
+-- name --
+search/regex-chars
+-- args --
+search
+.*
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+uri-regex
+-- stderr --

@@ -1,0 +1,54 @@
+-- name --
+mutate/add-long-get-full
+-- args --
+get
+added-long
+--full
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-long
+
+notes line B with some words to make the line longer
+notes line C with some words to make the line longer
+notes line D with some words to make the line longer
+notes line E with some words to make the line longer
+notes line F with some words to make the line longer
+notes line G with some words to make the line longer
+notes line H with some words to make the line longer
+notes line I with some words to make the line longer
+notes line J with some words to make the line longer
+notes line K with some words to make the line longer
+notes line L with some words to make the line longer
+notes line M with some words to make the line longer
+notes line N with some words to make the line longer
+notes line O with some words to make the line longer
+notes line P with some words to make the line longer
+notes line Q with some words to make the line longer
+notes line R with some words to make the line longer
+notes line S with some words to make the line longer
+notes line T with some words to make the line longer
+notes line U with some words to make the line longer
+notes line V with some words to make the line longer
+notes line W with some words to make the line longer
+notes line X with some words to make the line longer
+notes line Y with some words to make the line longer
+notes line Z with some words to make the line longer
+notes line A with some words to make the line longer
+notes line B with some words to make the line longer
+notes line C with some words to make the line longer
+notes line D with some words to make the line longer
+notes line E with some words to make the line longer
+notes line F with some words to make the line longer
+notes line G with some words to make the line longer
+notes line H with some words to make the line longer
+notes line I with some words to make the line longer
+notes line J with some words to make the line longer
+notes line K with some words to make the line longer
+notes line L with some words to make the line longer
+notes line M with some words to make the line longer
+notes line N with some words to make the line longer
+notes line O with some words to make the line longer
+-- stderr --

@@ -1,0 +1,14 @@
+-- name --
+get/full-history-entry
+-- args --
+get
+history-entry
+--full
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-history-current
+Username: hist
+-- stderr --

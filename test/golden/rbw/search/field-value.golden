@@ -1,0 +1,16 @@
+-- name --
+search/field-value
+-- args --
+search
+text value
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+fields-entry
+my-card
+my-identity
+my-note
+ssh-ed25519
+-- stderr --

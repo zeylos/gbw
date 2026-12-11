@@ -1,0 +1,12 @@
+-- name --
+generate/zero
+-- args --
+generate
+0
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+
+-- stderr --

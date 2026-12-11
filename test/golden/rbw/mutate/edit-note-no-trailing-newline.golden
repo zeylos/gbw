@@ -1,0 +1,13 @@
+-- name --
+mutate/edit-note-no-trailing-newline
+-- args --
+edit
+empty-note
+-- stdin [no-eol] --
+no newline
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

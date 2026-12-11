@@ -1,0 +1,14 @@
+-- name --
+mutate/add-duplicate
+-- args --
+add
+github
+foo
+-- stdin --
+pw-dup
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

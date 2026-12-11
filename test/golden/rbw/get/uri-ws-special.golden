@@ -1,0 +1,12 @@
+-- name --
+get/uri-ws-special
+-- args --
+get
+ws://default.example.com/
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'ws://default.example.com/': no entry found

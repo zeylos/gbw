@@ -1,0 +1,63 @@
+-- name --
+list/fields-type
+-- args --
+list
+--fields
+type
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+Login
+Login
+Login
+Card
+Identity
+Note
+Login
+Login
+Login
+Login
+Login
+Login
+Login
+Login
+Login
+Login
+Card
+Login
+Identity
+Note
+Card
+Identity
+Note
+Login
+Login
+Login
+Login
+Login
+Login
+Login
+SSH Key
+SSH Key
+Login
+Login
+Login
+Login
+Login
+Login
+Login
+Login
+Login
+Login
+Login
+Login
+Login
+Login
+Login
+Login
+Login
+Login
+Login
+-- stderr --

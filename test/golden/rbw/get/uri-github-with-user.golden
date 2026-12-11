@@ -1,0 +1,13 @@
+-- name --
+get/uri-github-with-user
+-- args --
+get
+https://github.com/login
+bar
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-github-work-bar
+-- stderr --

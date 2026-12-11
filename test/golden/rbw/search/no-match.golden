@@ -1,0 +1,11 @@
+-- name --
+search/no-match
+-- args --
+search
+zzzz-no-match
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

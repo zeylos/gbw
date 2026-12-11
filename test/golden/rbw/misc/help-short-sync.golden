@@ -1,0 +1,19 @@
+-- name --
+misc/help-short-sync
+-- args --
+sync
+-h
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+0
+-- stdout --
+Update the local copy of the Bitwarden database
+
+Usage: rbw sync
+
+Options:
+  -h, --help  Print help
+-- stderr --

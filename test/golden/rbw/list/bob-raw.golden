@@ -1,0 +1,41 @@
+-- name --
+list/bob-raw
+-- args --
+list
+--raw
+-- account --
+bob
+-- exit --
+0
+-- stdout --
+[
+  {
+    "id": "<id:bob/bob-bank@bob>",
+    "name": "bob-bank",
+    "user": "bob",
+    "folder": null,
+    "uris": [],
+    "type": "Login"
+  },
+  {
+    "id": "<id:bob/bob-mail@bob@example.com>",
+    "name": "bob-mail",
+    "user": "bob@example.com",
+    "folder": null,
+    "uris": [
+      "https://mail.example.com"
+    ],
+    "type": "Login"
+  },
+  {
+    "id": "<id:bob/github@bobuser>",
+    "name": "github",
+    "user": "bobuser",
+    "folder": null,
+    "uris": [
+      "https://github.com"
+    ],
+    "type": "Login"
+  }
+]
+-- stderr --

@@ -1,0 +1,17 @@
+-- name --
+mutate/edit-login-with-user-folder
+-- args --
+edit
+github
+foo
+--folder
+work
+-- stdin --
+pw-foo-work
+notes foo work
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

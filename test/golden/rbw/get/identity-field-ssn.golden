@@ -1,0 +1,14 @@
+-- name --
+get/identity-field-ssn
+-- args --
+get
+my-identity
+--field
+ssn
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+078-05-1120
+-- stderr --

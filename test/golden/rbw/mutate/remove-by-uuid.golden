@@ -1,0 +1,11 @@
+-- name --
+mutate/remove-by-uuid
+-- args --
+remove
+<id:alice/added-uris@uri-user>
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

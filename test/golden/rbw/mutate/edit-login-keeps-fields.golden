@@ -1,0 +1,13 @@
+-- name --
+mutate/edit-login-keeps-fields
+-- args --
+edit
+fields-entry
+-- stdin --
+pw-fields-edited
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

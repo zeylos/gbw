@@ -1,0 +1,12 @@
+-- name --
+auth/purge-noagent
+-- args --
+purge
+-- account --
+alice
+-- setup --
+noagent
+-- exit --
+0
+-- stdout --
+-- stderr --

@@ -1,0 +1,14 @@
+-- name --
+get/identity-field-phone
+-- args --
+get
+my-identity
+--field
+phone
+-- account --
+alice
+-- exit --
+0
+-- stdout --
++33 1 23 45 67 89
+-- stderr --

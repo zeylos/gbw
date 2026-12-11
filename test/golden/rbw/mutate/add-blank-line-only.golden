@@ -1,0 +1,13 @@
+-- name --
+mutate/add-blank-line-only
+-- args --
+add
+added-blank
+-- stdin --
+
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

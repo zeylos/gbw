@@ -1,0 +1,12 @@
+-- name --
+get/uri-ftp-special
+-- args --
+get
+ftp://default.example.com/
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'ftp://default.example.com/': no entry found

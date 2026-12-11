@@ -1,0 +1,32 @@
+-- name --
+get/raw-my-note
+-- args --
+get
+my-note
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/my-note>",
+  "folder": null,
+  "name": "my-note",
+  "data": null,
+  "fields": [
+    {
+      "name": "custom-text",
+      "value": "custom text value",
+      "type": "text"
+    },
+    {
+      "name": "custom-hidden",
+      "value": "custom hidden value",
+      "type": "hidden"
+    }
+  ],
+  "notes": "secure note line 1\nsecure note line 2",
+  "history": []
+}
+-- stderr --

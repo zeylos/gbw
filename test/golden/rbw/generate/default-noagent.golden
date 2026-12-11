@@ -1,0 +1,14 @@
+-- name --
+generate/default-noagent
+-- args --
+generate
+16
+-- account --
+alice
+-- setup --
+noagent
+-- exit --
+0
+-- stdout --
+<generated:all:16>
+-- stderr --

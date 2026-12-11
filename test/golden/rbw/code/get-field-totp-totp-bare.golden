@@ -1,0 +1,14 @@
+-- name --
+code/get-field-totp-totp-bare
+-- args --
+get
+totp-bare
+--field
+totp
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+<totp:6>
+-- stderr --

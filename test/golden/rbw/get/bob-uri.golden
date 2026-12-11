@@ -1,0 +1,12 @@
+-- name --
+get/bob-uri
+-- args --
+get
+https://mail.example.com/inbox
+-- account --
+bob
+-- exit --
+0
+-- stdout --
+pw-bob-mail
+-- stderr --

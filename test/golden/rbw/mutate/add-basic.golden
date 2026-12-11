@@ -1,0 +1,16 @@
+-- name --
+mutate/add-basic
+-- args --
+add
+added-basic
+added-user
+-- stdin --
+added-pw
+added notes
+line two
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

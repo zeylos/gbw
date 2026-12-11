@@ -1,0 +1,12 @@
+-- name --
+mutate/remove-ignorecase
+-- args --
+remove
+-i
+ADDED-HASH
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

@@ -1,0 +1,12 @@
+-- name --
+get/default-git
+-- args --
+get
+git
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-git
+-- stderr --

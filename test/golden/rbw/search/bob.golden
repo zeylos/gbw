@@ -1,0 +1,14 @@
+-- name --
+search/bob
+-- args --
+search
+bob
+-- account --
+bob
+-- exit --
+0
+-- stdout --
+bob-bank
+bob-mail
+github
+-- stderr --

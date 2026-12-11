@@ -1,0 +1,14 @@
+-- name --
+get/identity-field-license
+-- args --
+get
+my-identity
+--field
+license
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+D9876543
+-- stderr --

@@ -1,0 +1,17 @@
+-- name --
+auth/register-ok
+-- args --
+register
+-- account --
+alice
+-- setup --
+configured
+-- pinentry --
+register
+-- dialogue --
+GETPIN title="rbw" prompt="API key client__id" desc="Log in to 127.0.0.1" error="" reply=pin
+GETPIN title="rbw" prompt="API key client__secret" desc="Log in to 127.0.0.1" error="" reply=pin
+-- exit --
+0
+-- stdout --
+-- stderr --

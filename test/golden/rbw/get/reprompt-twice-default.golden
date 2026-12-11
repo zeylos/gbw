@@ -1,0 +1,15 @@
+-- name --
+get/reprompt-twice-default
+-- args --
+get
+reprompt-entry
+careful
+-- account --
+alice
+-- dialogue --
+GETPIN title="rbw" prompt="Master Password" desc="Accessing this entry requires the master password" error="" reply=pin
+-- exit --
+0
+-- stdout --
+pw-reprompt
+-- stderr --

@@ -1,0 +1,13 @@
+-- name --
+generate/only-numbers
+-- args --
+generate
+30
+--only-numbers
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+<generated:numbers:30>
+-- stderr --

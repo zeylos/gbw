@@ -1,0 +1,14 @@
+-- name --
+get/custom-field-bool-true
+-- args --
+get
+fields-entry
+--field
+bool-true
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+true
+-- stderr --

@@ -1,0 +1,26 @@
+-- name --
+mutate/add-carol-get-raw
+-- args --
+get
+carol-added
+--raw
+-- account --
+carol
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:carol/carolfolder/carol-added>",
+  "folder": "carolfolder",
+  "name": "carol-added",
+  "data": {
+    "username": null,
+    "password": "pw-carol-added",
+    "totp": null,
+    "uris": []
+  },
+  "fields": [],
+  "notes": null,
+  "history": []
+}
+-- stderr --

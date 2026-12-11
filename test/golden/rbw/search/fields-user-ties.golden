@@ -1,0 +1,58 @@
+-- name --
+search/fields-user-ties
+-- args --
+search
+e
+--fields
+user
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+uuiduser
+üser
+mixed
+
+
+
+fielder
+gituser
+nofolder
+orguser
+gluser
+hist
+
+keyed
+
+
+
+
+
+spacey
+nopw
+noter
+
+orguser
+orgcareful
+careful
+
+totp-user
+totp-user
+totp-user
+totp-user
+u
+u
+u
+u
+u
+u
+u
+u
+u
+u
+u
+u
+u
+root
+-- stderr --

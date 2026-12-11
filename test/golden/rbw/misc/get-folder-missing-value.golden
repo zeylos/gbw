@@ -1,0 +1,17 @@
+-- name --
+misc/get-folder-missing-value
+-- args --
+get
+x
+--folder
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+2
+-- stdout --
+-- stderr --
+error: a value is required for '--folder <FOLDER>' but none was supplied
+
+For more information, try '--help'.

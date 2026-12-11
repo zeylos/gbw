@@ -1,0 +1,15 @@
+-- name --
+search/barehost
+-- args --
+search
+barehost
+--fields
+name,user
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+uri-barehost	u
+uri-barehost-host	u
+-- stderr --

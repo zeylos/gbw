@@ -1,0 +1,17 @@
+-- name --
+mutate/add-noagent
+-- args --
+add
+added-noagent
+-- stdin --
+pw-noagent
+-- account --
+alice
+-- setup --
+noagent
+-- dialogue --
+GETPIN title="rbw" prompt="Master Password" desc="Unlock the local database for 'rbw'" error="" reply=pin
+-- exit --
+0
+-- stdout --
+-- stderr --

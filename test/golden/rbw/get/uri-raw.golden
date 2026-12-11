@@ -1,0 +1,31 @@
+-- name --
+get/uri-raw
+-- args --
+get
+https://itemkey.example.com/
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/itemkey-entry@keyed>",
+  "folder": null,
+  "name": "itemkey-entry",
+  "data": {
+    "username": "keyed",
+    "password": "pw-itemkey",
+    "totp": null,
+    "uris": [
+      {
+        "uri": "https://itemkey.example.com",
+        "match_type": null
+      }
+    ]
+  },
+  "fields": [],
+  "notes": "protected by an item key",
+  "history": []
+}
+-- stderr --

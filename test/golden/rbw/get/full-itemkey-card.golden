@@ -1,0 +1,19 @@
+-- name --
+get/full-itemkey-card
+-- args --
+get
+itemkey-card
+--full
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+5555555555554444
+Expiration: 01/2031
+CVV: 456
+Name: Key Holder
+Brand: Mastercard
+
+card with item key
+-- stderr --

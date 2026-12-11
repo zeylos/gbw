@@ -1,0 +1,21 @@
+-- name --
+get/full-fields-entry
+-- args --
+get
+fields-entry
+--full
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-fields
+Username: fielder
+text-field: text value
+hidden-field: hidden value
+bool-true: true
+bool-false: false
+linked-username: 
+linked-password: 
+: value of the field without name
+-- stderr --

@@ -1,0 +1,65 @@
+-- name --
+auth/list-after-purge
+-- args --
+list
+-- account --
+alice
+-- setup --
+loggedout
+-- dialogue --
+GETPIN title="rbw" prompt="Master Password" desc="Log in to 127.0.0.1" error="" reply=pin
+-- exit --
+0
+-- stdout --
+5f2d8e1a-3b4c-4d6e-8f70-1a2b3c4d5e6f
+Café Ünïcödé 日本語
+MiXeD CaSe Name
+empty-card
+empty-identity
+empty-note
+fields-entry
+git
+github
+github
+github
+github
+github
+gitlab
+history-entry
+history-six
+itemkey-card
+itemkey-entry
+itemkey-identity
+itemkey-note
+my-card
+my-identity
+my-note
+name with  spaces
+nopassword-entry
+notes-entry
+nouser
+org-login
+org-reprompt-entry
+reprompt-entry
+ssh-ed25519
+ssh-rsa3072
+totp-bare
+totp-otpauth
+totp-spaced
+totp-steam
+uri-barehost
+uri-barehost-host
+uri-default
+uri-domain
+uri-exact
+uri-host
+uri-hostport
+uri-ip
+uri-multi
+uri-never
+uri-port
+uri-regex
+uri-schemeless
+uri-startswith
+work-infra-server
+-- stderr --

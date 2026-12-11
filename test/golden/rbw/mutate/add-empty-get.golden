@@ -1,0 +1,12 @@
+-- name --
+mutate/add-empty-get
+-- args --
+get
+added-empty
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --
+entry for 'added-empty' had no password

@@ -1,0 +1,12 @@
+-- name --
+get/default-empty-card
+-- args --
+get
+empty-card
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --
+entry for 'empty-card' had no card number

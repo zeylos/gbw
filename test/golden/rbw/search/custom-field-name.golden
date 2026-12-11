@@ -1,0 +1,13 @@
+-- name --
+search/custom-field-name
+-- args --
+search
+custom-text
+--fields
+name,type
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

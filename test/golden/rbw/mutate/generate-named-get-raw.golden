@@ -1,0 +1,26 @@
+-- name --
+mutate/generate-named-get-raw
+-- args --
+get
+gen-named
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/work/gen-named@gen-user>",
+  "folder": "work",
+  "name": "gen-named",
+  "data": {
+    "username": "gen-user",
+    "password": "<generated:gen1>",
+    "totp": null,
+    "uris": []
+  },
+  "fields": [],
+  "notes": null,
+  "history": []
+}
+-- stderr --

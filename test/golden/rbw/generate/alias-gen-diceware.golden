@@ -1,0 +1,13 @@
+-- name --
+generate/alias-gen-diceware
+-- args --
+gen
+3
+--diceware
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+<generated:diceware:3>
+-- stderr --

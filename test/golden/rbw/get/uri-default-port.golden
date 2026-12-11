@@ -1,0 +1,12 @@
+-- name --
+get/uri-default-port
+-- args --
+get
+https://default.example.com:9000/
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'https://default.example.com:9000/': no entry found

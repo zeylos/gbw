@@ -1,0 +1,12 @@
+-- name --
+get/bob-bank
+-- args --
+get
+bob-bank
+-- account --
+bob
+-- exit --
+0
+-- stdout --
+pw-bob-bank
+-- stderr --

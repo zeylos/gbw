@@ -1,0 +1,13 @@
+-- name --
+list/fields-spaces
+-- args --
+list
+--fields
+name, user
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw list: unknown field  user

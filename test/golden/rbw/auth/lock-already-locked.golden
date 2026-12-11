@@ -1,0 +1,12 @@
+-- name --
+auth/lock-already-locked
+-- args --
+lock
+-- account --
+alice
+-- setup --
+locked
+-- exit --
+0
+-- stdout --
+-- stderr --

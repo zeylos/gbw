@@ -1,0 +1,26 @@
+-- name --
+get/raw-totp-otpauth
+-- args --
+get
+totp-otpauth
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/totp-otpauth@totp-user>",
+  "folder": null,
+  "name": "totp-otpauth",
+  "data": {
+    "username": "totp-user",
+    "password": "pw-totp",
+    "totp": "otpauth://totp/Example:alice@example.com?secret=GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ&issuer=Example&algorithm=SHA256&digits=8&period=60",
+    "uris": []
+  },
+  "fields": [],
+  "notes": null,
+  "history": []
+}
+-- stderr --

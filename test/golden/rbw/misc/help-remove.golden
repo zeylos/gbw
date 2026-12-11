@@ -1,0 +1,25 @@
+-- name --
+misc/help-remove
+-- args --
+remove
+--help
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+0
+-- stdout --
+Remove a given entry
+
+Usage: rbw remove [OPTIONS] <NEEDLE> [USER]
+
+Arguments:
+  <NEEDLE>  Name, URI or UUID of the entry to display
+  [USER]    Username of the entry to display
+
+Options:
+      --folder <FOLDER>  Folder name to search in
+  -i, --ignorecase       Ignore case
+  -h, --help             Print help
+-- stderr --

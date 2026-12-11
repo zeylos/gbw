@@ -1,0 +1,26 @@
+-- name --
+get/carol-github-org-raw
+-- args --
+get
+github
+--raw
+-- account --
+carol
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:org/github@orguser>",
+  "folder": null,
+  "name": "github",
+  "data": {
+    "username": "orguser",
+    "password": "pw-github-org",
+    "totp": null,
+    "uris": []
+  },
+  "fields": [],
+  "notes": null,
+  "history": []
+}
+-- stderr --

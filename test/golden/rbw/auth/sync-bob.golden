@@ -1,0 +1,10 @@
+-- name --
+auth/sync-bob
+-- args --
+sync
+-- account --
+bob
+-- exit --
+0
+-- stdout --
+-- stderr --

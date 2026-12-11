@@ -1,0 +1,13 @@
+-- name --
+get/full-nouser
+-- args --
+get
+nouser
+--full
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-nouser
+-- stderr --

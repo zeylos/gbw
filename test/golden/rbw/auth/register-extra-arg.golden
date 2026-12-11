@@ -1,0 +1,20 @@
+-- name --
+auth/register-extra-arg
+-- args --
+register
+extra
+-- account --
+alice
+-- setup --
+configured
+-- pinentry --
+register
+-- exit --
+2
+-- stdout --
+-- stderr --
+error: unexpected argument 'extra' found
+
+Usage: rbw register
+
+For more information, try '--help'.

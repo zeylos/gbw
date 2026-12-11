@@ -1,0 +1,14 @@
+-- name --
+mutate/edit-missing
+-- args --
+edit
+does-not-exist
+-- stdin --
+x
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw edit: couldn't find entry for 'does-not-exist': no entry found

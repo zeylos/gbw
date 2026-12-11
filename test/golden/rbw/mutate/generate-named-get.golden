@@ -1,0 +1,12 @@
+-- name --
+mutate/generate-named-get
+-- args --
+get
+gen-named
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+<generated:gen1>
+-- stderr --

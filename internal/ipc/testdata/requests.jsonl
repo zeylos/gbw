@@ -1,0 +1,17 @@
+{"type":"login"}
+{"type":"register"}
+{"tty":"/dev/pts/3","environment":{"DISPLAY":":0","TERM":"xterm"},"type":"unlock"}
+{"type":"check_lock"}
+{"type":"lock"}
+{"type":"sync"}
+{"type":"decrypt","cipherstring":"2.aaa|bbb|ccc"}
+{"type":"decrypt","cipherstring":"2.aaa|bbb|ccc","entry_key":"2.k|k|k","org_id":"org1","entry_id":"e1"}
+{"type":"decrypt","cipherstring":"2.aaa|bbb|ccc","no_prompt":true}
+{"type":"encrypt","plaintext":"secret \"quoted\" é"}
+{"type":"encrypt","org_id":"org1","plaintext":""}
+{"type":"encrypt","entry_id":"e1","plaintext":"new"}
+{"type":"clipboard_store","text":"hunter2"}
+{"type":"quit"}
+{"type":"version"}
+{"type":"status"}
+{"type":"clipboard_clear"}

@@ -1,0 +1,15 @@
+-- name --
+get/fallback-my-note-list-fields
+-- args --
+get
+my-note
+--list-fields
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+notes
+custom-text
+custom-hidden
+-- stderr --

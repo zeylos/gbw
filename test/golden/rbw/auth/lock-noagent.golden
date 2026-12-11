@@ -1,0 +1,12 @@
+-- name --
+auth/lock-noagent
+-- args --
+lock
+-- account --
+alice
+-- setup --
+noagent
+-- exit --
+0
+-- stdout --
+-- stderr --

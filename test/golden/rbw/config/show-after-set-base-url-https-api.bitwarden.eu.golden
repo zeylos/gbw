@@ -1,0 +1,27 @@
+-- name --
+config/show-after-set-base-url-https-api.bitwarden.eu
+-- args --
+config
+show
+-- account --
+alice
+-- setup --
+configured
+-- prep --
+config set base_url https://api.bitwarden.eu
+-- exit --
+0
+-- stdout --
+{
+  "email": "alice@example.com",
+  "sso_id": null,
+  "base_url": "https://api.bitwarden.eu",
+  "identity_url": null,
+  "ui_url": null,
+  "notifications_url": null,
+  "lock_timeout": 3600,
+  "sync_interval": 3600,
+  "pinentry": "<fakepinentry>",
+  "client_cert_path": null
+}
+-- stderr --

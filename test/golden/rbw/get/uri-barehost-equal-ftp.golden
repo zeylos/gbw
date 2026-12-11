@@ -1,0 +1,12 @@
+-- name --
+get/uri-barehost-equal-ftp
+-- args --
+get
+ftp://barehost.example.org/
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-uri
+-- stderr --

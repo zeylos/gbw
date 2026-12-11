@@ -1,0 +1,52 @@
+-- name --
+search/fields-type-ties
+-- args --
+search
+a
+--fields
+type
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+Login
+Login
+Login
+Card
+Login
+Login
+Login
+Card
+Login
+Card
+Identity
+Note
+Login
+Login
+Login
+Login
+Login
+Login
+SSH Key
+SSH Key
+Login
+Login
+Login
+Login
+Login
+Login
+Login
+Login
+Login
+Login
+Login
+Login
+Login
+Login
+Login
+Login
+Login
+Login
+Login
+-- stderr --

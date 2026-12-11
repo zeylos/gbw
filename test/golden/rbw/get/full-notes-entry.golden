@@ -1,0 +1,19 @@
+-- name --
+get/full-notes-entry
+-- args --
+get
+notes-entry
+--full
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-notes
+Username: noter
+
+first line
+second line
+
+fourth line after a blank line
+-- stderr --

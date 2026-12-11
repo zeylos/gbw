@@ -1,0 +1,13 @@
+-- name --
+get/user-on-unique-name
+-- args --
+get
+gitlab
+gluser
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-gitlab
+-- stderr --

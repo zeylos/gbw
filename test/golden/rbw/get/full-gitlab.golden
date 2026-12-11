@@ -1,0 +1,15 @@
+-- name --
+get/full-gitlab
+-- args --
+get
+gitlab
+--full
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-gitlab
+Username: gluser
+URI: https://gitlab.com
+-- stderr --

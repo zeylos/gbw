@@ -1,0 +1,10 @@
+-- name --
+auth/lock-default
+-- args --
+lock
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

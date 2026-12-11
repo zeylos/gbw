@@ -1,0 +1,16 @@
+-- name --
+code/list-fields
+-- args --
+get
+totp-bare
+--list-fields
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+username
+totp
+uris
+password
+-- stderr --

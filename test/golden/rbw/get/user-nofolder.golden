@@ -1,0 +1,13 @@
+-- name --
+get/user-nofolder
+-- args --
+get
+github
+nofolder
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-github-nofolder
+-- stderr --

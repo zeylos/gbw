@@ -1,0 +1,14 @@
+-- name --
+get/fallback-my-card-clipboard
+-- args --
+get
+my-card
+--field
+custom-text
+-c
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

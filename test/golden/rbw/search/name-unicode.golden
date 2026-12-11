@@ -1,0 +1,12 @@
+-- name --
+search/name-unicode
+-- args --
+search
+ünï
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+Café Ünïcödé 日本語
+-- stderr --

@@ -1,0 +1,15 @@
+-- name --
+config/set-base-url-https-api.bitwarden.eu
+-- args --
+config
+set
+base_url
+https://api.bitwarden.eu
+-- account --
+alice
+-- setup --
+configured
+-- exit --
+0
+-- stdout --
+-- stderr --

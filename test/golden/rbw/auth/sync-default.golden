@@ -1,0 +1,10 @@
+-- name --
+auth/sync-default
+-- args --
+sync
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

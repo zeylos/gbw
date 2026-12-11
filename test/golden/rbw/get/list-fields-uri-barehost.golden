@@ -1,0 +1,15 @@
+-- name --
+get/list-fields-uri-barehost
+-- args --
+get
+uri-barehost
+--list-fields
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+username
+uris
+password
+-- stderr --

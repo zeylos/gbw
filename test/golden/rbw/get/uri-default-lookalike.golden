@@ -1,0 +1,12 @@
+-- name --
+get/uri-default-lookalike
+-- args --
+get
+https://notdefault.example.com/
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'https://notdefault.example.com/': no entry found

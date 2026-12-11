@@ -1,0 +1,16 @@
+-- name --
+config/unset-lock-timeout
+-- args --
+config
+unset
+lock_timeout
+-- account --
+alice
+-- setup --
+configured
+-- prep --
+config set lock_timeout 9999
+-- exit --
+0
+-- stdout --
+-- stderr --

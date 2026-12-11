@@ -1,0 +1,11 @@
+-- name --
+mutate/edit-login-empty-stdin
+-- args --
+edit
+gitlab
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

@@ -1,0 +1,19 @@
+-- name --
+auth/unlock-wrong3-bob
+-- args --
+unlock
+-- account --
+bob
+-- setup --
+locked
+-- pinentry --
+wrong3
+-- dialogue --
+GETPIN title="rbw" prompt="Master Password" desc="Unlock the local database for 'rbw'" error="" reply=pin
+GETPIN title="rbw" prompt="Master Password" desc="Unlock the local database for 'rbw'" error="Password is incorrect. Try again. (attempt 2/3)" reply=pin
+GETPIN title="rbw" prompt="Master Password" desc="Unlock the local database for 'rbw'" error="Password is incorrect. Try again. (attempt 3/3)" reply=pin
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw unlock: failed to unlock database: Password is incorrect. Try again.

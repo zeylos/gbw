@@ -1,0 +1,16 @@
+-- name --
+config/unset-sso-id
+-- args --
+config
+unset
+sso_id
+-- account --
+alice
+-- setup --
+configured
+-- prep --
+config set sso_id value-sso-id
+-- exit --
+0
+-- stdout --
+-- stderr --

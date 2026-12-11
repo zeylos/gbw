@@ -1,0 +1,12 @@
+-- name --
+get/default-nouser
+-- args --
+get
+nouser
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-nouser
+-- stderr --

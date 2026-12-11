@@ -1,0 +1,20 @@
+-- name --
+misc/config-set-missing
+-- args --
+config
+set
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+2
+-- stdout --
+-- stderr --
+error: the following required arguments were not provided:
+  <KEY>
+  <VALUE>
+
+Usage: rbw config set <KEY> <VALUE>
+
+For more information, try '--help'.

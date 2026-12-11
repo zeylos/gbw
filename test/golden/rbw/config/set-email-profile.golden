@@ -1,0 +1,17 @@
+-- name --
+config/set-email-profile
+-- args --
+config
+set
+email
+profile@example.com
+-- env --
+@PROFILE=work
+-- account --
+alice
+-- setup --
+configured
+-- exit --
+0
+-- stdout --
+-- stderr --

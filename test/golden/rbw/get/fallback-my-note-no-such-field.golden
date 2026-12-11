@@ -1,0 +1,13 @@
+-- name --
+get/fallback-my-note-no-such-field
+-- args --
+get
+my-note
+--field
+no-such-field
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

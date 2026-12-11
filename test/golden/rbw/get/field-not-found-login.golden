@@ -1,0 +1,13 @@
+-- name --
+get/field-not-found-login
+-- args --
+get
+itemkey-entry
+--field
+bogus
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

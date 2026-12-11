@@ -1,0 +1,31 @@
+-- name --
+get/raw-uri-hostport
+-- args --
+get
+uri-hostport
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/uri-hostport@u>",
+  "folder": null,
+  "name": "uri-hostport",
+  "data": {
+    "username": "u",
+    "password": "pw-uri",
+    "totp": null,
+    "uris": [
+      {
+        "uri": "hostport.example.org:8080",
+        "match_type": null
+      }
+    ]
+  },
+  "fields": [],
+  "notes": null,
+  "history": []
+}
+-- stderr --

@@ -1,0 +1,16 @@
+-- name --
+mutate/generate-named
+-- args --
+generate
+24
+gen-named
+gen-user
+--folder
+work
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+<generated:all:24>
+-- stderr --

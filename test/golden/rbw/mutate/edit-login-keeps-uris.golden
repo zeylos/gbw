@@ -1,0 +1,13 @@
+-- name --
+mutate/edit-login-keeps-uris
+-- args --
+edit
+uri-multi
+-- stdin --
+pw-multi-edited
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

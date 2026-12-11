@@ -1,0 +1,17 @@
+-- name --
+mutate/edit-login-get-full
+-- args --
+get
+history-entry
+--full
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+edited-pw
+Username: hist
+
+edited notes
+second edited line
+-- stderr --

@@ -1,0 +1,15 @@
+-- name --
+get/bob-mail-full
+-- args --
+get
+bob-mail
+--full
+-- account --
+bob
+-- exit --
+0
+-- stdout --
+pw-bob-mail
+Username: bob@example.com
+URI: https://mail.example.com
+-- stderr --

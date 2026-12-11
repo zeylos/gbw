@@ -1,0 +1,27 @@
+-- name --
+mutate/remove-folder-entry-search
+-- args --
+search
+added
+--fields
+name,folder
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+added-blank	
+added-blank-lines	
+added-crlf	
+added-empty	
+added-folder-new	brandnew
+added-folder-new-2	brandnew
+added-hash	
+added-locked	
+added-long	
+added-nested	work/infra
+added-noagent	
+added-one-uri	
+added-pw-only	
+Ünï-added	
+-- stderr --

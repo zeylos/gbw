@@ -1,0 +1,13 @@
+-- name --
+get/user-unknown
+-- args --
+get
+github
+nobody
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'nobody@github': no entry found

@@ -1,0 +1,17 @@
+-- name --
+auth/register-no-pinentry-rule
+-- args --
+register
+-- account --
+alice
+-- setup --
+configured
+-- pinentry --
+none
+-- dialogue --
+GETPIN title="rbw" prompt="API key client__id" desc="Log in to 127.0.0.1" error="" reply=nomatch
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw register: failed to read client_id from pinentry: pinentry error: no rule matches the dialogue

@@ -1,0 +1,16 @@
+-- name --
+list/extra-arg
+-- args --
+list
+extra
+-- account --
+alice
+-- exit --
+2
+-- stdout --
+-- stderr --
+error: unexpected argument 'extra' found
+
+Usage: rbw list [OPTIONS]
+
+For more information, try '--help'.

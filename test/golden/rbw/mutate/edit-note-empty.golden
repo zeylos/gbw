@@ -1,0 +1,11 @@
+-- name --
+mutate/edit-note-empty
+-- args --
+edit
+empty-note
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

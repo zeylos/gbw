@@ -1,0 +1,13 @@
+-- name --
+get/user-substring
+-- args --
+get
+github
+fo
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-github-nofolder
+-- stderr --

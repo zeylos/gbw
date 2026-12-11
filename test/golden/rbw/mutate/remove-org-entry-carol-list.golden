@@ -1,0 +1,16 @@
+-- name --
+mutate/remove-org-entry-carol-list
+-- args --
+list
+--fields
+name,user
+-- account --
+carol
+-- exit --
+0
+-- stdout --
+carol-added	
+carol-login	carol
+org-login	orguser
+org-reprompt-entry	orgcareful
+-- stderr --

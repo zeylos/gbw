@@ -1,0 +1,12 @@
+-- name --
+get/uri-default-uppercase-host
+-- args --
+get
+https://DEFAULT.EXAMPLE.COM/
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-uri
+-- stderr --

@@ -1,0 +1,15 @@
+-- name --
+get/full-uri-hostport
+-- args --
+get
+uri-hostport
+--full
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-uri
+Username: u
+URI: hostport.example.org:8080
+-- stderr --

@@ -1,0 +1,12 @@
+-- name --
+mutate/remove-org-entry-carol-get
+-- args --
+get
+github
+-- account --
+carol
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'github': no entry found

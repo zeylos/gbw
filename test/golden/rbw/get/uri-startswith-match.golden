@@ -1,0 +1,12 @@
+-- name --
+get/uri-startswith-match
+-- args --
+get
+https://start.example.com/prefix/abc
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-uri
+-- stderr --

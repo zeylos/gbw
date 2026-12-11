@@ -1,0 +1,12 @@
+-- name --
+mutate/edit-login-bob-history
+-- args --
+history
+bob-bank
+-- account --
+bob
+-- exit --
+0
+-- stdout --
+<now>: pw-bob-bank
+-- stderr --

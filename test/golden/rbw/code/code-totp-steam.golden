@@ -1,0 +1,12 @@
+-- name --
+code/code-totp-steam
+-- args --
+code
+totp-steam
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+<totp:5>
+-- stderr --

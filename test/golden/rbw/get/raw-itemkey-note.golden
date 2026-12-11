@@ -1,0 +1,21 @@
+-- name --
+get/raw-itemkey-note
+-- args --
+get
+itemkey-note
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/itemkey-note>",
+  "folder": null,
+  "name": "itemkey-note",
+  "data": null,
+  "fields": [],
+  "notes": "note with item key\nsecond line",
+  "history": []
+}
+-- stderr --

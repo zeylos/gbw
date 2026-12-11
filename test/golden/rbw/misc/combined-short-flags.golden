@@ -1,0 +1,27 @@
+-- name --
+misc/combined-short-flags
+-- args --
+get
+-il
+x
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+1
+-- stdout --
+-- stderr --
+ERROR: Before using rbw, you must configure the email address you would like to use to log in to the server by running:
+
+    rbw config set email <email>
+
+Additionally, if you are using a self-hosted installation, you should run:
+
+    rbw config set base_url <url>
+
+and, if your server has a non-default identity url:
+
+    rbw config set identity_url <url>
+
+rbw get: failed to load config from <tmp>/config/rbw/config.json: No such file or directory (os error 2)

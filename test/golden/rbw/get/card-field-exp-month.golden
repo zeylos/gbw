@@ -1,0 +1,14 @@
+-- name --
+get/card-field-exp-month
+-- args --
+get
+my-card
+--field
+exp_month
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+12
+-- stderr --

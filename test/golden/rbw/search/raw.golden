@@ -1,0 +1,58 @@
+-- name --
+search/raw
+-- args --
+search
+github
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+[
+  {
+    "id": "<id:alice/github@nofolder>",
+    "name": "github",
+    "user": "nofolder",
+    "folder": null,
+    "uris": [],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/personal/github@foo>",
+    "name": "github",
+    "user": "foo",
+    "folder": "personal",
+    "uris": [],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/work/github@bar>",
+    "name": "github",
+    "user": "bar",
+    "folder": "work",
+    "uris": [
+      "https://github.com/login"
+    ],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/work/github@foo>",
+    "name": "github",
+    "user": "foo",
+    "folder": "work",
+    "uris": [
+      "https://github.com/login"
+    ],
+    "type": "Login"
+  },
+  {
+    "id": "<id:org/github@orguser>",
+    "name": "github",
+    "user": "orguser",
+    "folder": null,
+    "uris": [],
+    "type": "Login"
+  }
+]
+-- stderr --

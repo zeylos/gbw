@@ -1,0 +1,14 @@
+-- name --
+get/ssh-field-fingerprint
+-- args --
+get
+ssh-ed25519
+--field
+fingerprint
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+SHA256:ow8nMcam60WSBPX/NEtYzwv/1kDRV0FnMIeoRiCyRrA
+-- stderr --

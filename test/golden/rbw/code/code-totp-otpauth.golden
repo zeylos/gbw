@@ -1,0 +1,12 @@
+-- name --
+code/code-totp-otpauth
+-- args --
+code
+totp-otpauth
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+<totp:8>
+-- stderr --

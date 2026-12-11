@@ -1,0 +1,60 @@
+-- name --
+get/raw-my-identity
+-- args --
+get
+my-identity
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/my-identity>",
+  "folder": null,
+  "name": "my-identity",
+  "data": {
+    "title": "Ms",
+    "first_name": "Alice",
+    "middle_name": "Q",
+    "last_name": "Example",
+    "address1": "1 Test Street",
+    "address2": "Floor 2",
+    "address3": "Room 3",
+    "city": "Testville",
+    "state": "TS",
+    "postal_code": "12345",
+    "country": "FR",
+    "phone": "+33 1 23 45 67 89",
+    "email": "alice.identity@example.com",
+    "ssn": "078-05-1120",
+    "license_number": "D9876543",
+    "passport_number": "X1234567",
+    "username": "alice-id"
+  },
+  "fields": [
+    {
+      "name": "custom-text",
+      "value": "custom text value",
+      "type": "text"
+    },
+    {
+      "name": "custom-hidden",
+      "value": "custom hidden value",
+      "type": "hidden"
+    },
+    {
+      "name": "address1",
+      "value": "custom-address1",
+      "type": "text"
+    },
+    {
+      "name": "email",
+      "value": "custom-email-shadowed",
+      "type": "text"
+    }
+  ],
+  "notes": null,
+  "history": []
+}
+-- stderr --

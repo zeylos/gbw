@@ -1,0 +1,21 @@
+-- name --
+mutate/edit-note-hash-lines-get-raw
+-- args --
+get
+empty-note
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/empty-note>",
+  "folder": null,
+  "name": "empty-note",
+  "data": null,
+  "fields": [],
+  "notes": "kept",
+  "history": []
+}
+-- stderr --

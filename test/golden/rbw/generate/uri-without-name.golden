@@ -1,0 +1,14 @@
+-- name --
+generate/uri-without-name
+-- args --
+generate
+10
+--uri
+https://x.example.com
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+<generated:all:10>
+-- stderr --

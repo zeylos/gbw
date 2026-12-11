@@ -1,0 +1,17 @@
+-- name --
+mutate/edit-login-keeps-totp-full
+-- args --
+get
+totp-bare
+--full
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-totp-edited
+Username: totp-user
+TOTP Secret: JBSWY3DPEHPK3PXP
+
+note on totp
+-- stderr --

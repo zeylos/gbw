@@ -1,0 +1,12 @@
+-- name --
+get/uri-domain-subdomain
+-- args --
+get
+https://x.www.domain.example.com/
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-uri
+-- stderr --

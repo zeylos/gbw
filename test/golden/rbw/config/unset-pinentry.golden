@@ -1,0 +1,16 @@
+-- name --
+config/unset-pinentry
+-- args --
+config
+unset
+pinentry
+-- account --
+alice
+-- setup --
+configured
+-- prep --
+config set pinentry value-pinentry
+-- exit --
+0
+-- stdout --
+-- stderr --

@@ -1,0 +1,13 @@
+-- name --
+get/custom-field-nosuch
+-- args --
+get
+fields-entry
+--field
+nosuch
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

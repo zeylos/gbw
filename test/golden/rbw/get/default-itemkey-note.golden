@@ -1,0 +1,13 @@
+-- name --
+get/default-itemkey-note
+-- args --
+get
+itemkey-note
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+note with item key
+second line
+-- stderr --

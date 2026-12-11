@@ -1,0 +1,13 @@
+-- name --
+generate/flag-before-len
+-- args --
+generate
+--no-symbols
+12
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+<generated:nosymbols:12>
+-- stderr --

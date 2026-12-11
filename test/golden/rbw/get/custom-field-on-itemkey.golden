@@ -1,0 +1,13 @@
+-- name --
+get/custom-field-on-itemkey
+-- args --
+get
+itemkey-entry
+--field
+anything
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

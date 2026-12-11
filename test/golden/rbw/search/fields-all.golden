@@ -1,0 +1,18 @@
+-- name --
+search/fields-all
+-- args --
+search
+github
+--fields
+id,name,user,folder,type
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+<id:alice/github@nofolder>	github	nofolder		Login
+<id:alice/personal/github@foo>	github	foo	personal	Login
+<id:alice/work/github@bar>	github	bar	work	Login
+<id:alice/work/github@foo>	github	foo	work	Login
+<id:org/github@orguser>	github	orguser		Login
+-- stderr --

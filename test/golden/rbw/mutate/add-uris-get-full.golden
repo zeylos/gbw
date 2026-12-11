@@ -1,0 +1,16 @@
+-- name --
+mutate/add-uris-get-full
+-- args --
+get
+added-uris
+--full
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-added-uris
+Username: uri-user
+URI: https://a.example.com/x
+URI: https://b.example.org
+-- stderr --

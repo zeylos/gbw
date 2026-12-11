@@ -1,0 +1,13 @@
+-- name --
+mutate/remove-folder-entry
+-- args --
+remove
+added-folder-existing
+--folder
+work
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

@@ -1,0 +1,15 @@
+-- name --
+mutate/generate-numbers
+-- args --
+generate
+14
+gen-numbers
+nu
+--only-numbers
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+<generated:numbers:14>
+-- stderr --

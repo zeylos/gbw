@@ -1,0 +1,25 @@
+-- name --
+misc/help-short-edit
+-- args --
+edit
+-h
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+0
+-- stdout --
+Modify an existing password
+
+Usage: rbw edit [OPTIONS] <NEEDLE> [USER]
+
+Arguments:
+  <NEEDLE>  Name, URI or UUID of the entry to display
+  [USER]    Username of the entry to display
+
+Options:
+      --folder <FOLDER>  Folder name to search in
+  -i, --ignorecase       Ignore case
+  -h, --help             Print help (see more with '--help')
+-- stderr --

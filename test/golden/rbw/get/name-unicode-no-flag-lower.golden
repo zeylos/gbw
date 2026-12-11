@@ -1,0 +1,12 @@
+-- name --
+get/name-unicode-no-flag-lower
+-- args --
+get
+café ünïcödé 日本語
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'café ünïcödé 日本語': no entry found

@@ -1,0 +1,13 @@
+-- name --
+list/fields-trailing-comma
+-- args --
+list
+--fields
+name,
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw list: unknown field 

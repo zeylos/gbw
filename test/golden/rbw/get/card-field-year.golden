@@ -1,0 +1,14 @@
+-- name --
+get/card-field-year
+-- args --
+get
+my-card
+--field
+year
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+2030
+-- stderr --

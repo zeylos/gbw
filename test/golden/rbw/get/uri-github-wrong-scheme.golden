@@ -1,0 +1,12 @@
+-- name --
+get/uri-github-wrong-scheme
+-- args --
+get
+http://github.com/
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'http://github.com/': no entry found

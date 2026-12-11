@@ -1,0 +1,15 @@
+-- name --
+config/set-lock-timeout-7200
+-- args --
+config
+set
+lock_timeout
+7200
+-- account --
+alice
+-- setup --
+configured
+-- exit --
+0
+-- stdout --
+-- stderr --

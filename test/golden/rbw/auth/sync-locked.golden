@@ -1,0 +1,12 @@
+-- name --
+auth/sync-locked
+-- args --
+sync
+-- account --
+alice
+-- setup --
+locked
+-- exit --
+0
+-- stdout --
+-- stderr --

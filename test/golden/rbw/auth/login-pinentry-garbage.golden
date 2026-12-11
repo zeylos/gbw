@@ -1,0 +1,17 @@
+-- name --
+auth/login-pinentry-garbage
+-- args --
+login
+-- account --
+alice
+-- setup --
+configured
+-- pinentry --
+garbage
+-- pinentry-process --
+argv=["--timeout" "0"] env=[]
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw login: failed to read password from pinentry: failed to parse pinentry output ("this is not an assuan reply\n")

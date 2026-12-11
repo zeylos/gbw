@@ -1,0 +1,15 @@
+-- name --
+mutate/add-hash-get-full
+-- args --
+get
+added-hash
+--full
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+#notacomment
+
+notes
+-- stderr --

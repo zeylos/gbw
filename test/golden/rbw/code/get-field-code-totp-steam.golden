@@ -1,0 +1,14 @@
+-- name --
+code/get-field-code-totp-steam
+-- args --
+get
+totp-steam
+-f
+code
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+<totp:5>
+-- stderr --

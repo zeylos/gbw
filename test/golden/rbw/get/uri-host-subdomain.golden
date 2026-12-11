@@ -1,0 +1,12 @@
+-- name --
+get/uri-host-subdomain
+-- args --
+get
+https://sub.host.example.com:8443/
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'https://sub.host.example.com:8443/': no entry found

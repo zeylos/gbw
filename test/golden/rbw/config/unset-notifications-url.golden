@@ -1,0 +1,16 @@
+-- name --
+config/unset-notifications-url
+-- args --
+config
+unset
+notifications_url
+-- account --
+alice
+-- setup --
+configured
+-- prep --
+config set notifications_url value-notifications-url
+-- exit --
+0
+-- stdout --
+-- stderr --

@@ -1,0 +1,19 @@
+-- name --
+misc/help-short-unlock
+-- args --
+unlock
+-h
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+0
+-- stdout --
+Unlock the local Bitwarden database
+
+Usage: rbw unlock
+
+Options:
+  -h, --help  Print help
+-- stderr --

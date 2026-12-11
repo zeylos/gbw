@@ -1,0 +1,14 @@
+-- name --
+mutate/generate-no-symbols
+-- args --
+generate
+16
+gen-nosym
+--no-symbols
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+<generated:nosymbols:16>
+-- stderr --

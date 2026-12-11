@@ -1,0 +1,17 @@
+-- name --
+auth/unlock-wrong-then-right
+-- args --
+unlock
+-- account --
+alice
+-- setup --
+locked
+-- pinentry --
+wrong-then-right
+-- dialogue --
+GETPIN title="rbw" prompt="Master Password" desc="Unlock the local database for 'rbw'" error="" reply=pin
+GETPIN title="rbw" prompt="Master Password" desc="Unlock the local database for 'rbw'" error="Password is incorrect. Try again. (attempt 2/3)" reply=pin
+-- exit --
+0
+-- stdout --
+-- stderr --

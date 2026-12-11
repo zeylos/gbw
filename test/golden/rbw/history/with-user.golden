@@ -1,0 +1,14 @@
+-- name --
+history/with-user
+-- args --
+history
+history-entry
+hist
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+2024-06-01T12:00:00.000000Z: pw-history-old-2
+2023-01-15T08:30:00.000000Z: pw-history-old-1
+-- stderr --

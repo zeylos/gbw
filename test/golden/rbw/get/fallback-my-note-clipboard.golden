@@ -1,0 +1,14 @@
+-- name --
+get/fallback-my-note-clipboard
+-- args --
+get
+my-note
+--field
+custom-text
+-c
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

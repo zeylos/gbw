@@ -1,0 +1,12 @@
+-- name --
+mutate/generate-nonconfusables-get
+-- args --
+get
+gen-nonconf
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+<generated:gen4>
+-- stderr --

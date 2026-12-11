@@ -1,0 +1,18 @@
+-- name --
+mutate/add-uris
+-- args --
+add
+added-uris
+uri-user
+--uri
+https://a.example.com/x
+--uri
+https://b.example.org
+-- stdin --
+pw-added-uris
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

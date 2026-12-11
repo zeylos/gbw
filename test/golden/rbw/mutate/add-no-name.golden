@@ -1,0 +1,18 @@
+-- name --
+mutate/add-no-name
+-- args --
+add
+-- stdin --
+pw
+-- account --
+alice
+-- exit --
+2
+-- stdout --
+-- stderr --
+error: the following required arguments were not provided:
+  <NAME>
+
+Usage: rbw add <NAME> [USER]
+
+For more information, try '--help'.

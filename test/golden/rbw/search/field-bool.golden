@@ -1,0 +1,12 @@
+-- name --
+search/field-bool
+-- args --
+search
+true
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+fields-entry
+-- stderr --

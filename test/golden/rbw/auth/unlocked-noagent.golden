@@ -1,0 +1,13 @@
+-- name --
+auth/unlocked-noagent
+-- args --
+unlocked
+-- account --
+alice
+-- setup --
+noagent
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw unlocked: agent not running

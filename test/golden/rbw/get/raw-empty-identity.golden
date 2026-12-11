@@ -1,0 +1,39 @@
+-- name --
+get/raw-empty-identity
+-- args --
+get
+empty-identity
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/empty-identity>",
+  "folder": null,
+  "name": "empty-identity",
+  "data": {
+    "title": null,
+    "first_name": null,
+    "middle_name": null,
+    "last_name": null,
+    "address1": null,
+    "address2": null,
+    "address3": null,
+    "city": "Nowhere",
+    "state": null,
+    "postal_code": null,
+    "country": null,
+    "phone": null,
+    "email": null,
+    "ssn": null,
+    "license_number": null,
+    "passport_number": null,
+    "username": null
+  },
+  "fields": [],
+  "notes": null,
+  "history": []
+}
+-- stderr --

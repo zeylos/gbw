@@ -1,0 +1,14 @@
+-- name --
+get/full-history-six
+-- args --
+get
+history-six
+--full
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-history6-current
+Username: hist6
+-- stderr --

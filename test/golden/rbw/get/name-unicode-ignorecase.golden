@@ -1,0 +1,13 @@
+-- name --
+get/name-unicode-ignorecase
+-- args --
+get
+-i
+café ünïcödé 日本語
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-unicode-é
+-- stderr --

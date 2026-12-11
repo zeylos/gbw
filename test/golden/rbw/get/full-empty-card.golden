@@ -1,0 +1,14 @@
+-- name --
+get/full-empty-card
+-- args --
+get
+empty-card
+--full
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+Brand: Visa
+-- stderr --
+entry for 'empty-card' had no card number

@@ -1,0 +1,26 @@
+-- name --
+mutate/add-folder-nested-get-raw
+-- args --
+get
+added-nested
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/work/infra/added-nested>",
+  "folder": "work/infra",
+  "name": "added-nested",
+  "data": {
+    "username": null,
+    "password": "pw-nested",
+    "totp": null,
+    "uris": []
+  },
+  "fields": [],
+  "notes": null,
+  "history": []
+}
+-- stderr --

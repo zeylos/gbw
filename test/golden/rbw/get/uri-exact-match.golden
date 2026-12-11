@@ -1,0 +1,12 @@
+-- name --
+get/uri-exact-match
+-- args --
+get
+https://exact.example.com/exact
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-uri
+-- stderr --

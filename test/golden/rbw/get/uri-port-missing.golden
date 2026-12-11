@@ -1,0 +1,12 @@
+-- name --
+get/uri-port-missing
+-- args --
+get
+https://port.example.com/login
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'https://port.example.com/login': no entry found

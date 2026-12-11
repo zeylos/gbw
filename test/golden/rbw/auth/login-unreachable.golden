@@ -1,0 +1,17 @@
+-- name --
+auth/login-unreachable
+-- args --
+login
+-- account --
+alice
+-- setup --
+configured
+-- prep --
+config set base_url http://127.0.0.1:1
+-- dialogue --
+GETPIN title="rbw" prompt="Master Password" desc="Log in to 127.0.0.1" error="" reply=pin
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw login: failed to log in to bitwarden instance: error making api request: error sending request for url (http://127.0.0.1:1/identity/accounts/prelogin): client error (Connect): tcp connect error: Connection refused (os error 111)

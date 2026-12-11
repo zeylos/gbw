@@ -1,0 +1,18 @@
+-- name --
+list/carol-locked
+-- args --
+list
+-- account --
+carol
+-- setup --
+locked
+-- dialogue --
+GETPIN title="rbw" prompt="Master Password" desc="Unlock the local database for 'rbw'" error="" reply=pin
+-- exit --
+0
+-- stdout --
+carol-login
+github
+org-login
+org-reprompt-entry
+-- stderr --

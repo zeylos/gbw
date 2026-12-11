@@ -1,0 +1,12 @@
+-- name --
+get/uri-domain-exact-host
+-- args --
+get
+https://www.domain.example.com/zzz
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-uri
+-- stderr --

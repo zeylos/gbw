@@ -1,0 +1,12 @@
+-- name --
+get/default-itemkey-entry
+-- args --
+get
+itemkey-entry
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-itemkey
+-- stderr --

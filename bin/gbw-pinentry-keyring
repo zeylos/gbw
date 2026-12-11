@@ -1,0 +1,237 @@
+#!/bin/bash
+# Based on rbw's rbw-pinentry-keyring (MIT, Copyright (c) 2021 by Jesse Luehrs).
+#
+# SECURITY NOTE: this optional script stores the master password of the
+# vault in the Secret Service keyring, as plain text. Any program that runs
+# in your unlocked desktop session can read it. The script trades security
+# for convenience. Do not use it if you cannot accept this risk.
+#
+# Set it as the "pinentry" value of gbw. It answers the prompt "Master
+# Password" from the keyring. It sends all other prompts to the real
+# "pinentry" program.
+set -euo pipefail
+
+if [[ -z ${GBW_PROFILE:-} ]]; then
+	profile=gbw
+else
+	profile=gbw-$GBW_PROFILE
+fi
+
+help() {
+	cat <<EOHELP
+Usage: gbw-pinentry-keyring [options]
+
+Use this script as the pinentry of gbw. It stores the master password in your keyring.
+
+Options:
+  -h, --help, help     Display this help message
+  -c, --clear, clear   Clear the stored master password from the keyring
+
+Notes:
+  - Install "secret-tool" to access the keyring.
+  - Set "gbw-pinentry-keyring" as the "pinentry" value: gbw config set pinentry gbw-pinentry-keyring
+  - The keyring holds the master password as plain text. Protect your keyring.
+  - Set GBW_PROFILE to select a profile. Run "clear" with the same GBW_PROFILE.
+  - The script stores one password for each profile. The profile name is "$profile".
+  - The script clears a stored password that gbw reports as wrong (SETERROR) and asks again.
+
+Manual setup:
+  printf '%s' MASTER_PASSWORD | secret-tool store --label="$profile master password" application gbw profile "$profile" type master_password
+EOHELP
+}
+
+clear_secret() {
+	secret-tool clear application gbw profile "$profile" type master_password
+}
+
+# Assuan escapes: % -> %25, CR -> %0D, LF -> %0A.
+encode() {
+	local s=$1
+	s=${s//%/%25}
+	s=${s//$'\r'/%0D}
+	s=${s//$'\n'/%0A}
+	REPLY=$s
+}
+
+# Decode %XX. Sets REPLY. Fails for a bad escape or for %00.
+decode() {
+	local s=$1 out='' h
+	while [[ $s == *%* ]]; do
+		out+=${s%%%*}
+		s=${s#*%}
+		h=${s:0:2}
+		[[ $h =~ ^[0-9A-Fa-f]{2}$ && $h != 00 ]] || return 1
+		printf -v h '%b' "\\x$h"
+		out+=$h
+		s=${s:2}
+	done
+	REPLY=$out$s
+}
+
+store_secret() {
+	printf '%s' "$1" | secret-tool store --label="$profile master password" \
+		application gbw profile "$profile" type master_password >/dev/null 2>&1 || true
+}
+
+# Run the real pinentry with the saved SET lines and one action.
+# Sets HAVE_DATA, REPLY_DATA (the D lines without "D ", joined in order) and REPLY_ERR (the first ERR line).
+run_pinentry() {
+	local action=$1 line replies=0
+	local -a input=("${options[@]}" "${sets[@]}" "$action")
+	shift
+	HAVE_DATA='' REPLY_DATA='' REPLY_ERR=''
+	while IFS= read -r line; do
+		case $line in
+			"D "*)
+				HAVE_DATA=1
+				REPLY_DATA+=${line:2}
+				;;
+			OK*)
+				replies=$((replies + 1))
+				;;
+			ERR*)
+				replies=$((replies + 1))
+				# A pinentry that refuses an option must not fail the dialogue (reply 1 is the greeting).
+				[[ $replies -le $((${#options[@]} + 1)) ]] && continue
+				[[ -n $REPLY_ERR ]] || REPLY_ERR=$line
+				;;
+		esac
+	done < <(printf '%s\n' "${input[@]}" | pinentry "$@" || true)
+}
+
+# Print a value as D lines of at most 250 characters (the Assuan line limit is 1000 bytes), without a cut inside
+# a percent escape, and then OK.
+emit_data() {
+	local s=$1 chunk
+	while [[ ${#s} -gt 250 ]]; do
+		chunk=${s:0:250}
+		case $chunk in
+			*%) chunk=${chunk%\%} ;;
+			*%[0-9A-Fa-f]) chunk=${chunk%\%?} ;;
+		esac
+		printf 'D %s\n' "$chunk"
+		s=${s:${#chunk}}
+	done
+	printf 'D %s\nOK\n' "$s"
+}
+
+reply_cancel() {
+	printf '%s\n' "${REPLY_ERR:-ERR 83886179 Operation cancelled}"
+}
+
+# "getpin" reads the variables "sets" and "error_seen" of "assuan".
+getpin() {
+	local prompt='' line secret status=0
+	for line in "${sets[@]}"; do
+		[[ $line == "SETPROMPT "* ]] && prompt=${line#SETPROMPT }
+	done
+
+	if [[ $prompt != "Master Password" ]]; then
+		run_pinentry GETPIN "$@"
+		if [[ -z $HAVE_DATA ]]; then
+			reply_cancel
+		else
+			emit_data "$REPLY_DATA"
+		fi
+		return
+	fi
+
+	if [[ -n $error_seen ]]; then
+		# The stored password was wrong. Remove it and ask again.
+		clear_secret >/dev/null 2>&1 || true
+		status=1
+	else
+		# The added "x" keeps trailing newlines of the secret.
+		secret=$(secret-tool lookup application gbw profile "$profile" type master_password 2>/dev/null && printf x) || status=$?
+		if [[ $status -eq 0 ]]; then
+			secret=${secret%x}
+			if [[ -n $secret ]]; then
+				encode "$secret"
+				emit_data "$REPLY"
+				return
+			fi
+			status=1
+		fi
+	fi
+
+	encode "Please enter the master password for '$profile'"
+	local -a sets=("SETTITLE gbw" "SETPROMPT Master Password" "SETDESC $REPLY")
+	for line in "${asked_sets[@]}"; do
+		[[ $line == SETERROR* ]] && sets+=("$line")
+	done
+	run_pinentry GETPIN "$@"
+	if [[ -z $HAVE_DATA ]]; then
+		reply_cancel
+		return
+	fi
+	# Store only after a clean miss or a rejected password, not after a keyring failure.
+	if [[ $status -eq 1 ]] && decode "$REPLY_DATA" && [[ -n $REPLY ]]; then
+		store_secret "$REPLY"
+	fi
+	emit_data "$REPLY_DATA"
+}
+
+assuan() {
+	local line command
+	local -a sets=() options=()
+	local error_seen=
+	printf 'OK\n'
+	while IFS= read -r line; do
+		line=${line%$'\r'}
+		command=${line%% *}
+		case $command in
+			SETTITLE | SETDESC | SETPROMPT | SETOK | SETCANCEL | SETNOTOK)
+				sets+=("$line")
+				printf 'OK\n'
+				;;
+			SETERROR)
+				sets+=("$line")
+				error_seen=1
+				printf 'OK\n'
+				;;
+			OPTION)
+				[[ $line == "OPTION lc-ctype="* ]] && options=("$line")
+				printf 'OK\n'
+				;;
+			NOP)
+				printf 'OK\n'
+				;;
+			RESET)
+				sets=()
+				error_seen=
+				printf 'OK\n'
+				;;
+			GETPIN)
+				asked_sets=("${sets[@]}")
+				getpin "$@"
+				sets=()
+				error_seen=
+				;;
+			CONFIRM)
+				run_pinentry CONFIRM "$@"
+				if [[ -n $REPLY_ERR ]]; then printf '%s\n' "$REPLY_ERR"; else printf 'OK\n'; fi
+				sets=()
+				error_seen=
+				;;
+			BYE)
+				printf 'OK closing connection\n'
+				exit 0
+				;;
+			*)
+				printf 'ERR 83886355 Unknown command\n'
+				;;
+		esac
+	done
+}
+
+case ${1:-} in
+	-h | --help | help)
+		help
+		;;
+	-c | --clear | clear)
+		clear_secret
+		;;
+	*)
+		assuan "$@"
+		;;
+esac

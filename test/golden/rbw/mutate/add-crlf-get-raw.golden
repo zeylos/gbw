@@ -1,0 +1,26 @@
+-- name --
+mutate/add-crlf-get-raw
+-- args --
+get
+added-crlf
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/added-crlf>",
+  "folder": null,
+  "name": "added-crlf",
+  "data": {
+    "username": null,
+    "password": "pw-crlf",
+    "totp": null,
+    "uris": []
+  },
+  "fields": [],
+  "notes": "notes-crlf",
+  "history": []
+}
+-- stderr --

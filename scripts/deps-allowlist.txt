@@ -1,0 +1,16 @@
+github.com/zeylos/gbw
+github.com/spf13/cobra
+github.com/spf13/pflag
+github.com/inconshreveable/mousetrap
+github.com/cpuguy83/go-md2man/v2
+github.com/russross/blackfriday/v2
+go.yaml.in/yaml/v3
+gopkg.in/check.v1
+github.com/coder/websocket
+github.com/fxamacker/cbor/v2
+github.com/x448/float16
+golang.org/x/crypto
+golang.org/x/sys
+golang.org/x/term
+golang.org/x/net
+golang.org/x/text

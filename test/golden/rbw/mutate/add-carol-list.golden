@@ -1,0 +1,17 @@
+-- name --
+mutate/add-carol-list
+-- args --
+list
+--fields
+name,folder
+-- account --
+carol
+-- exit --
+0
+-- stdout --
+carol-added	carolfolder
+carol-login	
+github	
+org-login	
+org-reprompt-entry	
+-- stderr --

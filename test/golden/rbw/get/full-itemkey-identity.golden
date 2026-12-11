@@ -1,0 +1,17 @@
+-- name --
+get/full-itemkey-identity
+-- args --
+get
+itemkey-identity
+--full
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+Key Holder
+City: Keytown
+Email: key@example.com
+
+identity with item key
+-- stderr --

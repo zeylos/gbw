@@ -1,0 +1,13 @@
+-- name --
+mutate/edit-login-itemkey-get-raw
+-- args --
+get
+itemkey-entry
+--raw
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'itemkey-entry': failed to decrypt: failed to decrypt encrypted secret: invalid mac

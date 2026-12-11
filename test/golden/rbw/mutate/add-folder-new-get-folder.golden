@@ -1,0 +1,14 @@
+-- name --
+mutate/add-folder-new-get-folder
+-- args --
+get
+added-folder-new
+--folder
+brandnew
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-folder-new
+-- stderr --

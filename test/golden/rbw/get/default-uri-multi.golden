@@ -1,0 +1,12 @@
+-- name --
+get/default-uri-multi
+-- args --
+get
+uri-multi
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-uri
+-- stderr --

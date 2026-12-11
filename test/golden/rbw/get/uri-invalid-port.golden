@@ -1,0 +1,12 @@
+-- name --
+get/uri-invalid-port
+-- args --
+get
+https://default.example.com:99999/
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'https://default.example.com:99999/': no entry found

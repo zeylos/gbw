@@ -1,0 +1,14 @@
+-- name --
+mutate/generate-named-bob
+-- args --
+generate
+10
+gen-bob
+--no-symbols
+-- account --
+bob
+-- exit --
+0
+-- stdout --
+<generated:nosymbols:10>
+-- stderr --

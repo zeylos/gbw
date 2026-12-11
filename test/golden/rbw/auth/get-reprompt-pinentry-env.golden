@@ -1,0 +1,19 @@
+-- name --
+auth/get-reprompt-pinentry-env
+-- args --
+get
+reprompt-entry
+-- env --
+@TTY=/dev/pts/97
+DISPLAY=:97
+-- account --
+alice
+-- dialogue --
+GETPIN title="rbw" prompt="Master Password" desc="Accessing this entry requires the master password" error="" reply=pin
+-- pinentry-process --
+argv=["--timeout" "0" "--ttyname" "/dev/pts/97" "--display" ":97"] env=["DISPLAY=:97"]
+-- exit --
+0
+-- stdout --
+pw-reprompt
+-- stderr --

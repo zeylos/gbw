@@ -1,0 +1,51 @@
+-- name --
+get/prec-raw-field
+-- args --
+get
+my-card
+--raw
+--field
+number
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/personal/my-card>",
+  "folder": "personal",
+  "name": "my-card",
+  "data": {
+    "cardholder_name": "Alice Example",
+    "number": "4111111111111111",
+    "brand": "Visa",
+    "exp_month": "12",
+    "exp_year": "2030",
+    "code": "123"
+  },
+  "fields": [
+    {
+      "name": "custom-text",
+      "value": "custom text value",
+      "type": "text"
+    },
+    {
+      "name": "custom-hidden",
+      "value": "custom hidden value",
+      "type": "hidden"
+    },
+    {
+      "name": "code",
+      "value": "custom-code",
+      "type": "text"
+    },
+    {
+      "name": "number",
+      "value": "custom-number-shadowed",
+      "type": "text"
+    }
+  ],
+  "notes": "card notes",
+  "history": []
+}
+-- stderr --

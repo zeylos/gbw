@@ -1,0 +1,47 @@
+-- name --
+list/carol-raw
+-- args --
+list
+--raw
+-- account --
+carol
+-- exit --
+0
+-- stdout --
+[
+  {
+    "id": "<id:carol/carol-login@carol>",
+    "name": "carol-login",
+    "user": "carol",
+    "folder": null,
+    "uris": [],
+    "type": "Login"
+  },
+  {
+    "id": "<id:org/github@orguser>",
+    "name": "github",
+    "user": "orguser",
+    "folder": null,
+    "uris": [],
+    "type": "Login"
+  },
+  {
+    "id": "<id:org/org-login@orguser>",
+    "name": "org-login",
+    "user": "orguser",
+    "folder": null,
+    "uris": [
+      "https://org.example.com"
+    ],
+    "type": "Login"
+  },
+  {
+    "id": "<id:org/org-reprompt-entry@orgcareful>",
+    "name": "org-reprompt-entry",
+    "user": "orgcareful",
+    "folder": null,
+    "uris": [],
+    "type": "Login"
+  }
+]
+-- stderr --

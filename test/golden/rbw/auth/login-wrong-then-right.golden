@@ -1,0 +1,17 @@
+-- name --
+auth/login-wrong-then-right
+-- args --
+login
+-- account --
+alice
+-- setup --
+configured
+-- pinentry --
+wrong-then-right
+-- dialogue --
+GETPIN title="rbw" prompt="Master Password" desc="Log in to 127.0.0.1" error="" reply=pin
+GETPIN title="rbw" prompt="Master Password" desc="Log in to 127.0.0.1" error="Username or password is incorrect. Try again (attempt 2/3)" reply=pin
+-- exit --
+0
+-- stdout --
+-- stderr --

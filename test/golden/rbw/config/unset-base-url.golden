@@ -1,0 +1,16 @@
+-- name --
+config/unset-base-url
+-- args --
+config
+unset
+base_url
+-- account --
+alice
+-- setup --
+configured
+-- prep --
+config set base_url value-base-url
+-- exit --
+0
+-- stdout --
+-- stderr --

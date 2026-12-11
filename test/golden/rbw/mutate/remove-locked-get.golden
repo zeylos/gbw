@@ -1,0 +1,12 @@
+-- name --
+mutate/remove-locked-get
+-- args --
+get
+added-folder-new-2
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'added-folder-new-2': no entry found

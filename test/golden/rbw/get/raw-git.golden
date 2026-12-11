@@ -1,0 +1,26 @@
+-- name --
+get/raw-git
+-- args --
+get
+git
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/git@gituser>",
+  "folder": null,
+  "name": "git",
+  "data": {
+    "username": "gituser",
+    "password": "pw-git",
+    "totp": null,
+    "uris": []
+  },
+  "fields": [],
+  "notes": null,
+  "history": []
+}
+-- stderr --

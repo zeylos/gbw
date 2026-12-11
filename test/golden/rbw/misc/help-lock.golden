@@ -1,0 +1,19 @@
+-- name --
+misc/help-lock
+-- args --
+lock
+--help
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+0
+-- stdout --
+Lock the password database
+
+Usage: rbw lock
+
+Options:
+  -h, --help  Print help
+-- stderr --

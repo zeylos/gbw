@@ -1,0 +1,17 @@
+-- name --
+auth/login-pinentry-crash
+-- args --
+login
+-- account --
+alice
+-- setup --
+configured
+-- pinentry --
+crash
+-- pinentry-process --
+argv=["--timeout" "0"] env=[]
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw login: failed to read password from pinentry: error reading pinentry output: unexpected EOF

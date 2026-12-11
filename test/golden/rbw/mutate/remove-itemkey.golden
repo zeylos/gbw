@@ -1,0 +1,12 @@
+-- name --
+mutate/remove-itemkey
+-- args --
+remove
+itemkey-entry
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw remove: couldn't find entry for 'itemkey-entry': failed to decrypt: failed to decrypt encrypted secret: invalid mac

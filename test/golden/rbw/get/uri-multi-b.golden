@@ -1,0 +1,12 @@
+-- name --
+get/uri-multi-b
+-- args --
+get
+https://multi-b.example.com/b
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-uri
+-- stderr --

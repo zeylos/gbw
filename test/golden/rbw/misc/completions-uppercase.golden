@@ -1,0 +1,17 @@
+-- name --
+misc/completions-uppercase
+-- args --
+gen-completions
+BASH
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+2
+-- stdout --
+-- stderr --
+error: invalid value 'BASH' for '<SHELL>'
+  [possible values: bash, zsh, fish, powershell, elvish, nushell, fig]
+
+For more information, try '--help'.

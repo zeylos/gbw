@@ -1,0 +1,13 @@
+-- name --
+mutate/add-duplicate-ambiguous
+-- args --
+get
+github
+dup-none
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'dup-none@github': no entry found

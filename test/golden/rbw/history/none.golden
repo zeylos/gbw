@@ -1,0 +1,11 @@
+-- name --
+history/none
+-- args --
+history
+nouser
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

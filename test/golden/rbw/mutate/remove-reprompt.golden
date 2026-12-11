@@ -1,0 +1,11 @@
+-- name --
+mutate/remove-reprompt
+-- args --
+remove
+reprompt-entry
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

@@ -1,0 +1,11 @@
+-- name --
+mutate/edit-login-itemkey-list
+-- args --
+list
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw list: failed to decrypt: failed to decrypt encrypted secret: invalid mac

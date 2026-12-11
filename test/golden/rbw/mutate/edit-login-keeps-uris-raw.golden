@@ -1,0 +1,48 @@
+-- name --
+mutate/edit-login-keeps-uris-raw
+-- args --
+get
+uri-multi
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/uri-multi@u>",
+  "folder": null,
+  "name": "uri-multi",
+  "data": {
+    "username": "u",
+    "password": "pw-multi-edited",
+    "totp": null,
+    "uris": [
+      {
+        "uri": "https://multi-a.example.com",
+        "match_type": null
+      },
+      {
+        "uri": "https://multi-b.example.com/b",
+        "match_type": 1
+      },
+      {
+        "uri": "https://multi-c.example.com/c",
+        "match_type": 3
+      },
+      {
+        "uri": "androidapp://com.example.app",
+        "match_type": null
+      }
+    ]
+  },
+  "fields": [],
+  "notes": null,
+  "history": [
+    {
+      "last_used_date": "<now>",
+      "password": "pw-uri"
+    }
+  ]
+}
+-- stderr --

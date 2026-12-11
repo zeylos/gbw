@@ -1,0 +1,13 @@
+-- name --
+search/uri-scheme
+-- args --
+search
+https://github.com
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+github
+github
+-- stderr --

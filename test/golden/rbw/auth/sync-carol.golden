@@ -1,0 +1,10 @@
+-- name --
+auth/sync-carol
+-- args --
+sync
+-- account --
+carol
+-- exit --
+0
+-- stdout --
+-- stderr --

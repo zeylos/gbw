@@ -1,0 +1,19 @@
+-- name --
+generate/unknown-flag
+-- args --
+generate
+10
+--bogus
+-- account --
+alice
+-- exit --
+2
+-- stdout --
+-- stderr --
+error: unexpected argument '--bogus' found
+
+  tip: to pass '--bogus' as a value, use '-- --bogus'
+
+Usage: rbw generate <LEN> [NAME] [USER]
+
+For more information, try '--help'.

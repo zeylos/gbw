@@ -1,0 +1,17 @@
+-- name --
+get/reprompt-org-carol-cancel
+-- args --
+get
+org-reprompt-entry
+-- account --
+carol
+-- pinentry --
+cancel
+-- dialogue --
+GETPIN title="rbw" prompt="Master Password" desc="Accessing this entry requires the master password" error="" reply=cancel
+-- exit --
+0
+-- stdout --
+-- stderr --
+WARN: failed to decrypt password: failed to decrypt: failed to read password from pinentry: pinentry cancelled
+entry for 'org-reprompt-entry' had no password

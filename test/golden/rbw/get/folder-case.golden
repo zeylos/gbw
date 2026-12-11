@@ -1,0 +1,15 @@
+-- name --
+get/folder-case
+-- args --
+get
+github
+foo
+--folder
+Personal
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'foo@github': no entry found

@@ -1,0 +1,14 @@
+-- name --
+get/user-case-flag
+-- args --
+get
+-i
+github
+FOO
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'FOO@github': multiple entries found: foo@github, foo@github

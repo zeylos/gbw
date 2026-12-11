@@ -1,0 +1,14 @@
+-- name --
+get/itemkey-identity-field-city
+-- args --
+get
+itemkey-identity
+--field
+city
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+Keytown
+-- stderr --

@@ -1,0 +1,20 @@
+-- name --
+search/noagent
+-- args --
+search
+github
+-- account --
+alice
+-- setup --
+noagent
+-- dialogue --
+GETPIN title="rbw" prompt="Master Password" desc="Unlock the local database for 'rbw'" error="" reply=pin
+-- exit --
+0
+-- stdout --
+github
+github
+github
+github
+github
+-- stderr --

@@ -1,0 +1,12 @@
+-- name --
+mutate/remove-ambiguous
+-- args --
+remove
+github
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw remove: couldn't find entry for 'github': multiple entries found: bar@github, foo@github, foo@github, foo@github, nofolder@github, orguser@github

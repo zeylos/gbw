@@ -1,0 +1,16 @@
+# Example udev rules for gbw and FIDO security keys.
+# gbw talks to a key through its hidraw node. A normal user needs access to it.
+#
+# The distribution package is the recommended fix. It also covers more keys:
+#   - systemd ships 60-fido-id.rules, which sets ID_FIDO_TOKEN=1.
+#   - Some distributions use the libu2f-udev or libfido2 packages instead.
+# Use this file only if your distribution has none of these.
+# Passkey mode (PIN and PRF) uses the same hidraw node: it needs no other rule.
+#
+# Install: copy to /etc/udev/rules.d/, then run
+#   udevadm control --reload && udevadm trigger --subsystem-match=hidraw
+# The tag "uaccess" gives the user at the active local session access.
+# It needs a systemd-logind session or an equivalent.
+
+SUBSYSTEM=="hidraw", ENV{ID_FIDO_TOKEN}=="1", TAG+="uaccess"
+SUBSYSTEM=="hidraw", ENV{ID_SECURITY_TOKEN}=="1", TAG+="uaccess"

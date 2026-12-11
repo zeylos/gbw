@@ -1,0 +1,16 @@
+-- name --
+list/unknown-flag
+-- args --
+list
+--bogus
+-- account --
+alice
+-- exit --
+2
+-- stdout --
+-- stderr --
+error: unexpected argument '--bogus' found
+
+Usage: rbw list [OPTIONS]
+
+For more information, try '--help'.

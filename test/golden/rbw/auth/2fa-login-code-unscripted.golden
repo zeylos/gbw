@@ -1,0 +1,18 @@
+-- name --
+auth/2fa-login-code-unscripted
+-- args --
+login
+-- account --
+dave
+-- setup --
+configured
+-- pinentry --
+ok
+-- dialogue --
+GETPIN title="rbw" prompt="Master Password" desc="Log in to 127.0.0.1" error="" reply=pin
+GETPIN title="rbw" prompt="Authenticator App" desc="Enter the 6 digit verification code from your authenticator app." error="" reply=nomatch
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw login: failed to read code from pinentry: pinentry error: no rule matches the dialogue

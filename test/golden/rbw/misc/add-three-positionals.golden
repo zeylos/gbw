@@ -1,0 +1,20 @@
+-- name --
+misc/add-three-positionals
+-- args --
+add
+a
+b
+c
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+2
+-- stdout --
+-- stderr --
+error: unexpected argument 'c' found
+
+Usage: rbw add [OPTIONS] <NAME> [USER]
+
+For more information, try '--help'.

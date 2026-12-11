@@ -1,0 +1,28 @@
+-- name --
+get/list-fields-my-identity
+-- args --
+get
+my-identity
+--list-fields
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+name
+email
+address
+city
+state
+postcode
+country
+phone
+ssn
+license
+passport
+username
+custom-text
+custom-hidden
+address1
+email
+-- stderr --

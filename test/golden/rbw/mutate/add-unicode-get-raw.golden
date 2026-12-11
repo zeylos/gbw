@@ -1,0 +1,26 @@
+-- name --
+mutate/add-unicode-get-raw
+-- args --
+get
+Ünï-added
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/Ünï-added@üser-new>",
+  "folder": null,
+  "name": "Ünï-added",
+  "data": {
+    "username": "üser-new",
+    "password": "pä55wörd-日本",
+    "totp": null,
+    "uris": []
+  },
+  "fields": [],
+  "notes": "nötes ünï",
+  "history": []
+}
+-- stderr --

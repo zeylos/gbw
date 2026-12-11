@@ -1,0 +1,12 @@
+-- name --
+get/uri-startswith-other
+-- args --
+get
+https://start.example.com/other
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'https://start.example.com/other': no entry found

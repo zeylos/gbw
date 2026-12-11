@@ -1,0 +1,26 @@
+-- name --
+get/raw-notes-entry
+-- args --
+get
+notes-entry
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/notes-entry@noter>",
+  "folder": null,
+  "name": "notes-entry",
+  "data": {
+    "username": "noter",
+    "password": "pw-notes",
+    "totp": null,
+    "uris": []
+  },
+  "fields": [],
+  "notes": "first line\nsecond line\n\nfourth line after a blank line",
+  "history": []
+}
+-- stderr --

@@ -1,0 +1,34 @@
+-- name --
+get/raw-login-folder-user
+-- args --
+get
+github
+foo
+--folder
+work
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/work/github@foo>",
+  "folder": "work",
+  "name": "github",
+  "data": {
+    "username": "foo",
+    "password": "pw-github-work-foo",
+    "totp": null,
+    "uris": [
+      {
+        "uri": "https://github.com/login",
+        "match_type": null
+      }
+    ]
+  },
+  "fields": [],
+  "notes": null,
+  "history": []
+}
+-- stderr --

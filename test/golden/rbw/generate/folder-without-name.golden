@@ -1,0 +1,14 @@
+-- name --
+generate/folder-without-name
+-- args --
+generate
+10
+--folder
+work
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+<generated:all:10>
+-- stderr --

@@ -1,0 +1,31 @@
+-- name --
+get/raw-uri-barehost
+-- args --
+get
+uri-barehost
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/uri-barehost@u>",
+  "folder": null,
+  "name": "uri-barehost",
+  "data": {
+    "username": "u",
+    "password": "pw-uri",
+    "totp": null,
+    "uris": [
+      {
+        "uri": "barehost.example.org",
+        "match_type": null
+      }
+    ]
+  },
+  "fields": [],
+  "notes": null,
+  "history": []
+}
+-- stderr --

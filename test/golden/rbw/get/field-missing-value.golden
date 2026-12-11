@@ -1,0 +1,15 @@
+-- name --
+get/field-missing-value
+-- args --
+get
+itemkey-entry
+--field
+-- account --
+alice
+-- exit --
+2
+-- stdout --
+-- stderr --
+error: a value is required for '--field <FIELD>' but none was supplied
+
+For more information, try '--help'.

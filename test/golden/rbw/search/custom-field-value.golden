@@ -1,0 +1,17 @@
+-- name --
+search/custom-field-value
+-- args --
+search
+custom text value
+--fields
+name,type
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+my-card	Card
+my-identity	Identity
+my-note	Note
+ssh-ed25519	SSH Key
+-- stderr --

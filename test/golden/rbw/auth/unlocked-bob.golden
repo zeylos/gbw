@@ -1,0 +1,10 @@
+-- name --
+auth/unlocked-bob
+-- args --
+unlocked
+-- account --
+bob
+-- exit --
+0
+-- stdout --
+-- stderr --

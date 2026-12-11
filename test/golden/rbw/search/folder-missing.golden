@@ -1,0 +1,13 @@
+-- name --
+search/folder-missing
+-- args --
+search
+github
+--folder
+nope
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

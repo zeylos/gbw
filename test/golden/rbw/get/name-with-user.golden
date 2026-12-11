@@ -1,0 +1,13 @@
+-- name --
+get/name-with-user
+-- args --
+get
+name with  spaces
+spacey
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-spaces
+-- stderr --

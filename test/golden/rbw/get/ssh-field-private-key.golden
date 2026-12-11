@@ -1,0 +1,14 @@
+-- name --
+get/ssh-field-private-key
+-- args --
+get
+ssh-ed25519
+--field
+private_key
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+<random:ssh-ed25519:private_key>
+-- stderr --

@@ -1,0 +1,14 @@
+-- name --
+get/fallback-my-card-code
+-- args --
+get
+my-card
+--field
+code
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+custom-code
+-- stderr --

@@ -1,0 +1,22 @@
+-- name --
+config/set-lock-timeout-5
+-- args --
+config
+set
+lock_timeout
+-5
+-- account --
+alice
+-- setup --
+configured
+-- exit --
+2
+-- stdout --
+-- stderr --
+error: unexpected argument '-5' found
+
+  tip: to pass '-5' as a value, use '-- -5'
+
+Usage: rbw config set <KEY> <VALUE>
+
+For more information, try '--help'.

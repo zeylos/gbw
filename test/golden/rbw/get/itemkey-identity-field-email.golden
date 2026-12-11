@@ -1,0 +1,14 @@
+-- name --
+get/itemkey-identity-field-email
+-- args --
+get
+itemkey-identity
+--field
+email
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+key@example.com
+-- stderr --

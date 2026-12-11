@@ -1,0 +1,15 @@
+-- name --
+mutate/edit-login
+-- args --
+edit
+history-entry
+-- stdin --
+edited-pw
+edited notes
+second edited line
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

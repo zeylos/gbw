@@ -1,0 +1,12 @@
+-- name --
+get/name-empty
+-- args --
+get
+""
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for '': multiple entries found: bar@github, careful@reprompt-entry, empty-card, empty-identity, empty-note, fielder@fields-entry, foo@github, foo@github, gituser@git, gluser@gitlab, hist6@history-six, hist@history-entry, itemkey-card, itemkey-identity, itemkey-note, keyed@itemkey-entry, mixed@MiXeD CaSe Name, my-card, my-identity, my-note, nofolder@github, nopw@nopassword-entry, noter@notes-entry, nouser, orgcareful@org-reprompt-entry, orguser@github, orguser@org-login, root@work-infra-server, spacey@name with  spaces, ssh-ed25519, ssh-rsa3072, totp-user@totp-bare, totp-user@totp-otpauth, totp-user@totp-spaced, totp-user@totp-steam, u@uri-barehost, u@uri-barehost-host, u@uri-default, u@uri-domain, u@uri-exact, u@uri-host, u@uri-hostport, u@uri-ip, u@uri-multi, u@uri-never, u@uri-port, u@uri-regex, u@uri-schemeless, u@uri-startswith, uuiduser@5f2d8e1a-3b4c-4d6e-8f70-1a2b3c4d5e6f, üser@Café Ünïcödé 日本語

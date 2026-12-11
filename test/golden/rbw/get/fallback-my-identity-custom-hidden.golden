@@ -1,0 +1,14 @@
+-- name --
+get/fallback-my-identity-custom-hidden
+-- args --
+get
+my-identity
+--field
+custom-hidden
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+custom hidden value
+-- stderr --

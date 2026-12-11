@@ -1,0 +1,12 @@
+-- name --
+search/name-mixed
+-- args --
+search
+mixed case
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+MiXeD CaSe Name
+-- stderr --

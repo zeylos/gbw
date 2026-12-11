@@ -1,0 +1,12 @@
+-- name --
+code/code-totp-spaced
+-- args --
+code
+totp-spaced
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+<totp:6>
+-- stderr --

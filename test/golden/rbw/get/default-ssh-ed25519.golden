@@ -1,0 +1,12 @@
+-- name --
+get/default-ssh-ed25519
+-- args --
+get
+ssh-ed25519
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIN757L7L0Wf1tZfDs9rZjat7U2fDcshD54PNEVo3Oc5n
+-- stderr --

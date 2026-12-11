@@ -1,0 +1,16 @@
+-- name --
+code/locked
+-- args --
+code
+totp-bare
+-- account --
+alice
+-- setup --
+locked
+-- dialogue --
+GETPIN title="rbw" prompt="Master Password" desc="Unlock the local database for 'rbw'" error="" reply=pin
+-- exit --
+0
+-- stdout --
+<totp:6>
+-- stderr --

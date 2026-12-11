@@ -1,0 +1,17 @@
+-- name --
+get/full-itemkey-entry
+-- args --
+get
+itemkey-entry
+--full
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-itemkey
+Username: keyed
+URI: https://itemkey.example.com
+
+protected by an item key
+-- stderr --

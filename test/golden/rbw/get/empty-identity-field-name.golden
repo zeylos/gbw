@@ -1,0 +1,14 @@
+-- name --
+get/empty-identity-field-name
+-- args --
+get
+empty-identity
+--field
+name
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --
+entry for 'empty-identity' had no name

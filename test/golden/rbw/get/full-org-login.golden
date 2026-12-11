@@ -1,0 +1,17 @@
+-- name --
+get/full-org-login
+-- args --
+get
+org-login
+--full
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-org
+Username: orguser
+URI: https://org.example.com
+
+organization entry
+-- stderr --

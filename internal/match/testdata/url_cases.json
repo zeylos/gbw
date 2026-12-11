@@ -1,0 +1,1568 @@
+[
+{
+"in": "https://example.com",
+"ok": true,
+"scheme": "https",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "https://example.com/"
+},
+{
+"in": "HTTPS://EXAMPLE.COM/Path",
+"ok": true,
+"scheme": "https",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/Path",
+"href": "https://example.com/Path"
+},
+{
+"in": "http://example.com:80/",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://example.com/"
+},
+{
+"in": "http://example.com:8080",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": true,
+"port": "8080",
+"path": "/",
+"href": "http://example.com:8080/"
+},
+{
+"in": "https://example.com:443/x",
+"ok": true,
+"scheme": "https",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/x",
+"href": "https://example.com/x"
+},
+{
+"in": "https://example.com:444/x",
+"ok": true,
+"scheme": "https",
+"host": "example.com",
+"hasPort": true,
+"port": "444",
+"path": "/x",
+"href": "https://example.com:444/x"
+},
+{
+"in": "ftp://example.com:21/f",
+"ok": true,
+"scheme": "ftp",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/f",
+"href": "ftp://example.com/f"
+},
+{
+"in": "ftp://example.com:2121",
+"ok": true,
+"scheme": "ftp",
+"host": "example.com",
+"hasPort": true,
+"port": "2121",
+"path": "/",
+"href": "ftp://example.com:2121/"
+},
+{
+"in": "ws://example.com:80",
+"ok": true,
+"scheme": "ws",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "ws://example.com/"
+},
+{
+"in": "wss://example.com:443/s",
+"ok": true,
+"scheme": "wss",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/s",
+"href": "wss://example.com/s"
+},
+{
+"in": "ws://example.com:81",
+"ok": true,
+"scheme": "ws",
+"host": "example.com",
+"hasPort": true,
+"port": "81",
+"path": "/",
+"href": "ws://example.com:81/"
+},
+{
+"in": "wss://example.com:444",
+"ok": true,
+"scheme": "wss",
+"host": "example.com",
+"hasPort": true,
+"port": "444",
+"path": "/",
+"href": "wss://example.com:444/"
+},
+{
+"in": "http://example.com",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://example.com/"
+},
+{
+"in": "http://example.com/a/b/../c",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/a/c",
+"href": "http://example.com/a/c"
+},
+{
+"in": "http://example.com/a/./b",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/a/b",
+"href": "http://example.com/a/b"
+},
+{
+"in": "http://example.com/a/b/..",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/a/",
+"href": "http://example.com/a/"
+},
+{
+"in": "http://example.com/a/b/.",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/a/b/",
+"href": "http://example.com/a/b/"
+},
+{
+"in": "http://example.com/../../x",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/x",
+"href": "http://example.com/x"
+},
+{
+"in": "http://example.com/%2e/a/%2E%2e/b",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/b",
+"href": "http://example.com/b"
+},
+{
+"in": "http://example.com/a/%2e%2e",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://example.com/"
+},
+{
+"in": "http://example.com\\a\\b",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/a/b",
+"href": "http://example.com/a/b"
+},
+{
+"in": "http:\\example.com\\a",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/a",
+"href": "http://example.com/a"
+},
+{
+"in": "http:example.com",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://example.com/"
+},
+{
+"in": "http:/example.com",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://example.com/"
+},
+{
+"in": "http:///example.com",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://example.com/"
+},
+{
+"in": "https:////example.com//x",
+"ok": true,
+"scheme": "https",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "//x",
+"href": "https://example.com//x"
+},
+{
+"in": "\thttp://exa\tmple.com/pa",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/pa",
+"href": "http://example.com/pa"
+},
+{
+"in": "th\r",
+"ok": false
+},
+{
+"in": "   http://example.com/   ",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://example.com/"
+},
+{
+"in": "\u0001 http://example.com \u001f",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://example.com/"
+},
+{
+"in": "http://user@example.com",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://user@example.com/"
+},
+{
+"in": "http://user:pass@example.com:8080/x",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": true,
+"port": "8080",
+"path": "/x",
+"href": "http://user:pass@example.com:8080/x"
+},
+{
+"in": "http://us er:p@ss@example.com",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://us%20er:p%40ss@example.com/"
+},
+{
+"in": "http://user:@example.com",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://user@example.com/"
+},
+{
+"in": "http://:pass@example.com",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://:pass@example.com/"
+},
+{
+"in": "http://@example.com",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://example.com/"
+},
+{
+"in": "http://u%40:p%3a@example.com",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://u%40:p%3a@example.com/"
+},
+{
+"in": "http://@",
+"ok": false
+},
+{
+"in": "http://user@",
+"ok": false
+},
+{
+"in": "http://example.com/a b",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/a%20b",
+"href": "http://example.com/a%20b"
+},
+{
+"in": "http://example.com/a%20b%zz",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/a%20b%zz",
+"href": "http://example.com/a%20b%zz"
+},
+{
+"in": "http://example.com/ä",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/%C3%A4",
+"href": "http://example.com/%C3%A4"
+},
+{
+"in": "http://example.com/a{b}c",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/a%7Bb%7Dc",
+"href": "http://example.com/a%7Bb%7Dc"
+},
+{
+"in": "http://example.com/a`b\"c<d>e",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/a%60b%22c%3Cd%3Ee",
+"href": "http://example.com/a%60b%22c%3Cd%3Ee"
+},
+{
+"in": "http://example.com/a|b\\c",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/a|b/c",
+"href": "http://example.com/a|b/c"
+},
+{
+"in": "http://example.com/?q=a b&c='d'",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://example.com/?q=a%20b&c=%27d%27"
+},
+{
+"in": "http://example.com/?q=ä#frag ment",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://example.com/?q=%C3%A4#frag%20ment"
+},
+{
+"in": "http://example.com#f",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://example.com/#f"
+},
+{
+"in": "http://example.com?q",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://example.com/?q"
+},
+{
+"in": "http://example.com/#",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://example.com/#"
+},
+{
+"in": "http://example.com/?",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://example.com/?"
+},
+{
+"in": "http://example.com/#a#b",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://example.com/#a#b"
+},
+{
+"in": "http://example.com/#`<>\"",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://example.com/#%60%3C%3E%22"
+},
+{
+"in": "https://example.com/?a\"<>#`",
+"ok": true,
+"scheme": "https",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "https://example.com/?a%22%3C%3E#%60"
+},
+{
+"in": "ftp://example.com/?a'b",
+"ok": true,
+"scheme": "ftp",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "ftp://example.com/?a%27b"
+},
+{
+"in": "http://192.168.0.128:8080/",
+"ok": true,
+"scheme": "http",
+"host": "192.168.0.128",
+"hasPort": true,
+"port": "8080",
+"path": "/",
+"href": "http://192.168.0.128:8080/"
+},
+{
+"in": "http://0x7f.1",
+"ok": true,
+"scheme": "http",
+"host": "127.0.0.1",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://127.0.0.1/"
+},
+{
+"in": "http://0x7f.0.0.1",
+"ok": true,
+"scheme": "http",
+"host": "127.0.0.1",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://127.0.0.1/"
+},
+{
+"in": "http://127.1",
+"ok": true,
+"scheme": "http",
+"host": "127.0.0.1",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://127.0.0.1/"
+},
+{
+"in": "http://2130706433",
+"ok": true,
+"scheme": "http",
+"host": "127.0.0.1",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://127.0.0.1/"
+},
+{
+"in": "http://0300.0250.0.1",
+"ok": true,
+"scheme": "http",
+"host": "192.168.0.1",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://192.168.0.1/"
+},
+{
+"in": "http://1.2.3.4.",
+"ok": true,
+"scheme": "http",
+"host": "1.2.3.4",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://1.2.3.4/"
+},
+{
+"in": "http://1.2.3",
+"ok": true,
+"scheme": "http",
+"host": "1.2.0.3",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://1.2.0.3/"
+},
+{
+"in": "http://256.1.1.1",
+"ok": false
+},
+{
+"in": "http://1.2.3.4.5",
+"ok": false
+},
+{
+"in": "http://4294967295",
+"ok": true,
+"scheme": "http",
+"host": "255.255.255.255",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://255.255.255.255/"
+},
+{
+"in": "http://4294967296",
+"ok": false
+},
+{
+"in": "http://0xffffffff",
+"ok": true,
+"scheme": "http",
+"host": "255.255.255.255",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://255.255.255.255/"
+},
+{
+"in": "http://0x",
+"ok": true,
+"scheme": "http",
+"host": "0.0.0.0",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://0.0.0.0/"
+},
+{
+"in": "http://09",
+"ok": false
+},
+{
+"in": "http://1.2.3.4a",
+"ok": true,
+"scheme": "http",
+"host": "1.2.3.4a",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://1.2.3.4a/"
+},
+{
+"in": "http://a.1",
+"ok": false
+},
+{
+"in": "http://a.0x1",
+"ok": false
+},
+{
+"in": "http://a.0xg",
+"ok": true,
+"scheme": "http",
+"host": "a.0xg",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://a.0xg/"
+},
+{
+"in": "http://[::1]/",
+"ok": true,
+"scheme": "http",
+"host": "[::1]",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://[::1]/"
+},
+{
+"in": "http://[::1]:8080/",
+"ok": true,
+"scheme": "http",
+"host": "[::1]",
+"hasPort": true,
+"port": "8080",
+"path": "/",
+"href": "http://[::1]:8080/"
+},
+{
+"in": "http://[2001:db8:0:0:0:0:0:1]/",
+"ok": true,
+"scheme": "http",
+"host": "[2001:db8::1]",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://[2001:db8::1]/"
+},
+{
+"in": "http://[2001:0db8::0001]/",
+"ok": true,
+"scheme": "http",
+"host": "[2001:db8::1]",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://[2001:db8::1]/"
+},
+{
+"in": "http://[::ffff:1.2.3.4]/",
+"ok": true,
+"scheme": "http",
+"host": "[::ffff:102:304]",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://[::ffff:102:304]/"
+},
+{
+"in": "http://[1:2:3:4:5:6:7:8]/",
+"ok": true,
+"scheme": "http",
+"host": "[1:2:3:4:5:6:7:8]",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://[1:2:3:4:5:6:7:8]/"
+},
+{
+"in": "http://[1:0:0:2:0:0:0:3]/",
+"ok": true,
+"scheme": "http",
+"host": "[1:0:0:2::3]",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://[1:0:0:2::3]/"
+},
+{
+"in": "http://[0:0:0:0:0:0:0:0]/",
+"ok": true,
+"scheme": "http",
+"host": "[::]",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://[::]/"
+},
+{
+"in": "http://[::1/",
+"ok": false
+},
+{
+"in": "http://[::1]x",
+"ok": false
+},
+{
+"in": "http://[:::1]",
+"ok": false
+},
+{
+"in": "http://[1:2:3:4:5:6:7:8:9]",
+"ok": false
+},
+{
+"in": "http://[1::2::3]",
+"ok": false
+},
+{
+"in": "http://[::1.2.3.256]",
+"ok": false
+},
+{
+"in": "http://EXAMPLE.com./",
+"ok": true,
+"scheme": "http",
+"host": "example.com.",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://example.com./"
+},
+{
+"in": "http://exa mple.com",
+"ok": false
+},
+{
+"in": "http://exa%20mple.com",
+"ok": false
+},
+{
+"in": "http://exa%41mple.com",
+"ok": true,
+"scheme": "http",
+"host": "exaample.com",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://exaample.com/"
+},
+{
+"in": "http://example.com:/",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://example.com/"
+},
+{
+"in": "http://example.com:0/",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": true,
+"port": "0",
+"path": "/",
+"href": "http://example.com:0/"
+},
+{
+"in": "http://example.com:65535",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": true,
+"port": "65535",
+"path": "/",
+"href": "http://example.com:65535/"
+},
+{
+"in": "http://example.com:65536",
+"ok": false
+},
+{
+"in": "http://example.com:abc",
+"ok": false
+},
+{
+"in": "http://example.com:8080:90",
+"ok": false
+},
+{
+"in": "http://example.com:+80",
+"ok": false
+},
+{
+"in": "http://:80",
+"ok": false
+},
+{
+"in": "http://",
+"ok": false
+},
+{
+"in": "https://",
+"ok": false
+},
+{
+"in": "http:",
+"ok": false
+},
+{
+"in": "http://#x",
+"ok": false
+},
+{
+"in": "http:///",
+"ok": false
+},
+{
+"in": "http://?x",
+"ok": false
+},
+{
+"in": "http://a b",
+"ok": false
+},
+{
+"in": "http://a<b",
+"ok": false
+},
+{
+"in": "http://a^b",
+"ok": false
+},
+{
+"in": "http://a|b",
+"ok": false
+},
+{
+"in": "http://a_b.com",
+"ok": true,
+"scheme": "http",
+"host": "a_b.com",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://a_b.com/"
+},
+{
+"in": "http://a..b",
+"ok": true,
+"scheme": "http",
+"host": "a..b",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://a..b/"
+},
+{
+"in": "http://.a",
+"ok": true,
+"scheme": "http",
+"host": ".a",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://.a/"
+},
+{
+"in": "http://münchen.de/",
+"ok": true,
+"scheme": "http",
+"host": "xn--mnchen-3ya.de",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://xn--mnchen-3ya.de/"
+},
+{
+"in": "http://MÜNCHEN.de",
+"ok": true,
+"scheme": "http",
+"host": "xn--mnchen-3ya.de",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://xn--mnchen-3ya.de/"
+},
+{
+"in": "http://例え.jp/",
+"ok": true,
+"scheme": "http",
+"host": "xn--r8jz45g.jp",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://xn--r8jz45g.jp/"
+},
+{
+"in": "http://ｅｘａｍｐｌｅ.com",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://example.com/"
+},
+{
+"in": "http://example。com",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://example.com/"
+},
+{
+"in": "http://faß.de",
+"ok": true,
+"scheme": "http",
+"host": "xn--fa-hia.de",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://xn--fa-hia.de/"
+},
+{
+"in": "http://xn--mnchen-3ya.de",
+"ok": true,
+"scheme": "http",
+"host": "xn--mnchen-3ya.de",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://xn--mnchen-3ya.de/"
+},
+{
+"in": "file:///etc/passwd",
+"ok": true,
+"scheme": "file",
+"host": "",
+"hasPort": false,
+"port": "",
+"path": "/etc/passwd",
+"href": "file:///etc/passwd"
+},
+{
+"in": "file://localhost/etc",
+"ok": true,
+"scheme": "file",
+"host": "",
+"hasPort": false,
+"port": "",
+"path": "/etc",
+"href": "file:///etc"
+},
+{
+"in": "file://LOCALHOST/etc",
+"ok": true,
+"scheme": "file",
+"host": "",
+"hasPort": false,
+"port": "",
+"path": "/etc",
+"href": "file:///etc"
+},
+{
+"in": "file://host/share/x",
+"ok": true,
+"scheme": "file",
+"host": "host",
+"hasPort": false,
+"port": "",
+"path": "/share/x",
+"href": "file://host/share/x"
+},
+{
+"in": "file:/etc/x",
+"ok": true,
+"scheme": "file",
+"host": "",
+"hasPort": false,
+"port": "",
+"path": "/etc/x",
+"href": "file:///etc/x"
+},
+{
+"in": "file:etc/x",
+"ok": true,
+"scheme": "file",
+"host": "",
+"hasPort": false,
+"port": "",
+"path": "/etc/x",
+"href": "file:///etc/x"
+},
+{
+"in": "file:///C:/x",
+"ok": true,
+"scheme": "file",
+"host": "",
+"hasPort": false,
+"port": "",
+"path": "/C:/x",
+"href": "file:///C:/x"
+},
+{
+"in": "file:///C|/x",
+"ok": true,
+"scheme": "file",
+"host": "",
+"hasPort": false,
+"port": "",
+"path": "/C:/x",
+"href": "file:///C:/x"
+},
+{
+"in": "file://C:/x",
+"ok": true,
+"scheme": "file",
+"host": "",
+"hasPort": false,
+"port": "",
+"path": "/C:/x",
+"href": "file:///C:/x"
+},
+{
+"in": "file://C|/x",
+"ok": true,
+"scheme": "file",
+"host": "",
+"hasPort": false,
+"port": "",
+"path": "/C:/x",
+"href": "file:///C:/x"
+},
+{
+"in": "file:///c:/../x",
+"ok": true,
+"scheme": "file",
+"host": "",
+"hasPort": false,
+"port": "",
+"path": "/c:/x",
+"href": "file:///c:/x"
+},
+{
+"in": "file:///C:/a/../../x",
+"ok": true,
+"scheme": "file",
+"host": "",
+"hasPort": false,
+"port": "",
+"path": "/C:/x",
+"href": "file:///C:/x"
+},
+{
+"in": "file:",
+"ok": true,
+"scheme": "file",
+"host": "",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "file:///"
+},
+{
+"in": "file://",
+"ok": true,
+"scheme": "file",
+"host": "",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "file:///"
+},
+{
+"in": "FILE:///X",
+"ok": true,
+"scheme": "file",
+"host": "",
+"hasPort": false,
+"port": "",
+"path": "/X",
+"href": "file:///X"
+},
+{
+"in": "file://%/x",
+"ok": false
+},
+{
+"in": "file://a:80/x",
+"ok": false
+},
+{
+"in": "foo.com",
+"ok": false
+},
+{
+"in": "foo.com:8080",
+"ok": true,
+"scheme": "foo.com",
+"host": "",
+"hasPort": false,
+"port": "",
+"path": "8080",
+"href": "foo.com:8080"
+},
+{
+"in": "foo.com:8080/path",
+"ok": true,
+"scheme": "foo.com",
+"host": "",
+"hasPort": false,
+"port": "",
+"path": "8080/path",
+"href": "foo.com:8080/path"
+},
+{
+"in": "localhost:8080/path",
+"ok": true,
+"scheme": "localhost",
+"host": "",
+"hasPort": false,
+"port": "",
+"path": "8080/path",
+"href": "localhost:8080/path"
+},
+{
+"in": "localhost",
+"ok": false
+},
+{
+"in": "ssh://git@github.com/x",
+"ok": true,
+"scheme": "ssh",
+"host": "github.com",
+"hasPort": false,
+"port": "",
+"path": "/x",
+"href": "ssh://git@github.com/x"
+},
+{
+"in": "ssh://host:22",
+"ok": true,
+"scheme": "ssh",
+"host": "host",
+"hasPort": true,
+"port": "22",
+"path": "",
+"href": "ssh://host:22"
+},
+{
+"in": "androidapp://com.example",
+"ok": true,
+"scheme": "androidapp",
+"host": "com.example",
+"hasPort": false,
+"port": "",
+"path": "",
+"href": "androidapp://com.example"
+},
+{
+"in": "mailto:a@b.c",
+"ok": true,
+"scheme": "mailto",
+"host": "",
+"hasPort": false,
+"port": "",
+"path": "a@b.c",
+"href": "mailto:a@b.c"
+},
+{
+"in": "mailto:a b?x=1#f",
+"ok": true,
+"scheme": "mailto",
+"host": "",
+"hasPort": false,
+"port": "",
+"path": "a b",
+"href": "mailto:a b?x=1#f"
+},
+{
+"in": "javascript:alert(1)",
+"ok": true,
+"scheme": "javascript",
+"host": "",
+"hasPort": false,
+"port": "",
+"path": "alert(1)",
+"href": "javascript:alert(1)"
+},
+{
+"in": "data:text/plain,hello",
+"ok": true,
+"scheme": "data",
+"host": "",
+"hasPort": false,
+"port": "",
+"path": "text/plain,hello",
+"href": "data:text/plain,hello"
+},
+{
+"in": "foo://Host.COM:80/a/../b?q#f",
+"ok": true,
+"scheme": "foo",
+"host": "Host.COM",
+"hasPort": true,
+"port": "80",
+"path": "/b",
+"href": "foo://Host.COM:80/b?q#f"
+},
+{
+"in": "foo://host:99999",
+"ok": false
+},
+{
+"in": "foo:/a/b",
+"ok": true,
+"scheme": "foo",
+"host": "",
+"hasPort": false,
+"port": "",
+"path": "/a/b",
+"href": "foo:/a/b"
+},
+{
+"in": "foo:///a",
+"ok": true,
+"scheme": "foo",
+"host": "",
+"hasPort": false,
+"port": "",
+"path": "/a",
+"href": "foo:///a"
+},
+{
+"in": "foo://",
+"ok": true,
+"scheme": "foo",
+"host": "",
+"hasPort": false,
+"port": "",
+"path": "",
+"href": "foo://"
+},
+{
+"in": "foo:bar",
+"ok": true,
+"scheme": "foo",
+"host": "",
+"hasPort": false,
+"port": "",
+"path": "bar",
+"href": "foo:bar"
+},
+{
+"in": "foo:/.//x",
+"ok": true,
+"scheme": "foo",
+"host": "",
+"hasPort": false,
+"port": "",
+"path": "//x",
+"href": "foo:/.//x"
+},
+{
+"in": "1http://x",
+"ok": false
+},
+{
+"in": "+http://x",
+"ok": false
+},
+{
+"in": "ht tp://x",
+"ok": false
+},
+{
+"in": "h+t.p-q://x",
+"ok": true,
+"scheme": "h+t.p-q",
+"host": "x",
+"hasPort": false,
+"port": "",
+"path": "",
+"href": "h+t.p-q://x"
+},
+{
+"in": "HtTp://X",
+"ok": true,
+"scheme": "http",
+"host": "x",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://x/"
+},
+{
+"in": "/relative/path",
+"ok": false
+},
+{
+"in": "//host/path",
+"ok": false
+},
+{
+"in": "?q",
+"ok": false
+},
+{
+"in": "#f",
+"ok": false
+},
+{
+"in": ":",
+"ok": false
+},
+{
+"in": "",
+"ok": false
+},
+{
+"in": "  ",
+"ok": false
+},
+{
+"in": "http://example.com/%",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/%",
+"href": "http://example.com/%"
+},
+{
+"in": "http://example.com/%7e",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/%7e",
+"href": "http://example.com/%7e"
+},
+{
+"in": "http://example.com/%E4%B8",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/%E4%B8",
+"href": "http://example.com/%E4%B8"
+},
+{
+"in": "https://example.com/path?x=1&y=2#top",
+"ok": true,
+"scheme": "https",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/path",
+"href": "https://example.com/path?x=1&y=2#top"
+},
+{
+"in": "http://a.b.c.d.example.com/",
+"ok": true,
+"scheme": "http",
+"host": "a.b.c.d.example.com",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://a.b.c.d.example.com/"
+},
+{
+"in": "http://xn--/",
+"ok": true,
+"scheme": "http",
+"host": "xn--",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://xn--/"
+},
+{
+"in": "http://-a-.com",
+"ok": true,
+"scheme": "http",
+"host": "-a-.com",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://-a-.com/"
+},
+{
+"in": "http://%00",
+"ok": false
+},
+{
+"in": "http://a%00b",
+"ok": false
+},
+{
+"in": "http://%41%42",
+"ok": true,
+"scheme": "http",
+"host": "ab",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://ab/"
+},
+{
+"in": "http://0/",
+"ok": true,
+"scheme": "http",
+"host": "0.0.0.0",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://0.0.0.0/"
+},
+{
+"in": "http://1/",
+"ok": true,
+"scheme": "http",
+"host": "0.0.0.1",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://0.0.0.1/"
+},
+{
+"in": "http://[::]/",
+"ok": true,
+"scheme": "http",
+"host": "[::]",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://[::]/"
+},
+{
+"in": "http://localhost./",
+"ok": true,
+"scheme": "http",
+"host": "localhost.",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://localhost./"
+},
+{
+"in": "http://example.com:00080/",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://example.com/"
+},
+{
+"in": "http://example.com:080/",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://example.com/"
+},
+{
+"in": "http://user:p:q@example.com/",
+"ok": true,
+"scheme": "http",
+"host": "example.com",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://user:p%3Aq@example.com/"
+},
+{
+"in": "http://a@b@c/",
+"ok": true,
+"scheme": "http",
+"host": "c",
+"hasPort": false,
+"port": "",
+"path": "/",
+"href": "http://a%40b@c/"
+}
+]

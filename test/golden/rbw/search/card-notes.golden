@@ -1,0 +1,12 @@
+-- name --
+search/card-notes
+-- args --
+search
+card notes
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+my-card
+-- stderr --

@@ -1,0 +1,12 @@
+-- name --
+get/uri-ip-match
+-- args --
+get
+http://192.168.1.10:8080/admin
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-uri
+-- stderr --

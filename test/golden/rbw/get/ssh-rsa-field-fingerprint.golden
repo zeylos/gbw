@@ -1,0 +1,14 @@
+-- name --
+get/ssh-rsa-field-fingerprint
+-- args --
+get
+ssh-rsa3072
+--field
+fingerprint
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+<random:ssh-rsa3072:fingerprint>
+-- stderr --

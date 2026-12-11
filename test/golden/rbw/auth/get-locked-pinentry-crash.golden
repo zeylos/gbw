@@ -1,0 +1,16 @@
+-- name --
+auth/get-locked-pinentry-crash
+-- args --
+get
+gitlab
+-- account --
+alice
+-- setup --
+locked
+-- pinentry --
+crash
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: failed to read password from pinentry: error reading pinentry output: unexpected EOF

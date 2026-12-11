@@ -1,0 +1,14 @@
+-- name --
+mutate/edit-card
+-- args --
+edit
+my-card
+-- stdin --
+x
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw edit: modifications are only supported for login and note entries

@@ -1,0 +1,14 @@
+-- name --
+mutate/edit-login-unicode
+-- args --
+edit
+Café Ünïcödé 日本語
+-- stdin --
+pä55-edited
+ünï notes
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

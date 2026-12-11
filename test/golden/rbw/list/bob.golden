@@ -1,0 +1,15 @@
+-- name --
+list/bob
+-- args --
+list
+--fields
+id,name,user,folder,type
+-- account --
+bob
+-- exit --
+0
+-- stdout --
+<id:bob/bob-bank@bob>	bob-bank	bob		Login
+<id:bob/bob-mail@bob@example.com>	bob-mail	bob@example.com		Login
+<id:bob/github@bobuser>	github	bobuser		Login
+-- stderr --

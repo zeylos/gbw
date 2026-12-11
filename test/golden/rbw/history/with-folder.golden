@@ -1,0 +1,14 @@
+-- name --
+history/with-folder
+-- args --
+history
+history-entry
+--folder
+work
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw history: couldn't find entry for 'history-entry': no entry found

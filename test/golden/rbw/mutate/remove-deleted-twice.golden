@@ -1,0 +1,11 @@
+-- name --
+mutate/remove-deleted-twice
+-- args --
+remove
+added-one-uri
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

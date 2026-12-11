@@ -1,0 +1,14 @@
+-- name --
+get/full-empty-identity
+-- args --
+get
+empty-identity
+--full
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+City: Nowhere
+-- stderr --
+entry for 'empty-identity' had no name

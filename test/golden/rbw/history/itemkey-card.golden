@@ -1,0 +1,11 @@
+-- name --
+history/itemkey-card
+-- args --
+history
+itemkey-card
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

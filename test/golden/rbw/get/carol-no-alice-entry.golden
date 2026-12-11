@@ -1,0 +1,12 @@
+-- name --
+get/carol-no-alice-entry
+-- args --
+get
+gitlab
+-- account --
+carol
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'gitlab': no entry found

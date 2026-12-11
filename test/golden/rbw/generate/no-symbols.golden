@@ -1,0 +1,13 @@
+-- name --
+generate/no-symbols
+-- args --
+generate
+30
+--no-symbols
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+<generated:nosymbols:30>
+-- stderr --

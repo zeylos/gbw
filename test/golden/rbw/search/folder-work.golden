@@ -1,0 +1,15 @@
+-- name --
+search/folder-work
+-- args --
+search
+github
+--folder
+work
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+github
+github
+-- stderr --

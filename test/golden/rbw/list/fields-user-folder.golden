@@ -1,0 +1,63 @@
+-- name --
+list/fields-user-folder
+-- args --
+list
+--fields
+user,folder
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+uuiduser	
+üser	personal
+mixed	
+	
+	
+	
+fielder	
+gituser	
+bar	work
+foo	personal
+foo	work
+nofolder	
+orguser	
+gluser	
+hist	
+hist6	
+	
+keyed	
+	
+	
+	personal
+	
+	
+spacey	personal
+nopw	
+noter	
+	
+orguser	
+orgcareful	
+careful	
+	
+	
+totp-user	
+totp-user	
+totp-user	
+totp-user	
+u	
+u	
+u	
+u	
+u	
+u	
+u	
+u	
+u	
+u	
+u	
+u	
+u	
+u	
+root	work/infra
+-- stderr --

@@ -1,0 +1,19 @@
+-- name --
+code/short-clipboard-flag
+-- args --
+code
+-c
+totp-bare
+-- account --
+alice
+-- exit --
+2
+-- stdout --
+-- stderr --
+error: unexpected argument '-c' found
+
+  tip: to pass '-c' as a value, use '-- -c'
+
+Usage: rbw code [OPTIONS] <NEEDLE> [USER]
+
+For more information, try '--help'.

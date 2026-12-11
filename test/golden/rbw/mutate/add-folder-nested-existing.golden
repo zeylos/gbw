@@ -1,0 +1,15 @@
+-- name --
+mutate/add-folder-nested-existing
+-- args --
+add
+added-nested
+--folder
+work/infra
+-- stdin --
+pw-nested
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

@@ -1,0 +1,14 @@
+-- name --
+generate/default-no-config
+-- args --
+generate
+16
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+0
+-- stdout --
+<generated:all:16>
+-- stderr --

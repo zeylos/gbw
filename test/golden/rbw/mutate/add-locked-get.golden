@@ -1,0 +1,12 @@
+-- name --
+mutate/add-locked-get
+-- args --
+get
+added-locked
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-locked
+-- stderr --

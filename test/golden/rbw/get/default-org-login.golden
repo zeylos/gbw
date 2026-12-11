@@ -1,0 +1,12 @@
+-- name --
+get/default-org-login
+-- args --
+get
+org-login
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-org
+-- stderr --

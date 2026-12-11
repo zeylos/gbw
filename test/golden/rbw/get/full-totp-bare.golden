@@ -1,0 +1,15 @@
+-- name --
+get/full-totp-bare
+-- args --
+get
+totp-bare
+--full
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-totp
+Username: totp-user
+TOTP Secret: JBSWY3DPEHPK3PXP
+-- stderr --

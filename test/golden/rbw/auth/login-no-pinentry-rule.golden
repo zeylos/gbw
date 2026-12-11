@@ -1,0 +1,17 @@
+-- name --
+auth/login-no-pinentry-rule
+-- args --
+login
+-- account --
+alice
+-- setup --
+configured
+-- pinentry --
+none
+-- dialogue --
+GETPIN title="rbw" prompt="Master Password" desc="Log in to 127.0.0.1" error="" reply=nomatch
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw login: failed to read password from pinentry: pinentry error: no rule matches the dialogue

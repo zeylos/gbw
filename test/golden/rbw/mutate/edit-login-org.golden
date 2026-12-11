@@ -1,0 +1,14 @@
+-- name --
+mutate/edit-login-org
+-- args --
+edit
+org-login
+-- stdin --
+pw-org-edited
+org notes edited
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

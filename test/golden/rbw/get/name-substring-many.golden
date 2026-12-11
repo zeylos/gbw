@@ -1,0 +1,12 @@
+-- name --
+get/name-substring-many
+-- args --
+get
+gi
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'gi': multiple entries found: bar@github, foo@github, foo@github, gituser@git, gluser@gitlab, nofolder@github, orguser@github, orguser@org-login

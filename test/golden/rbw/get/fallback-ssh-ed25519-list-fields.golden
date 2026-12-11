@@ -1,0 +1,16 @@
+-- name --
+get/fallback-ssh-ed25519-list-fields
+-- args --
+get
+ssh-ed25519
+--list-fields
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+fingerprint
+public_key
+custom-text
+custom-hidden
+-- stderr --

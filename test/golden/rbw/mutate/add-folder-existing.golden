@@ -1,0 +1,16 @@
+-- name --
+mutate/add-folder-existing
+-- args --
+add
+added-folder-existing
+fe
+--folder
+work
+-- stdin --
+pw-folder-existing
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

@@ -1,0 +1,12 @@
+-- name --
+get/uuid-unknown-simple
+-- args --
+get
+11111111222243338444555555555555
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for '11111111222243338444555555555555': no entry found

@@ -1,0 +1,17 @@
+-- name --
+auth/unlock-cancel
+-- args --
+unlock
+-- account --
+alice
+-- setup --
+locked
+-- pinentry --
+cancel
+-- dialogue --
+GETPIN title="rbw" prompt="Master Password" desc="Unlock the local database for 'rbw'" error="" reply=cancel
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw unlock: failed to read password from pinentry: pinentry cancelled

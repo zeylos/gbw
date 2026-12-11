@@ -1,0 +1,16 @@
+-- name --
+config/set-lock-timeout-0
+-- args --
+config
+set
+lock_timeout
+0
+-- account --
+alice
+-- setup --
+configured
+-- exit --
+0
+-- stdout --
+-- stderr --
+ERROR: lock_timeout must be greater than 0

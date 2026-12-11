@@ -1,0 +1,13 @@
+-- name --
+get/list-fields-empty-identity
+-- args --
+get
+empty-identity
+--list-fields
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+city
+-- stderr --

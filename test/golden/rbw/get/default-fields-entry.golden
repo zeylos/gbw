@@ -1,0 +1,12 @@
+-- name --
+get/default-fields-entry
+-- args --
+get
+fields-entry
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-fields
+-- stderr --

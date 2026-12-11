@@ -1,0 +1,12 @@
+-- name --
+mutate/remove-alias-rm
+-- args --
+rm
+added-basic
+added-user
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

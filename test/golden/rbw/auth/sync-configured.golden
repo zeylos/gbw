@@ -1,0 +1,14 @@
+-- name --
+auth/sync-configured
+-- args --
+sync
+-- account --
+alice
+-- setup --
+configured
+-- dialogue --
+GETPIN title="rbw" prompt="Master Password" desc="Log in to 127.0.0.1" error="" reply=pin
+-- exit --
+0
+-- stdout --
+-- stderr --

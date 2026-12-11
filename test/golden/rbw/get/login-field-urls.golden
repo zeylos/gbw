@@ -1,0 +1,14 @@
+-- name --
+get/login-field-urls
+-- args --
+get
+notes-entry
+--field
+urls
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+
+-- stderr --

@@ -1,0 +1,26 @@
+-- name --
+get/raw-caf-n-c-d
+-- args --
+get
+Café Ünïcödé 日本語
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/personal/Café Ünïcödé 日本語@üser>",
+  "folder": "personal",
+  "name": "Café Ünïcödé 日本語",
+  "data": {
+    "username": "üser",
+    "password": "pw-unicode-é",
+    "totp": null,
+    "uris": []
+  },
+  "fields": [],
+  "notes": null,
+  "history": []
+}
+-- stderr --

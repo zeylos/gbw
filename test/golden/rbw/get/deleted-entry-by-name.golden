@@ -1,0 +1,12 @@
+-- name --
+get/deleted-entry-by-name
+-- args --
+get
+deleted-entry
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'deleted-entry': no entry found

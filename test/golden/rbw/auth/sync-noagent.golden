@@ -1,0 +1,12 @@
+-- name --
+auth/sync-noagent
+-- args --
+sync
+-- account --
+alice
+-- setup --
+noagent
+-- exit --
+0
+-- stdout --
+-- stderr --

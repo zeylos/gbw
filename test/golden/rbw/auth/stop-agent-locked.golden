@@ -1,0 +1,12 @@
+-- name --
+auth/stop-agent-locked
+-- args --
+stop-agent
+-- account --
+alice
+-- setup --
+locked
+-- exit --
+0
+-- stdout --
+-- stderr --

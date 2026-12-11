@@ -1,0 +1,13 @@
+-- name --
+get/empty-identity-field-email
+-- args --
+get
+empty-identity
+--field
+email
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

@@ -1,0 +1,371 @@
+-- name --
+misc/completions-powershell
+-- args --
+gen-completions
+powershell
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+0
+-- stdout --
+
+using namespace System.Management.Automation
+using namespace System.Management.Automation.Language
+
+Register-ArgumentCompleter -Native -CommandName 'rbw' -ScriptBlock {
+    param($wordToComplete, $commandAst, $cursorPosition)
+
+    $commandElements = $commandAst.CommandElements
+    $command = @(
+        'rbw'
+        for ($i = 1; $i -lt $commandElements.Count; $i++) {
+            $element = $commandElements[$i]
+            if ($element -isnot [StringConstantExpressionAst] -or
+                $element.StringConstantType -ne [StringConstantType]::BareWord -or
+                $element.Value.StartsWith('-') -or
+                $element.Value -eq $wordToComplete) {
+                break
+        }
+        $element.Value
+    }) -join ';'
+
+    $completions = @(switch ($command) {
+        'rbw' {
+            [CompletionResult]::new('-h', '-h', [CompletionResultType]::ParameterName, 'Print help')
+            [CompletionResult]::new('--help', '--help', [CompletionResultType]::ParameterName, 'Print help')
+            [CompletionResult]::new('-V', '-V ', [CompletionResultType]::ParameterName, 'Print version')
+            [CompletionResult]::new('--version', '--version', [CompletionResultType]::ParameterName, 'Print version')
+            [CompletionResult]::new('config', 'config', [CompletionResultType]::ParameterValue, 'Get or set configuration options')
+            [CompletionResult]::new('register', 'register', [CompletionResultType]::ParameterValue, 'Register this device with the Bitwarden server')
+            [CompletionResult]::new('login', 'login', [CompletionResultType]::ParameterValue, 'Log in to the Bitwarden server')
+            [CompletionResult]::new('unlock', 'unlock', [CompletionResultType]::ParameterValue, 'Unlock the local Bitwarden database')
+            [CompletionResult]::new('unlocked', 'unlocked', [CompletionResultType]::ParameterValue, 'Check if the local Bitwarden database is unlocked')
+            [CompletionResult]::new('sync', 'sync', [CompletionResultType]::ParameterValue, 'Update the local copy of the Bitwarden database')
+            [CompletionResult]::new('list', 'list', [CompletionResultType]::ParameterValue, 'List all entries in the local Bitwarden database')
+            [CompletionResult]::new('ls', 'ls', [CompletionResultType]::ParameterValue, 'List all entries in the local Bitwarden database')
+            [CompletionResult]::new('get', 'get', [CompletionResultType]::ParameterValue, 'Display the password for a given entry')
+            [CompletionResult]::new('search', 'search', [CompletionResultType]::ParameterValue, 'Search for entries')
+            [CompletionResult]::new('code', 'code', [CompletionResultType]::ParameterValue, 'Display the authenticator code for a given entry')
+            [CompletionResult]::new('totp', 'totp', [CompletionResultType]::ParameterValue, 'Display the authenticator code for a given entry')
+            [CompletionResult]::new('add', 'add', [CompletionResultType]::ParameterValue, 'Add a new password to the database')
+            [CompletionResult]::new('generate', 'generate', [CompletionResultType]::ParameterValue, 'Generate a new password')
+            [CompletionResult]::new('gen', 'gen', [CompletionResultType]::ParameterValue, 'Generate a new password')
+            [CompletionResult]::new('edit', 'edit', [CompletionResultType]::ParameterValue, 'Modify an existing password')
+            [CompletionResult]::new('remove', 'remove', [CompletionResultType]::ParameterValue, 'Remove a given entry')
+            [CompletionResult]::new('rm', 'rm', [CompletionResultType]::ParameterValue, 'Remove a given entry')
+            [CompletionResult]::new('history', 'history', [CompletionResultType]::ParameterValue, 'View the password history for a given entry')
+            [CompletionResult]::new('lock', 'lock', [CompletionResultType]::ParameterValue, 'Lock the password database')
+            [CompletionResult]::new('purge', 'purge', [CompletionResultType]::ParameterValue, 'Remove the local copy of the password database')
+            [CompletionResult]::new('stop-agent', 'stop-agent', [CompletionResultType]::ParameterValue, 'Terminate the background agent')
+            [CompletionResult]::new('gen-completions', 'gen-completions', [CompletionResultType]::ParameterValue, 'Generate completion script for the given shell')
+            [CompletionResult]::new('help', 'help', [CompletionResultType]::ParameterValue, 'Print this message or the help of the given subcommand(s)')
+            break
+        }
+        'rbw;config' {
+            [CompletionResult]::new('-h', '-h', [CompletionResultType]::ParameterName, 'Print help')
+            [CompletionResult]::new('--help', '--help', [CompletionResultType]::ParameterName, 'Print help')
+            [CompletionResult]::new('show', 'show', [CompletionResultType]::ParameterValue, 'Show the values of all configuration settings')
+            [CompletionResult]::new('set', 'set', [CompletionResultType]::ParameterValue, 'Set a configuration option')
+            [CompletionResult]::new('unset', 'unset', [CompletionResultType]::ParameterValue, 'Reset a configuration option to its default')
+            [CompletionResult]::new('help', 'help', [CompletionResultType]::ParameterValue, 'Print this message or the help of the given subcommand(s)')
+            break
+        }
+        'rbw;config;show' {
+            [CompletionResult]::new('-h', '-h', [CompletionResultType]::ParameterName, 'Print help')
+            [CompletionResult]::new('--help', '--help', [CompletionResultType]::ParameterName, 'Print help')
+            break
+        }
+        'rbw;config;set' {
+            [CompletionResult]::new('-h', '-h', [CompletionResultType]::ParameterName, 'Print help')
+            [CompletionResult]::new('--help', '--help', [CompletionResultType]::ParameterName, 'Print help')
+            break
+        }
+        'rbw;config;unset' {
+            [CompletionResult]::new('-h', '-h', [CompletionResultType]::ParameterName, 'Print help')
+            [CompletionResult]::new('--help', '--help', [CompletionResultType]::ParameterName, 'Print help')
+            break
+        }
+        'rbw;config;help' {
+            [CompletionResult]::new('show', 'show', [CompletionResultType]::ParameterValue, 'Show the values of all configuration settings')
+            [CompletionResult]::new('set', 'set', [CompletionResultType]::ParameterValue, 'Set a configuration option')
+            [CompletionResult]::new('unset', 'unset', [CompletionResultType]::ParameterValue, 'Reset a configuration option to its default')
+            [CompletionResult]::new('help', 'help', [CompletionResultType]::ParameterValue, 'Print this message or the help of the given subcommand(s)')
+            break
+        }
+        'rbw;config;help;show' {
+            break
+        }
+        'rbw;config;help;set' {
+            break
+        }
+        'rbw;config;help;unset' {
+            break
+        }
+        'rbw;config;help;help' {
+            break
+        }
+        'rbw;register' {
+            [CompletionResult]::new('-h', '-h', [CompletionResultType]::ParameterName, 'Print help (see more with ''--help'')')
+            [CompletionResult]::new('--help', '--help', [CompletionResultType]::ParameterName, 'Print help (see more with ''--help'')')
+            break
+        }
+        'rbw;login' {
+            [CompletionResult]::new('-h', '-h', [CompletionResultType]::ParameterName, 'Print help')
+            [CompletionResult]::new('--help', '--help', [CompletionResultType]::ParameterName, 'Print help')
+            break
+        }
+        'rbw;unlock' {
+            [CompletionResult]::new('-h', '-h', [CompletionResultType]::ParameterName, 'Print help')
+            [CompletionResult]::new('--help', '--help', [CompletionResultType]::ParameterName, 'Print help')
+            break
+        }
+        'rbw;unlocked' {
+            [CompletionResult]::new('-h', '-h', [CompletionResultType]::ParameterName, 'Print help')
+            [CompletionResult]::new('--help', '--help', [CompletionResultType]::ParameterName, 'Print help')
+            break
+        }
+        'rbw;sync' {
+            [CompletionResult]::new('-h', '-h', [CompletionResultType]::ParameterName, 'Print help')
+            [CompletionResult]::new('--help', '--help', [CompletionResultType]::ParameterName, 'Print help')
+            break
+        }
+        'rbw;list' {
+            [CompletionResult]::new('--fields', '--fields', [CompletionResultType]::ParameterName, 'Fields to display. Available options are id, name, user, folder, type. Multiple fields will be separated by tabs.')
+            [CompletionResult]::new('--raw', '--raw', [CompletionResultType]::ParameterName, 'Display output as JSON')
+            [CompletionResult]::new('-h', '-h', [CompletionResultType]::ParameterName, 'Print help')
+            [CompletionResult]::new('--help', '--help', [CompletionResultType]::ParameterName, 'Print help')
+            break
+        }
+        'rbw;ls' {
+            [CompletionResult]::new('--fields', '--fields', [CompletionResultType]::ParameterName, 'Fields to display. Available options are id, name, user, folder, type. Multiple fields will be separated by tabs.')
+            [CompletionResult]::new('--raw', '--raw', [CompletionResultType]::ParameterName, 'Display output as JSON')
+            [CompletionResult]::new('-h', '-h', [CompletionResultType]::ParameterName, 'Print help')
+            [CompletionResult]::new('--help', '--help', [CompletionResultType]::ParameterName, 'Print help')
+            break
+        }
+        'rbw;get' {
+            [CompletionResult]::new('--folder', '--folder', [CompletionResultType]::ParameterName, 'Folder name to search in')
+            [CompletionResult]::new('-f', '-f', [CompletionResultType]::ParameterName, 'Field to get')
+            [CompletionResult]::new('--field', '--field', [CompletionResultType]::ParameterName, 'Field to get')
+            [CompletionResult]::new('-i', '-i', [CompletionResultType]::ParameterName, 'Ignore case')
+            [CompletionResult]::new('--ignorecase', '--ignorecase', [CompletionResultType]::ParameterName, 'Ignore case')
+            [CompletionResult]::new('--full', '--full', [CompletionResultType]::ParameterName, 'Display the notes in addition to the password')
+            [CompletionResult]::new('--raw', '--raw', [CompletionResultType]::ParameterName, 'Display output as JSON')
+            [CompletionResult]::new('-c', '-c', [CompletionResultType]::ParameterName, 'Copy result to clipboard')
+            [CompletionResult]::new('--clipboard', '--clipboard', [CompletionResultType]::ParameterName, 'Copy result to clipboard')
+            [CompletionResult]::new('-l', '-l', [CompletionResultType]::ParameterName, 'List fields in this entry')
+            [CompletionResult]::new('--list-fields', '--list-fields', [CompletionResultType]::ParameterName, 'List fields in this entry')
+            [CompletionResult]::new('-h', '-h', [CompletionResultType]::ParameterName, 'Print help')
+            [CompletionResult]::new('--help', '--help', [CompletionResultType]::ParameterName, 'Print help')
+            break
+        }
+        'rbw;search' {
+            [CompletionResult]::new('--fields', '--fields', [CompletionResultType]::ParameterName, 'Fields to display. Available options are id, name, user, folder. Multiple fields will be separated by tabs.')
+            [CompletionResult]::new('--folder', '--folder', [CompletionResultType]::ParameterName, 'Folder name to search in')
+            [CompletionResult]::new('--raw', '--raw', [CompletionResultType]::ParameterName, 'Display output as JSON')
+            [CompletionResult]::new('-h', '-h', [CompletionResultType]::ParameterName, 'Print help')
+            [CompletionResult]::new('--help', '--help', [CompletionResultType]::ParameterName, 'Print help')
+            break
+        }
+        'rbw;code' {
+            [CompletionResult]::new('--folder', '--folder', [CompletionResultType]::ParameterName, 'Folder name to search in')
+            [CompletionResult]::new('-i', '-i', [CompletionResultType]::ParameterName, 'Ignore case')
+            [CompletionResult]::new('--ignorecase', '--ignorecase', [CompletionResultType]::ParameterName, 'Ignore case')
+            [CompletionResult]::new('--clipboard', '--clipboard', [CompletionResultType]::ParameterName, 'Copy result to clipboard')
+            [CompletionResult]::new('-h', '-h', [CompletionResultType]::ParameterName, 'Print help')
+            [CompletionResult]::new('--help', '--help', [CompletionResultType]::ParameterName, 'Print help')
+            break
+        }
+        'rbw;totp' {
+            [CompletionResult]::new('--folder', '--folder', [CompletionResultType]::ParameterName, 'Folder name to search in')
+            [CompletionResult]::new('-i', '-i', [CompletionResultType]::ParameterName, 'Ignore case')
+            [CompletionResult]::new('--ignorecase', '--ignorecase', [CompletionResultType]::ParameterName, 'Ignore case')
+            [CompletionResult]::new('--clipboard', '--clipboard', [CompletionResultType]::ParameterName, 'Copy result to clipboard')
+            [CompletionResult]::new('-h', '-h', [CompletionResultType]::ParameterName, 'Print help')
+            [CompletionResult]::new('--help', '--help', [CompletionResultType]::ParameterName, 'Print help')
+            break
+        }
+        'rbw;add' {
+            [CompletionResult]::new('--uri', '--uri', [CompletionResultType]::ParameterName, 'URI for the password entry')
+            [CompletionResult]::new('--folder', '--folder', [CompletionResultType]::ParameterName, 'Folder for the password entry')
+            [CompletionResult]::new('-h', '-h', [CompletionResultType]::ParameterName, 'Print help (see more with ''--help'')')
+            [CompletionResult]::new('--help', '--help', [CompletionResultType]::ParameterName, 'Print help (see more with ''--help'')')
+            break
+        }
+        'rbw;generate' {
+            [CompletionResult]::new('--uri', '--uri', [CompletionResultType]::ParameterName, 'URI for the password entry')
+            [CompletionResult]::new('--folder', '--folder', [CompletionResultType]::ParameterName, 'Folder for the password entry')
+            [CompletionResult]::new('--no-symbols', '--no-symbols', [CompletionResultType]::ParameterName, 'Generate a password with no special characters')
+            [CompletionResult]::new('--only-numbers', '--only-numbers', [CompletionResultType]::ParameterName, 'Generate a password consisting of only numbers')
+            [CompletionResult]::new('--nonconfusables', '--nonconfusables', [CompletionResultType]::ParameterName, 'Generate a password without visually similar characters (useful for passwords intended to be written down)')
+            [CompletionResult]::new('--diceware', '--diceware', [CompletionResultType]::ParameterName, 'Generate a password of multiple dictionary words chosen from the EFF word list. The len parameter for this option will set the number of words to generate, rather than characters.')
+            [CompletionResult]::new('-h', '-h', [CompletionResultType]::ParameterName, 'Print help (see more with ''--help'')')
+            [CompletionResult]::new('--help', '--help', [CompletionResultType]::ParameterName, 'Print help (see more with ''--help'')')
+            break
+        }
+        'rbw;gen' {
+            [CompletionResult]::new('--uri', '--uri', [CompletionResultType]::ParameterName, 'URI for the password entry')
+            [CompletionResult]::new('--folder', '--folder', [CompletionResultType]::ParameterName, 'Folder for the password entry')
+            [CompletionResult]::new('--no-symbols', '--no-symbols', [CompletionResultType]::ParameterName, 'Generate a password with no special characters')
+            [CompletionResult]::new('--only-numbers', '--only-numbers', [CompletionResultType]::ParameterName, 'Generate a password consisting of only numbers')
+            [CompletionResult]::new('--nonconfusables', '--nonconfusables', [CompletionResultType]::ParameterName, 'Generate a password without visually similar characters (useful for passwords intended to be written down)')
+            [CompletionResult]::new('--diceware', '--diceware', [CompletionResultType]::ParameterName, 'Generate a password of multiple dictionary words chosen from the EFF word list. The len parameter for this option will set the number of words to generate, rather than characters.')
+            [CompletionResult]::new('-h', '-h', [CompletionResultType]::ParameterName, 'Print help (see more with ''--help'')')
+            [CompletionResult]::new('--help', '--help', [CompletionResultType]::ParameterName, 'Print help (see more with ''--help'')')
+            break
+        }
+        'rbw;edit' {
+            [CompletionResult]::new('--folder', '--folder', [CompletionResultType]::ParameterName, 'Folder name to search in')
+            [CompletionResult]::new('-i', '-i', [CompletionResultType]::ParameterName, 'Ignore case')
+            [CompletionResult]::new('--ignorecase', '--ignorecase', [CompletionResultType]::ParameterName, 'Ignore case')
+            [CompletionResult]::new('-h', '-h', [CompletionResultType]::ParameterName, 'Print help (see more with ''--help'')')
+            [CompletionResult]::new('--help', '--help', [CompletionResultType]::ParameterName, 'Print help (see more with ''--help'')')
+            break
+        }
+        'rbw;remove' {
+            [CompletionResult]::new('--folder', '--folder', [CompletionResultType]::ParameterName, 'Folder name to search in')
+            [CompletionResult]::new('-i', '-i', [CompletionResultType]::ParameterName, 'Ignore case')
+            [CompletionResult]::new('--ignorecase', '--ignorecase', [CompletionResultType]::ParameterName, 'Ignore case')
+            [CompletionResult]::new('-h', '-h', [CompletionResultType]::ParameterName, 'Print help')
+            [CompletionResult]::new('--help', '--help', [CompletionResultType]::ParameterName, 'Print help')
+            break
+        }
+        'rbw;rm' {
+            [CompletionResult]::new('--folder', '--folder', [CompletionResultType]::ParameterName, 'Folder name to search in')
+            [CompletionResult]::new('-i', '-i', [CompletionResultType]::ParameterName, 'Ignore case')
+            [CompletionResult]::new('--ignorecase', '--ignorecase', [CompletionResultType]::ParameterName, 'Ignore case')
+            [CompletionResult]::new('-h', '-h', [CompletionResultType]::ParameterName, 'Print help')
+            [CompletionResult]::new('--help', '--help', [CompletionResultType]::ParameterName, 'Print help')
+            break
+        }
+        'rbw;history' {
+            [CompletionResult]::new('--folder', '--folder', [CompletionResultType]::ParameterName, 'Folder name to search in')
+            [CompletionResult]::new('-i', '-i', [CompletionResultType]::ParameterName, 'Ignore case')
+            [CompletionResult]::new('--ignorecase', '--ignorecase', [CompletionResultType]::ParameterName, 'Ignore case')
+            [CompletionResult]::new('-h', '-h', [CompletionResultType]::ParameterName, 'Print help')
+            [CompletionResult]::new('--help', '--help', [CompletionResultType]::ParameterName, 'Print help')
+            break
+        }
+        'rbw;lock' {
+            [CompletionResult]::new('-h', '-h', [CompletionResultType]::ParameterName, 'Print help')
+            [CompletionResult]::new('--help', '--help', [CompletionResultType]::ParameterName, 'Print help')
+            break
+        }
+        'rbw;purge' {
+            [CompletionResult]::new('-h', '-h', [CompletionResultType]::ParameterName, 'Print help')
+            [CompletionResult]::new('--help', '--help', [CompletionResultType]::ParameterName, 'Print help')
+            break
+        }
+        'rbw;stop-agent' {
+            [CompletionResult]::new('-h', '-h', [CompletionResultType]::ParameterName, 'Print help')
+            [CompletionResult]::new('--help', '--help', [CompletionResultType]::ParameterName, 'Print help')
+            break
+        }
+        'rbw;gen-completions' {
+            [CompletionResult]::new('-h', '-h', [CompletionResultType]::ParameterName, 'Print help')
+            [CompletionResult]::new('--help', '--help', [CompletionResultType]::ParameterName, 'Print help')
+            break
+        }
+        'rbw;help' {
+            [CompletionResult]::new('config', 'config', [CompletionResultType]::ParameterValue, 'Get or set configuration options')
+            [CompletionResult]::new('register', 'register', [CompletionResultType]::ParameterValue, 'Register this device with the Bitwarden server')
+            [CompletionResult]::new('login', 'login', [CompletionResultType]::ParameterValue, 'Log in to the Bitwarden server')
+            [CompletionResult]::new('unlock', 'unlock', [CompletionResultType]::ParameterValue, 'Unlock the local Bitwarden database')
+            [CompletionResult]::new('unlocked', 'unlocked', [CompletionResultType]::ParameterValue, 'Check if the local Bitwarden database is unlocked')
+            [CompletionResult]::new('sync', 'sync', [CompletionResultType]::ParameterValue, 'Update the local copy of the Bitwarden database')
+            [CompletionResult]::new('list', 'list', [CompletionResultType]::ParameterValue, 'List all entries in the local Bitwarden database')
+            [CompletionResult]::new('get', 'get', [CompletionResultType]::ParameterValue, 'Display the password for a given entry')
+            [CompletionResult]::new('search', 'search', [CompletionResultType]::ParameterValue, 'Search for entries')
+            [CompletionResult]::new('code', 'code', [CompletionResultType]::ParameterValue, 'Display the authenticator code for a given entry')
+            [CompletionResult]::new('add', 'add', [CompletionResultType]::ParameterValue, 'Add a new password to the database')
+            [CompletionResult]::new('generate', 'generate', [CompletionResultType]::ParameterValue, 'Generate a new password')
+            [CompletionResult]::new('edit', 'edit', [CompletionResultType]::ParameterValue, 'Modify an existing password')
+            [CompletionResult]::new('remove', 'remove', [CompletionResultType]::ParameterValue, 'Remove a given entry')
+            [CompletionResult]::new('history', 'history', [CompletionResultType]::ParameterValue, 'View the password history for a given entry')
+            [CompletionResult]::new('lock', 'lock', [CompletionResultType]::ParameterValue, 'Lock the password database')
+            [CompletionResult]::new('purge', 'purge', [CompletionResultType]::ParameterValue, 'Remove the local copy of the password database')
+            [CompletionResult]::new('stop-agent', 'stop-agent', [CompletionResultType]::ParameterValue, 'Terminate the background agent')
+            [CompletionResult]::new('gen-completions', 'gen-completions', [CompletionResultType]::ParameterValue, 'Generate completion script for the given shell')
+            [CompletionResult]::new('help', 'help', [CompletionResultType]::ParameterValue, 'Print this message or the help of the given subcommand(s)')
+            break
+        }
+        'rbw;help;config' {
+            [CompletionResult]::new('show', 'show', [CompletionResultType]::ParameterValue, 'Show the values of all configuration settings')
+            [CompletionResult]::new('set', 'set', [CompletionResultType]::ParameterValue, 'Set a configuration option')
+            [CompletionResult]::new('unset', 'unset', [CompletionResultType]::ParameterValue, 'Reset a configuration option to its default')
+            break
+        }
+        'rbw;help;config;show' {
+            break
+        }
+        'rbw;help;config;set' {
+            break
+        }
+        'rbw;help;config;unset' {
+            break
+        }
+        'rbw;help;register' {
+            break
+        }
+        'rbw;help;login' {
+            break
+        }
+        'rbw;help;unlock' {
+            break
+        }
+        'rbw;help;unlocked' {
+            break
+        }
+        'rbw;help;sync' {
+            break
+        }
+        'rbw;help;list' {
+            break
+        }
+        'rbw;help;get' {
+            break
+        }
+        'rbw;help;search' {
+            break
+        }
+        'rbw;help;code' {
+            break
+        }
+        'rbw;help;add' {
+            break
+        }
+        'rbw;help;generate' {
+            break
+        }
+        'rbw;help;edit' {
+            break
+        }
+        'rbw;help;remove' {
+            break
+        }
+        'rbw;help;history' {
+            break
+        }
+        'rbw;help;lock' {
+            break
+        }
+        'rbw;help;purge' {
+            break
+        }
+        'rbw;help;stop-agent' {
+            break
+        }
+        'rbw;help;gen-completions' {
+            break
+        }
+        'rbw;help;help' {
+            break
+        }
+    })
+
+    $completions.Where{ $_.CompletionText -like "$wordToComplete*" } |
+        Sort-Object -Property ListItemText
+}
+-- stderr --

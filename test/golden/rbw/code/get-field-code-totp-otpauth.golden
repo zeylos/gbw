@@ -1,0 +1,14 @@
+-- name --
+code/get-field-code-totp-otpauth
+-- args --
+get
+totp-otpauth
+-f
+code
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+<totp:8>
+-- stderr --

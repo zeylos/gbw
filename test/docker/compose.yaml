@@ -1,0 +1,47 @@
+services:
+  vaultwarden:
+    image: vaultwarden/server:1.37.5@sha256:4fe17f415f90087377d37c755e0ea3cf189dcc6794e49cdd2a9adbb4937d9e1f
+    container_name: gbw-vaultwarden
+    network_mode: host
+    restart: "no"
+    environment:
+      ROCKET_ADDRESS: 127.0.0.1
+      ROCKET_PORT: "8000"
+      DOMAIN: http://localhost:8000
+      I_REALLY_WANT_VOLATILE_STORAGE: "true"
+      SIGNUPS_ALLOWED: "true"
+      SIGNUPS_VERIFY: "false"
+      ENABLE_WEBSOCKET: "true"
+      ADMIN_TOKEN: gbw-test-admin-token
+      # The burst values are u16 in Vaultwarden. A larger value is ignored and the default (10, 50, 3) applies.
+      LOGIN_RATELIMIT_MAX_BURST: "60000"
+      LOGIN_RATELIMIT_SECONDS: "1"
+      UNAUTHENTICATED_RATELIMIT_MAX_BURST: "60000"
+      UNAUTHENTICATED_RATELIMIT_SECONDS: "1"
+      ADMIN_RATELIMIT_MAX_BURST: "60000"
+      ADMIN_RATELIMIT_SECONDS: "1"
+
+  # Image tag "testing" on 2026-12-10. The tag moves: only the digest is stable.
+  # The 1.37.5 image has no passkey login. The main branch has it (pull request 7968).
+  # The rpId is the host of DOMAIN: an IP address would turn the feature off.
+  vaultwarden-passkey:
+    image: vaultwarden/server:testing@sha256:8341307fdaf3dc810f893b891e1942454ff7e4e1346ef4c11469a433916e4782
+    container_name: gbw-vaultwarden-passkey
+    network_mode: host
+    restart: "no"
+    environment:
+      ROCKET_ADDRESS: 127.0.0.1
+      ROCKET_PORT: "8001"
+      DOMAIN: http://localhost:8001
+      I_REALLY_WANT_VOLATILE_STORAGE: "true"
+      SIGNUPS_ALLOWED: "true"
+      SIGNUPS_VERIFY: "false"
+      ENABLE_WEBSOCKET: "true"
+      ADMIN_TOKEN: gbw-test-admin-token
+      # The burst values are u16 in Vaultwarden. A larger value is ignored and the default applies.
+      LOGIN_RATELIMIT_MAX_BURST: "60000"
+      LOGIN_RATELIMIT_SECONDS: "1"
+      UNAUTHENTICATED_RATELIMIT_MAX_BURST: "60000"
+      UNAUTHENTICATED_RATELIMIT_SECONDS: "1"
+      ADMIN_RATELIMIT_MAX_BURST: "60000"
+      ADMIN_RATELIMIT_SECONDS: "1"

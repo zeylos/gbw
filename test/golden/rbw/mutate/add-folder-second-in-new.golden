@@ -1,0 +1,15 @@
+-- name --
+mutate/add-folder-second-in-new
+-- args --
+add
+added-folder-new-2
+--folder
+brandnew
+-- stdin --
+pw-folder-new-2
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

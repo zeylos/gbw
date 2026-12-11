@@ -1,0 +1,12 @@
+-- name --
+mutate/remove-org-entry
+-- args --
+remove
+github
+orguser
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

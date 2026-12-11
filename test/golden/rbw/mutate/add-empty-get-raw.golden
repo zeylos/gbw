@@ -1,0 +1,26 @@
+-- name --
+mutate/add-empty-get-raw
+-- args --
+get
+added-empty
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/added-empty>",
+  "folder": null,
+  "name": "added-empty",
+  "data": {
+    "username": null,
+    "password": null,
+    "totp": null,
+    "uris": []
+  },
+  "fields": [],
+  "notes": null,
+  "history": []
+}
+-- stderr --

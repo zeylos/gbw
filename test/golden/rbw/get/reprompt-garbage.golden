@@ -1,0 +1,15 @@
+-- name --
+get/reprompt-garbage
+-- args --
+get
+reprompt-entry
+-- account --
+alice
+-- pinentry --
+garbage
+-- exit --
+0
+-- stdout --
+-- stderr --
+WARN: failed to decrypt password: failed to decrypt: failed to read password from pinentry: failed to parse pinentry output ("this is not an assuan reply\n")
+entry for 'reprompt-entry' had no password

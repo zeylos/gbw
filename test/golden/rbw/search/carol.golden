@@ -1,0 +1,12 @@
+-- name --
+search/carol
+-- args --
+search
+carol
+-- account --
+carol
+-- exit --
+0
+-- stdout --
+carol-login
+-- stderr --

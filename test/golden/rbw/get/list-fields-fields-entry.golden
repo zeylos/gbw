@@ -1,0 +1,22 @@
+-- name --
+get/list-fields-fields-entry
+-- args --
+get
+fields-entry
+--list-fields
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+username
+uris
+password
+text-field
+hidden-field
+bool-true
+bool-false
+linked-username
+linked-password
+
+-- stderr --

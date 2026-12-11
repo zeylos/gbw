@@ -1,0 +1,63 @@
+-- name --
+list/fields-id-type
+-- args --
+list
+--fields
+id,type
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+<id:alice/5f2d8e1a-3b4c-4d6e-8f70-1a2b3c4d5e6f@uuiduser>	Login
+<id:alice/personal/Café Ünïcödé 日本語@üser>	Login
+<id:alice/MiXeD CaSe Name@mixed>	Login
+<id:alice/empty-card>	Card
+<id:alice/empty-identity>	Identity
+<id:alice/empty-note>	Note
+<id:alice/fields-entry@fielder>	Login
+<id:alice/git@gituser>	Login
+<id:alice/github@nofolder>	Login
+<id:alice/personal/github@foo>	Login
+<id:alice/work/github@bar>	Login
+<id:alice/work/github@foo>	Login
+<id:org/github@orguser>	Login
+<id:alice/gitlab@gluser>	Login
+<id:alice/history-entry@hist>	Login
+<id:alice/history-six@hist6>	Login
+<id:alice/itemkey-card>	Card
+<id:alice/itemkey-entry@keyed>	Login
+<id:alice/itemkey-identity>	Identity
+<id:alice/itemkey-note>	Note
+<id:alice/personal/my-card>	Card
+<id:alice/my-identity>	Identity
+<id:alice/my-note>	Note
+<id:alice/personal/name with  spaces@spacey>	Login
+<id:alice/nopassword-entry@nopw>	Login
+<id:alice/notes-entry@noter>	Login
+<id:alice/nouser>	Login
+<id:org/org-login@orguser>	Login
+<id:org/org-reprompt-entry@orgcareful>	Login
+<id:alice/reprompt-entry@careful>	Login
+<id:alice/ssh-ed25519>	SSH Key
+<id:alice/ssh-rsa3072>	SSH Key
+<id:alice/totp-bare@totp-user>	Login
+<id:alice/totp-otpauth@totp-user>	Login
+<id:alice/totp-spaced@totp-user>	Login
+<id:alice/totp-steam@totp-user>	Login
+<id:alice/uri-barehost@u>	Login
+<id:alice/uri-barehost-host@u>	Login
+<id:alice/uri-default@u>	Login
+<id:alice/uri-domain@u>	Login
+<id:alice/uri-exact@u>	Login
+<id:alice/uri-host@u>	Login
+<id:alice/uri-hostport@u>	Login
+<id:alice/uri-ip@u>	Login
+<id:alice/uri-multi@u>	Login
+<id:alice/uri-never@u>	Login
+<id:alice/uri-port@u>	Login
+<id:alice/uri-regex@u>	Login
+<id:alice/uri-schemeless@u>	Login
+<id:alice/uri-startswith@u>	Login
+<id:alice/work/infra/work-infra-server@root>	Login
+-- stderr --

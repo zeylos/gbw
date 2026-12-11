@@ -1,0 +1,15 @@
+-- name --
+get/folder-work-bar
+-- args --
+get
+github
+bar
+--folder
+work
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-github-work-bar
+-- stderr --

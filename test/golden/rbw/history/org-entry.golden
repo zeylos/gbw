@@ -1,0 +1,11 @@
+-- name --
+history/org-entry
+-- args --
+history
+org-login
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

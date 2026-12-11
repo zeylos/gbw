@@ -1,0 +1,14 @@
+-- name --
+get/folder-nested-substring
+-- args --
+get
+work-infra-server
+--folder
+infra
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-infra
+-- stderr --

@@ -1,0 +1,12 @@
+-- name --
+mutate/edit-noagent-get
+-- args --
+get
+uri-host
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-noagent-edit
+-- stderr --

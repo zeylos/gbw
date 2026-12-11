@@ -1,0 +1,14 @@
+-- name --
+search/fields-unknown
+-- args --
+search
+github
+--fields
+bogus
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw search: unknown field bogus

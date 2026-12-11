@@ -1,0 +1,23 @@
+-- name --
+generate/conflict-all-four
+-- args --
+generate
+10
+--no-symbols
+--only-numbers
+--nonconfusables
+--diceware
+-- account --
+alice
+-- exit --
+2
+-- stdout --
+-- stderr --
+error: the argument '--no-symbols' cannot be used with:
+  --only-numbers
+  --nonconfusables
+  --diceware
+
+Usage: rbw generate --no-symbols <LEN> [NAME] [USER]
+
+For more information, try '--help'.

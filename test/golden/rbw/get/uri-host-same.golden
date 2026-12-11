@@ -1,0 +1,12 @@
+-- name --
+get/uri-host-same
+-- args --
+get
+https://host.example.com:8443/zzz
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-uri
+-- stderr --

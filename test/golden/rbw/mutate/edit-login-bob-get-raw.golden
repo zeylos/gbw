@@ -1,0 +1,31 @@
+-- name --
+mutate/edit-login-bob-get-raw
+-- args --
+get
+bob-bank
+--raw
+-- account --
+bob
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:bob/bob-bank@bob>",
+  "folder": null,
+  "name": "bob-bank",
+  "data": {
+    "username": "bob",
+    "password": "pw-bob-bank-edited",
+    "totp": null,
+    "uris": []
+  },
+  "fields": [],
+  "notes": null,
+  "history": [
+    {
+      "last_used_date": "<now>",
+      "password": "pw-bob-bank"
+    }
+  ]
+}
+-- stderr --

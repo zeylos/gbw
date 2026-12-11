@@ -1,0 +1,14 @@
+-- name --
+get/itemkey-card-field-exp
+-- args --
+get
+itemkey-card
+--field
+exp
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+01/2031
+-- stderr --

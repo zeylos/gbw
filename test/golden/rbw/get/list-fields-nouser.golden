@@ -1,0 +1,14 @@
+-- name --
+get/list-fields-nouser
+-- args --
+get
+nouser
+--list-fields
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+uris
+password
+-- stderr --

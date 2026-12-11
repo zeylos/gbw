@@ -1,0 +1,13 @@
+-- name --
+get/name-case-substring-flag
+-- args --
+get
+-i
+mixed
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-mixed
+-- stderr --

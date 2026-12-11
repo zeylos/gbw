@@ -1,0 +1,14 @@
+-- name --
+get/login-field-short-flag
+-- args --
+get
+notes-entry
+-f
+password
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-notes
+-- stderr --

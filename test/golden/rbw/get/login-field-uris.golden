@@ -1,0 +1,14 @@
+-- name --
+get/login-field-uris
+-- args --
+get
+notes-entry
+--field
+uris
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+
+-- stderr --

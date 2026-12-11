@@ -1,0 +1,13 @@
+-- name --
+get/uri-ignorecase-flag
+-- args --
+get
+-i
+https://DEFAULT.example.com/
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-uri
+-- stderr --

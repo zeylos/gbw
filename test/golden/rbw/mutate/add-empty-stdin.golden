@@ -1,0 +1,11 @@
+-- name --
+mutate/add-empty-stdin
+-- args --
+add
+added-empty
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

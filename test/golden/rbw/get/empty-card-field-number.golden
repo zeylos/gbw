@@ -1,0 +1,14 @@
+-- name --
+get/empty-card-field-number
+-- args --
+get
+empty-card
+--field
+number
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --
+entry for 'empty-card' had no card number

@@ -1,0 +1,16 @@
+-- name --
+mutate/add-bob-list
+-- args --
+list
+--fields
+id,name,user
+-- account --
+bob
+-- exit --
+0
+-- stdout --
+<id:bob/bob-added@bu>	bob-added	bu
+<id:bob/bob-bank@bob>	bob-bank	bob
+<id:bob/bob-mail@bob@example.com>	bob-mail	bob@example.com
+<id:bob/github@bobuser>	github	bobuser
+-- stderr --

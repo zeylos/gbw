@@ -1,0 +1,11 @@
+-- name --
+history/card
+-- args --
+history
+my-card
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

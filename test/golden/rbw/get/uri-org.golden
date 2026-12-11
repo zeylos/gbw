@@ -1,0 +1,12 @@
+-- name --
+get/uri-org
+-- args --
+get
+https://org.example.com/
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-org
+-- stderr --

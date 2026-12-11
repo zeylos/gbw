@@ -1,0 +1,13 @@
+-- name --
+get/fallback-ssh-ed25519-no-such-field
+-- args --
+get
+ssh-ed25519
+--field
+no-such-field
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

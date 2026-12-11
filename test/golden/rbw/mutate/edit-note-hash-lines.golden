@@ -1,0 +1,15 @@
+-- name --
+mutate/edit-note-hash-lines
+-- args --
+edit
+empty-note
+-- stdin --
+# not a comment? first
+kept
+# dropped
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

@@ -1,0 +1,23 @@
+-- name --
+misc/help-config-unset
+-- args --
+config
+unset
+--help
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+0
+-- stdout --
+Reset a configuration option to its default
+
+Usage: rbw config unset <KEY>
+
+Arguments:
+  <KEY>  Configuration key to unset
+
+Options:
+  -h, --help  Print help
+-- stderr --

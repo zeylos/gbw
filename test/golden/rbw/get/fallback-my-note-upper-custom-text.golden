@@ -1,0 +1,14 @@
+-- name --
+get/fallback-my-note-upper-custom-text
+-- args --
+get
+my-note
+--field
+CUSTOM-TEXT
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+custom text value
+-- stderr --

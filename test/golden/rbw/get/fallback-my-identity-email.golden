@@ -1,0 +1,14 @@
+-- name --
+get/fallback-my-identity-email
+-- args --
+get
+my-identity
+--field
+email
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+alice.identity@example.com
+-- stderr --

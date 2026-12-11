@@ -1,0 +1,12 @@
+-- name --
+search/uri-host-only
+-- args --
+search
+10.0.0.5
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+work-infra-server
+-- stderr --

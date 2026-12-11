@@ -1,0 +1,19 @@
+-- name --
+misc/help-short-unlocked
+-- args --
+unlocked
+-h
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+0
+-- stdout --
+Check if the local Bitwarden database is unlocked
+
+Usage: rbw unlocked
+
+Options:
+  -h, --help  Print help
+-- stderr --

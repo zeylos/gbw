@@ -1,0 +1,12 @@
+-- name --
+search/notes-itemkey
+-- args --
+search
+protected by
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+itemkey-entry
+-- stderr --

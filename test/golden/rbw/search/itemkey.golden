@@ -1,0 +1,17 @@
+-- name --
+search/itemkey
+-- args --
+search
+itemkey
+--fields
+name,type
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+itemkey-card	Card
+itemkey-entry	Login
+itemkey-identity	Identity
+itemkey-note	Note
+-- stderr --

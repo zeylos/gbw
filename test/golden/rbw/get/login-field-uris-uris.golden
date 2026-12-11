@@ -1,0 +1,17 @@
+-- name --
+get/login-field-uris-uris
+-- args --
+get
+uri-multi
+--field
+uris
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+https://multi-a.example.com
+https://multi-b.example.com/b
+https://multi-c.example.com/c
+androidapp://com.example.app
+-- stderr --

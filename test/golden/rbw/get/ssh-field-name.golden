@@ -1,0 +1,13 @@
+-- name --
+get/ssh-field-name
+-- args --
+get
+ssh-ed25519
+--field
+name
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

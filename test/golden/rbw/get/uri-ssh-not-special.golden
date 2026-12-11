@@ -1,0 +1,12 @@
+-- name --
+get/uri-ssh-not-special
+-- args --
+get
+ssh://10.0.0.5
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'ssh://10.0.0.5': no entry found

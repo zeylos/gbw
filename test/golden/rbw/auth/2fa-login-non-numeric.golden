@@ -1,0 +1,20 @@
+-- name --
+auth/2fa-login-non-numeric
+-- args --
+login
+-- account --
+dave
+-- setup --
+configured
+-- pinentry --
+2fa-non-numeric
+-- dialogue --
+GETPIN title="rbw" prompt="Master Password" desc="Log in to 127.0.0.1" error="" reply=pin
+GETPIN title="rbw" prompt="Authenticator App" desc="Enter the 6 digit verification code from your authenticator app." error="" reply=pin
+GETPIN title="rbw" prompt="Authenticator App" desc="Enter the 6 digit verification code from your authenticator app." error="TOTP code is not a number (attempt 2/3)" reply=pin
+GETPIN title="rbw" prompt="Authenticator App" desc="Enter the 6 digit verification code from your authenticator app." error="TOTP code is not a number (attempt 3/3)" reply=pin
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw login: failed to log in to bitwarden instance: TOTP code is not a number

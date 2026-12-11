@@ -1,0 +1,12 @@
+-- name --
+get/name-substring-unique
+-- args --
+get
+gitl
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-gitlab
+-- stderr --

@@ -1,0 +1,22 @@
+-- name --
+misc/help-short-ls
+-- args --
+ls
+-h
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+0
+-- stdout --
+List all entries in the local Bitwarden database
+
+Usage: rbw list [OPTIONS]
+
+Options:
+      --fields <FIELDS>  Fields to display. Available options are id, name, user, folder, type.
+                         Multiple fields will be separated by tabs. [default: name]
+      --raw              Display output as JSON
+  -h, --help             Print help
+-- stderr --

@@ -1,0 +1,466 @@
+-- name --
+list/raw-with-fields
+-- args --
+list
+--raw
+--fields
+id
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+[
+  {
+    "id": "<id:alice/5f2d8e1a-3b4c-4d6e-8f70-1a2b3c4d5e6f@uuiduser>",
+    "name": "5f2d8e1a-3b4c-4d6e-8f70-1a2b3c4d5e6f",
+    "user": "uuiduser",
+    "folder": null,
+    "uris": [],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/personal/Café Ünïcödé 日本語@üser>",
+    "name": "Café Ünïcödé 日本語",
+    "user": "üser",
+    "folder": "personal",
+    "uris": [],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/MiXeD CaSe Name@mixed>",
+    "name": "MiXeD CaSe Name",
+    "user": "mixed",
+    "folder": null,
+    "uris": [],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/empty-card>",
+    "name": "empty-card",
+    "user": null,
+    "folder": null,
+    "uris": null,
+    "type": "Card"
+  },
+  {
+    "id": "<id:alice/empty-identity>",
+    "name": "empty-identity",
+    "user": null,
+    "folder": null,
+    "uris": null,
+    "type": "Identity"
+  },
+  {
+    "id": "<id:alice/empty-note>",
+    "name": "empty-note",
+    "user": null,
+    "folder": null,
+    "uris": null,
+    "type": "Note"
+  },
+  {
+    "id": "<id:alice/fields-entry@fielder>",
+    "name": "fields-entry",
+    "user": "fielder",
+    "folder": null,
+    "uris": [],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/git@gituser>",
+    "name": "git",
+    "user": "gituser",
+    "folder": null,
+    "uris": [],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/github@nofolder>",
+    "name": "github",
+    "user": "nofolder",
+    "folder": null,
+    "uris": [],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/personal/github@foo>",
+    "name": "github",
+    "user": "foo",
+    "folder": "personal",
+    "uris": [],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/work/github@bar>",
+    "name": "github",
+    "user": "bar",
+    "folder": "work",
+    "uris": [
+      "https://github.com/login"
+    ],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/work/github@foo>",
+    "name": "github",
+    "user": "foo",
+    "folder": "work",
+    "uris": [
+      "https://github.com/login"
+    ],
+    "type": "Login"
+  },
+  {
+    "id": "<id:org/github@orguser>",
+    "name": "github",
+    "user": "orguser",
+    "folder": null,
+    "uris": [],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/gitlab@gluser>",
+    "name": "gitlab",
+    "user": "gluser",
+    "folder": null,
+    "uris": [
+      "https://gitlab.com"
+    ],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/history-entry@hist>",
+    "name": "history-entry",
+    "user": "hist",
+    "folder": null,
+    "uris": [],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/history-six@hist6>",
+    "name": "history-six",
+    "user": "hist6",
+    "folder": null,
+    "uris": [],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/itemkey-card>",
+    "name": "itemkey-card",
+    "user": null,
+    "folder": null,
+    "uris": null,
+    "type": "Card"
+  },
+  {
+    "id": "<id:alice/itemkey-entry@keyed>",
+    "name": "itemkey-entry",
+    "user": "keyed",
+    "folder": null,
+    "uris": [
+      "https://itemkey.example.com"
+    ],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/itemkey-identity>",
+    "name": "itemkey-identity",
+    "user": null,
+    "folder": null,
+    "uris": null,
+    "type": "Identity"
+  },
+  {
+    "id": "<id:alice/itemkey-note>",
+    "name": "itemkey-note",
+    "user": null,
+    "folder": null,
+    "uris": null,
+    "type": "Note"
+  },
+  {
+    "id": "<id:alice/personal/my-card>",
+    "name": "my-card",
+    "user": null,
+    "folder": "personal",
+    "uris": null,
+    "type": "Card"
+  },
+  {
+    "id": "<id:alice/my-identity>",
+    "name": "my-identity",
+    "user": null,
+    "folder": null,
+    "uris": null,
+    "type": "Identity"
+  },
+  {
+    "id": "<id:alice/my-note>",
+    "name": "my-note",
+    "user": null,
+    "folder": null,
+    "uris": null,
+    "type": "Note"
+  },
+  {
+    "id": "<id:alice/personal/name with  spaces@spacey>",
+    "name": "name with  spaces",
+    "user": "spacey",
+    "folder": "personal",
+    "uris": [],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/nopassword-entry@nopw>",
+    "name": "nopassword-entry",
+    "user": "nopw",
+    "folder": null,
+    "uris": [],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/notes-entry@noter>",
+    "name": "notes-entry",
+    "user": "noter",
+    "folder": null,
+    "uris": [],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/nouser>",
+    "name": "nouser",
+    "user": null,
+    "folder": null,
+    "uris": [],
+    "type": "Login"
+  },
+  {
+    "id": "<id:org/org-login@orguser>",
+    "name": "org-login",
+    "user": "orguser",
+    "folder": null,
+    "uris": [
+      "https://org.example.com"
+    ],
+    "type": "Login"
+  },
+  {
+    "id": "<id:org/org-reprompt-entry@orgcareful>",
+    "name": "org-reprompt-entry",
+    "user": "orgcareful",
+    "folder": null,
+    "uris": [],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/reprompt-entry@careful>",
+    "name": "reprompt-entry",
+    "user": "careful",
+    "folder": null,
+    "uris": [],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/ssh-ed25519>",
+    "name": "ssh-ed25519",
+    "user": null,
+    "folder": null,
+    "uris": null,
+    "type": "SSH Key"
+  },
+  {
+    "id": "<id:alice/ssh-rsa3072>",
+    "name": "ssh-rsa3072",
+    "user": null,
+    "folder": null,
+    "uris": null,
+    "type": "SSH Key"
+  },
+  {
+    "id": "<id:alice/totp-bare@totp-user>",
+    "name": "totp-bare",
+    "user": "totp-user",
+    "folder": null,
+    "uris": [],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/totp-otpauth@totp-user>",
+    "name": "totp-otpauth",
+    "user": "totp-user",
+    "folder": null,
+    "uris": [],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/totp-spaced@totp-user>",
+    "name": "totp-spaced",
+    "user": "totp-user",
+    "folder": null,
+    "uris": [],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/totp-steam@totp-user>",
+    "name": "totp-steam",
+    "user": "totp-user",
+    "folder": null,
+    "uris": [],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/uri-barehost@u>",
+    "name": "uri-barehost",
+    "user": "u",
+    "folder": null,
+    "uris": [
+      "barehost.example.org"
+    ],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/uri-barehost-host@u>",
+    "name": "uri-barehost-host",
+    "user": "u",
+    "folder": null,
+    "uris": [
+      "barehosthost.example.org"
+    ],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/uri-default@u>",
+    "name": "uri-default",
+    "user": "u",
+    "folder": null,
+    "uris": [
+      "https://default.example.com/path"
+    ],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/uri-domain@u>",
+    "name": "uri-domain",
+    "user": "u",
+    "folder": null,
+    "uris": [
+      "https://www.domain.example.com/a"
+    ],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/uri-exact@u>",
+    "name": "uri-exact",
+    "user": "u",
+    "folder": null,
+    "uris": [
+      "https://exact.example.com/exact"
+    ],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/uri-host@u>",
+    "name": "uri-host",
+    "user": "u",
+    "folder": null,
+    "uris": [
+      "https://host.example.com:8443/a"
+    ],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/uri-hostport@u>",
+    "name": "uri-hostport",
+    "user": "u",
+    "folder": null,
+    "uris": [
+      "hostport.example.org:8080"
+    ],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/uri-ip@u>",
+    "name": "uri-ip",
+    "user": "u",
+    "folder": null,
+    "uris": [
+      "http://192.168.1.10:8080/admin"
+    ],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/uri-multi@u>",
+    "name": "uri-multi",
+    "user": "u",
+    "folder": null,
+    "uris": [
+      "https://multi-a.example.com",
+      "https://multi-b.example.com/b",
+      "https://multi-c.example.com/c",
+      "androidapp://com.example.app"
+    ],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/uri-never@u>",
+    "name": "uri-never",
+    "user": "u",
+    "folder": null,
+    "uris": [
+      "https://never.example.com"
+    ],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/uri-port@u>",
+    "name": "uri-port",
+    "user": "u",
+    "folder": null,
+    "uris": [
+      "https://port.example.com:8443/login"
+    ],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/uri-regex@u>",
+    "name": "uri-regex",
+    "user": "u",
+    "folder": null,
+    "uris": [
+      "^https://regex\\.example\\.com/.*$"
+    ],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/uri-schemeless@u>",
+    "name": "uri-schemeless",
+    "user": "u",
+    "folder": null,
+    "uris": [
+      "schemeless.example.org/login"
+    ],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/uri-startswith@u>",
+    "name": "uri-startswith",
+    "user": "u",
+    "folder": null,
+    "uris": [
+      "https://start.example.com/prefix/"
+    ],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/work/infra/work-infra-server@root>",
+    "name": "work-infra-server",
+    "user": "root",
+    "folder": "work/infra",
+    "uris": [
+      "ssh://10.0.0.5"
+    ],
+    "type": "Login"
+  }
+]
+-- stderr --

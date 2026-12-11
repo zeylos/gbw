@@ -1,0 +1,26 @@
+-- name --
+search/single-space
+-- args --
+search
+" "
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+Café Ünïcödé 日本語
+MiXeD CaSe Name
+fields-entry
+itemkey-card
+itemkey-entry
+itemkey-identity
+itemkey-note
+my-card
+my-identity
+my-note
+name with  spaces
+notes-entry
+org-login
+org-reprompt-entry
+ssh-ed25519
+-- stderr --

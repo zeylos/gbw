@@ -1,0 +1,14 @@
+-- name --
+get/identity-field-passport
+-- args --
+get
+my-identity
+--field
+passport
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+X1234567
+-- stderr --

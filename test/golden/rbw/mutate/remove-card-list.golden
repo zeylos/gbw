@@ -1,0 +1,15 @@
+-- name --
+mutate/remove-card-list
+-- args --
+search
+my-
+--fields
+name,type
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+my-identity	Identity
+my-note	Note
+-- stderr --

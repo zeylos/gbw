@@ -1,0 +1,30 @@
+-- name --
+misc/help-via-help-get
+-- args --
+help
+get
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+0
+-- stdout --
+Display the password for a given entry
+
+Usage: rbw get [OPTIONS] <NEEDLE> [USER]
+
+Arguments:
+  <NEEDLE>  Name, URI or UUID of the entry to display
+  [USER]    Username of the entry to display
+
+Options:
+      --folder <FOLDER>  Folder name to search in
+  -i, --ignorecase       Ignore case
+  -f, --field <FIELD>    Field to get
+      --full             Display the notes in addition to the password
+      --raw              Display output as JSON
+  -c, --clipboard        Copy result to clipboard
+  -l, --list-fields      List fields in this entry
+  -h, --help             Print help
+-- stderr --

@@ -1,0 +1,15 @@
+-- name --
+config/set-email-fresh
+-- args --
+config
+set
+email
+first@example.com
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+0
+-- stdout --
+-- stderr --

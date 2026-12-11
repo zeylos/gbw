@@ -1,0 +1,12 @@
+-- name --
+get/default-empty-identity
+-- args --
+get
+empty-identity
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --
+entry for 'empty-identity' had no name

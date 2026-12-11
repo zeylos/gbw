@@ -1,0 +1,15 @@
+-- name --
+config/set-sync-interval-600
+-- args --
+config
+set
+sync_interval
+600
+-- account --
+alice
+-- setup --
+configured
+-- exit --
+0
+-- stdout --
+-- stderr --

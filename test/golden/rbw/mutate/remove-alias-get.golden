@@ -1,0 +1,12 @@
+-- name --
+mutate/remove-alias-get
+-- args --
+get
+<id:alice/added-basic@added-user>
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for '<id:alice/added-basic@added-user>': no entry found

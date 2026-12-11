@@ -1,0 +1,53 @@
+-- name --
+misc/help-generate
+-- args --
+generate
+--help
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+0
+-- stdout --
+Generate a new password
+
+If given a password entry name, also save the generated password to the database.
+
+Usage: rbw generate [OPTIONS] <LEN> [NAME] [USER]
+
+Arguments:
+  <LEN>
+          Length of the password to generate
+
+  [NAME]
+          Name of the password entry
+
+  [USER]
+          Username for the password entry
+
+Options:
+      --uri <URI>
+          URI for the password entry
+
+      --folder <FOLDER>
+          Folder for the password entry
+
+      --no-symbols
+          Generate a password with no special characters
+
+      --only-numbers
+          Generate a password consisting of only numbers
+
+      --nonconfusables
+          Generate a password without visually similar characters (useful for passwords intended to
+          be written down)
+
+      --diceware
+          Generate a password of multiple dictionary words chosen from the EFF word list. The len
+          parameter for this option will set the number of words to generate, rather than
+          characters.
+
+  -h, --help
+          Print help (see a summary with '-h')
+-- stderr --

@@ -1,0 +1,12 @@
+-- name --
+mutate/remove-added-get
+-- args --
+get
+added-nouser
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'added-nouser': no entry found

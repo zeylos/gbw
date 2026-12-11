@@ -1,0 +1,12 @@
+-- name --
+get/uri-multi-c
+-- args --
+get
+https://multi-c.example.com/c
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-uri
+-- stderr --

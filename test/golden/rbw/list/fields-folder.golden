@@ -1,0 +1,63 @@
+-- name --
+list/fields-folder
+-- args --
+list
+--fields
+folder
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+
+personal
+
+
+
+
+
+
+
+
+personal
+work
+work
+
+
+
+
+
+
+
+personal
+
+
+personal
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+work/infra
+-- stderr --

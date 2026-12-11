@@ -1,0 +1,12 @@
+-- name --
+get/uri-ip-https
+-- args --
+get
+https://192.168.1.10:8080/admin
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'https://192.168.1.10:8080/admin': no entry found

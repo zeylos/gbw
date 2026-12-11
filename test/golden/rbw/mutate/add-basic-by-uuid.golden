@@ -1,0 +1,12 @@
+-- name --
+mutate/add-basic-by-uuid
+-- args --
+get
+<id:alice/added-basic@added-user>
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+added-pw
+-- stderr --

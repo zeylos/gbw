@@ -1,0 +1,15 @@
+-- name --
+mutate/generate-new-folder
+-- args --
+generate
+12
+gen-newfolder
+--folder
+genfolder
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+<generated:all:12>
+-- stderr --

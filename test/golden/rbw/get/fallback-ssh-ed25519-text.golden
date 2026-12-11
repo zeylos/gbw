@@ -1,0 +1,14 @@
+-- name --
+get/fallback-ssh-ed25519-text
+-- args --
+get
+ssh-ed25519
+--field
+text
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+custom text value
+-- stderr --

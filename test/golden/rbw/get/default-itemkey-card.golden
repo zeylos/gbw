@@ -1,0 +1,12 @@
+-- name --
+get/default-itemkey-card
+-- args --
+get
+itemkey-card
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+5555555555554444
+-- stderr --

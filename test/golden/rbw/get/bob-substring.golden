@@ -1,0 +1,12 @@
+-- name --
+get/bob-substring
+-- args --
+get
+bob-
+-- account --
+bob
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'bob-': multiple entries found: bob@bob-bank, bob@example.com@bob-mail

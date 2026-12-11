@@ -1,0 +1,15 @@
+-- name --
+auth/get-reprompt-pinentry-crash
+-- args --
+get
+reprompt-entry
+-- account --
+alice
+-- pinentry --
+crash
+-- exit --
+0
+-- stdout --
+-- stderr --
+WARN: failed to decrypt password: failed to decrypt: failed to read password from pinentry: error reading pinentry output: unexpected EOF
+entry for 'reprompt-entry' had no password

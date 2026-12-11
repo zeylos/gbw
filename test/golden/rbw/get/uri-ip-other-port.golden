@@ -1,0 +1,12 @@
+-- name --
+get/uri-ip-other-port
+-- args --
+get
+http://192.168.1.10:9090/admin
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'http://192.168.1.10:9090/admin': no entry found

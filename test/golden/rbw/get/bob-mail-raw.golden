@@ -1,0 +1,31 @@
+-- name --
+get/bob-mail-raw
+-- args --
+get
+bob-mail
+--raw
+-- account --
+bob
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:bob/bob-mail@bob@example.com>",
+  "folder": null,
+  "name": "bob-mail",
+  "data": {
+    "username": "bob@example.com",
+    "password": "pw-bob-mail",
+    "totp": null,
+    "uris": [
+      {
+        "uri": "https://mail.example.com",
+        "match_type": null
+      }
+    ]
+  },
+  "fields": [],
+  "notes": null,
+  "history": []
+}
+-- stderr --

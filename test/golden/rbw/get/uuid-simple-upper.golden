@@ -1,0 +1,12 @@
+-- name --
+get/uuid-simple-upper
+-- args --
+get
+<IDHEX:alice/github@nofolder>
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-github-nofolder
+-- stderr --

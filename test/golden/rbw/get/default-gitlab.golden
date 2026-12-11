@@ -1,0 +1,12 @@
+-- name --
+get/default-gitlab
+-- args --
+get
+gitlab
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-gitlab
+-- stderr --

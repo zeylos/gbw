@@ -1,0 +1,12 @@
+-- name --
+search/user-exact-entry
+-- args --
+search
+gituser
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+git
+-- stderr --

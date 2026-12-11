@@ -1,0 +1,12 @@
+-- name --
+get/name-multiple-same
+-- args --
+get
+github
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'github': multiple entries found: bar@github, foo@github, foo@github, nofolder@github, orguser@github

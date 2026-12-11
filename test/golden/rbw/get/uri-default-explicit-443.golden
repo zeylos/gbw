@@ -1,0 +1,12 @@
+-- name --
+get/uri-default-explicit-443
+-- args --
+get
+https://default.example.com:443/
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-uri
+-- stderr --

@@ -1,0 +1,13 @@
+-- name --
+get/empty-card-field-name
+-- args --
+get
+empty-card
+--field
+name
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

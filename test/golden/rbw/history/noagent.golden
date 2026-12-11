@@ -1,0 +1,17 @@
+-- name --
+history/noagent
+-- args --
+history
+history-entry
+-- account --
+alice
+-- setup --
+noagent
+-- dialogue --
+GETPIN title="rbw" prompt="Master Password" desc="Unlock the local database for 'rbw'" error="" reply=pin
+-- exit --
+0
+-- stdout --
+2024-06-01T12:00:00.000000Z: pw-history-old-2
+2023-01-15T08:30:00.000000Z: pw-history-old-1
+-- stderr --

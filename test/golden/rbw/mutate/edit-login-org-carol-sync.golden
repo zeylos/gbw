@@ -1,0 +1,10 @@
+-- name --
+mutate/edit-login-org-carol-sync
+-- args --
+sync
+-- account --
+carol
+-- exit --
+0
+-- stdout --
+-- stderr --

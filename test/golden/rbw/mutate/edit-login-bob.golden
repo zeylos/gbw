@@ -1,0 +1,13 @@
+-- name --
+mutate/edit-login-bob
+-- args --
+edit
+bob-bank
+-- stdin --
+pw-bob-bank-edited
+-- account --
+bob
+-- exit --
+0
+-- stdout --
+-- stderr --

@@ -1,0 +1,18 @@
+-- name --
+auth/unlock-pinentry-env-tty-empty
+-- args --
+unlock
+-- env --
+@TTY=
+-- account --
+alice
+-- setup --
+locked
+-- dialogue --
+GETPIN title="rbw" prompt="Master Password" desc="Unlock the local database for 'rbw'" error="" reply=pin
+-- pinentry-process --
+argv=["--timeout" "0" "--ttyname" ""] env=[]
+-- exit --
+0
+-- stdout --
+-- stderr --

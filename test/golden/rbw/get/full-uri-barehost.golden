@@ -1,0 +1,15 @@
+-- name --
+get/full-uri-barehost
+-- args --
+get
+uri-barehost
+--full
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-uri
+Username: u
+URI: barehost.example.org
+-- stderr --

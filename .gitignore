@@ -1,0 +1,7 @@
+/gbw
+/dist/
+*.test
+*.out
+.env
+/test/oracle/
+/completions/

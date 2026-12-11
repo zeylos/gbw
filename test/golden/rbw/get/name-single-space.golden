@@ -1,0 +1,12 @@
+-- name --
+get/name-single-space
+-- args --
+get
+name with spaces
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'name with spaces': no entry found

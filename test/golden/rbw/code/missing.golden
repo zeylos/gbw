@@ -1,0 +1,12 @@
+-- name --
+code/missing
+-- args --
+code
+does-not-exist
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw code: couldn't find entry for 'does-not-exist': no entry found

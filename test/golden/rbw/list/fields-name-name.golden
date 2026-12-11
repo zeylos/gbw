@@ -1,0 +1,63 @@
+-- name --
+list/fields-name-name
+-- args --
+list
+--fields
+name,name
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+5f2d8e1a-3b4c-4d6e-8f70-1a2b3c4d5e6f	5f2d8e1a-3b4c-4d6e-8f70-1a2b3c4d5e6f
+Café Ünïcödé 日本語	Café Ünïcödé 日本語
+MiXeD CaSe Name	MiXeD CaSe Name
+empty-card	empty-card
+empty-identity	empty-identity
+empty-note	empty-note
+fields-entry	fields-entry
+git	git
+github	github
+github	github
+github	github
+github	github
+github	github
+gitlab	gitlab
+history-entry	history-entry
+history-six	history-six
+itemkey-card	itemkey-card
+itemkey-entry	itemkey-entry
+itemkey-identity	itemkey-identity
+itemkey-note	itemkey-note
+my-card	my-card
+my-identity	my-identity
+my-note	my-note
+name with  spaces	name with  spaces
+nopassword-entry	nopassword-entry
+notes-entry	notes-entry
+nouser	nouser
+org-login	org-login
+org-reprompt-entry	org-reprompt-entry
+reprompt-entry	reprompt-entry
+ssh-ed25519	ssh-ed25519
+ssh-rsa3072	ssh-rsa3072
+totp-bare	totp-bare
+totp-otpauth	totp-otpauth
+totp-spaced	totp-spaced
+totp-steam	totp-steam
+uri-barehost	uri-barehost
+uri-barehost-host	uri-barehost-host
+uri-default	uri-default
+uri-domain	uri-domain
+uri-exact	uri-exact
+uri-host	uri-host
+uri-hostport	uri-hostport
+uri-ip	uri-ip
+uri-multi	uri-multi
+uri-never	uri-never
+uri-port	uri-port
+uri-regex	uri-regex
+uri-schemeless	uri-schemeless
+uri-startswith	uri-startswith
+work-infra-server	work-infra-server
+-- stderr --

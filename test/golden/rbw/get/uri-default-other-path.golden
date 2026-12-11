@@ -1,0 +1,12 @@
+-- name --
+get/uri-default-other-path
+-- args --
+get
+https://default.example.com/other/deep?x=1#frag
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-uri
+-- stderr --

@@ -1,0 +1,32 @@
+-- name --
+get/clipboard-raw
+-- args --
+get
+gitlab
+-c
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/gitlab@gluser>",
+  "folder": null,
+  "name": "gitlab",
+  "data": {
+    "username": "gluser",
+    "password": "pw-gitlab",
+    "totp": null,
+    "uris": [
+      {
+        "uri": "https://gitlab.com",
+        "match_type": null
+      }
+    ]
+  },
+  "fields": [],
+  "notes": null,
+  "history": []
+}
+-- stderr --

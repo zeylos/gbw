@@ -1,0 +1,649 @@
+-- name --
+misc/completions-fig
+-- args --
+gen-completions
+fig
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+0
+-- stdout --
+const completion: Fig.Spec = {
+  name: "rbw",
+  description: "Unofficial Bitwarden CLI",
+  subcommands: [
+    {
+      name: "config",
+      description: "Get or set configuration options",
+      subcommands: [
+        {
+          name: "show",
+          description: "Show the values of all configuration settings",
+          options: [
+            {
+              name: ["-h", "--help"],
+              description: "Print help",
+            },
+          ],
+        },
+        {
+          name: "set",
+          description: "Set a configuration option",
+          options: [
+            {
+              name: ["-h", "--help"],
+              description: "Print help",
+            },
+          ],
+          args: [
+            {
+              name: "key",
+            },
+            {
+              name: "value",
+            },
+          ]
+        },
+        {
+          name: "unset",
+          description: "Reset a configuration option to its default",
+          options: [
+            {
+              name: ["-h", "--help"],
+              description: "Print help",
+            },
+          ],
+          args: {
+            name: "key",
+          },
+        },
+        {
+          name: "help",
+          description: "Print this message or the help of the given subcommand(s)",
+          subcommands: [
+            {
+              name: "show",
+              description: "Show the values of all configuration settings",
+            },
+            {
+              name: "set",
+              description: "Set a configuration option",
+            },
+            {
+              name: "unset",
+              description: "Reset a configuration option to its default",
+            },
+            {
+              name: "help",
+              description: "Print this message or the help of the given subcommand(s)",
+            },
+          ],
+        },
+      ],
+      options: [
+        {
+          name: ["-h", "--help"],
+          description: "Print help",
+        },
+      ],
+    },
+    {
+      name: "register",
+      description: "Register this device with the Bitwarden server",
+      options: [
+        {
+          name: ["-h", "--help"],
+          description: "Print help (see more with '--help')",
+        },
+      ],
+    },
+    {
+      name: "login",
+      description: "Log in to the Bitwarden server",
+      options: [
+        {
+          name: ["-h", "--help"],
+          description: "Print help",
+        },
+      ],
+    },
+    {
+      name: "unlock",
+      description: "Unlock the local Bitwarden database",
+      options: [
+        {
+          name: ["-h", "--help"],
+          description: "Print help",
+        },
+      ],
+    },
+    {
+      name: "unlocked",
+      description: "Check if the local Bitwarden database is unlocked",
+      options: [
+        {
+          name: ["-h", "--help"],
+          description: "Print help",
+        },
+      ],
+    },
+    {
+      name: "sync",
+      description: "Update the local copy of the Bitwarden database",
+      options: [
+        {
+          name: ["-h", "--help"],
+          description: "Print help",
+        },
+      ],
+    },
+    {
+      name: ["list", "ls"],
+      description: "List all entries in the local Bitwarden database",
+      options: [
+        {
+          name: "--fields",
+          description: "Fields to display. Available options are id, name, user, folder, type. Multiple fields will be separated by tabs.",
+          isRepeatable: true,
+          args: {
+            name: "fields",
+            isOptional: true,
+          },
+        },
+        {
+          name: "--raw",
+          description: "Display output as JSON",
+        },
+        {
+          name: ["-h", "--help"],
+          description: "Print help",
+        },
+      ],
+    },
+    {
+      name: "get",
+      description: "Display the password for a given entry",
+      options: [
+        {
+          name: "--folder",
+          description: "Folder name to search in",
+          isRepeatable: true,
+          args: {
+            name: "folder",
+            isOptional: true,
+          },
+        },
+        {
+          name: ["-f", "--field"],
+          description: "Field to get",
+          isRepeatable: true,
+          args: {
+            name: "field",
+            isOptional: true,
+          },
+        },
+        {
+          name: ["-i", "--ignorecase"],
+          description: "Ignore case",
+        },
+        {
+          name: "--full",
+          description: "Display the notes in addition to the password",
+        },
+        {
+          name: "--raw",
+          description: "Display output as JSON",
+        },
+        {
+          name: ["-c", "--clipboard"],
+          description: "Copy result to clipboard",
+        },
+        {
+          name: ["-l", "--list-fields"],
+          description: "List fields in this entry",
+        },
+        {
+          name: ["-h", "--help"],
+          description: "Print help",
+        },
+      ],
+      args: [
+        {
+          name: "needle",
+        },
+        {
+          name: "user",
+          isOptional: true,
+        },
+      ]
+    },
+    {
+      name: "search",
+      description: "Search for entries",
+      options: [
+        {
+          name: "--fields",
+          description: "Fields to display. Available options are id, name, user, folder. Multiple fields will be separated by tabs.",
+          isRepeatable: true,
+          args: {
+            name: "fields",
+            isOptional: true,
+          },
+        },
+        {
+          name: "--folder",
+          description: "Folder name to search in",
+          isRepeatable: true,
+          args: {
+            name: "folder",
+            isOptional: true,
+          },
+        },
+        {
+          name: "--raw",
+          description: "Display output as JSON",
+        },
+        {
+          name: ["-h", "--help"],
+          description: "Print help",
+        },
+      ],
+      args: {
+        name: "term",
+      },
+    },
+    {
+      name: ["code", "totp"],
+      description: "Display the authenticator code for a given entry",
+      options: [
+        {
+          name: "--folder",
+          description: "Folder name to search in",
+          isRepeatable: true,
+          args: {
+            name: "folder",
+            isOptional: true,
+          },
+        },
+        {
+          name: ["-i", "--ignorecase"],
+          description: "Ignore case",
+        },
+        {
+          name: "--clipboard",
+          description: "Copy result to clipboard",
+        },
+        {
+          name: ["-h", "--help"],
+          description: "Print help",
+        },
+      ],
+      args: [
+        {
+          name: "needle",
+        },
+        {
+          name: "user",
+          isOptional: true,
+        },
+      ]
+    },
+    {
+      name: "add",
+      description: "Add a new password to the database",
+      options: [
+        {
+          name: "--uri",
+          description: "URI for the password entry",
+          isRepeatable: true,
+          args: {
+            name: "uri",
+            isOptional: true,
+          },
+        },
+        {
+          name: "--folder",
+          description: "Folder for the password entry",
+          isRepeatable: true,
+          args: {
+            name: "folder",
+            isOptional: true,
+          },
+        },
+        {
+          name: ["-h", "--help"],
+          description: "Print help (see more with '--help')",
+        },
+      ],
+      args: [
+        {
+          name: "name",
+        },
+        {
+          name: "user",
+          isOptional: true,
+        },
+      ]
+    },
+    {
+      name: ["generate", "gen"],
+      description: "Generate a new password",
+      options: [
+        {
+          name: "--uri",
+          description: "URI for the password entry",
+          isRepeatable: true,
+          args: {
+            name: "uri",
+            isOptional: true,
+          },
+        },
+        {
+          name: "--folder",
+          description: "Folder for the password entry",
+          isRepeatable: true,
+          args: {
+            name: "folder",
+            isOptional: true,
+          },
+        },
+        {
+          name: "--no-symbols",
+          description: "Generate a password with no special characters",
+        },
+        {
+          name: "--only-numbers",
+          description: "Generate a password consisting of only numbers",
+        },
+        {
+          name: "--nonconfusables",
+          description: "Generate a password without visually similar characters (useful for passwords intended to be written down)",
+        },
+        {
+          name: "--diceware",
+          description: "Generate a password of multiple dictionary words chosen from the EFF word list. The len parameter for this option will set the number of words to generate, rather than characters.",
+        },
+        {
+          name: ["-h", "--help"],
+          description: "Print help (see more with '--help')",
+        },
+      ],
+      args: [
+        {
+          name: "len",
+        },
+        {
+          name: "name",
+          isOptional: true,
+        },
+        {
+          name: "user",
+          isOptional: true,
+        },
+      ]
+    },
+    {
+      name: "edit",
+      description: "Modify an existing password",
+      options: [
+        {
+          name: "--folder",
+          description: "Folder name to search in",
+          isRepeatable: true,
+          args: {
+            name: "folder",
+            isOptional: true,
+          },
+        },
+        {
+          name: ["-i", "--ignorecase"],
+          description: "Ignore case",
+        },
+        {
+          name: ["-h", "--help"],
+          description: "Print help (see more with '--help')",
+        },
+      ],
+      args: [
+        {
+          name: "needle",
+        },
+        {
+          name: "user",
+          isOptional: true,
+        },
+      ]
+    },
+    {
+      name: ["remove", "rm"],
+      description: "Remove a given entry",
+      options: [
+        {
+          name: "--folder",
+          description: "Folder name to search in",
+          isRepeatable: true,
+          args: {
+            name: "folder",
+            isOptional: true,
+          },
+        },
+        {
+          name: ["-i", "--ignorecase"],
+          description: "Ignore case",
+        },
+        {
+          name: ["-h", "--help"],
+          description: "Print help",
+        },
+      ],
+      args: [
+        {
+          name: "needle",
+        },
+        {
+          name: "user",
+          isOptional: true,
+        },
+      ]
+    },
+    {
+      name: "history",
+      description: "View the password history for a given entry",
+      options: [
+        {
+          name: "--folder",
+          description: "Folder name to search in",
+          isRepeatable: true,
+          args: {
+            name: "folder",
+            isOptional: true,
+          },
+        },
+        {
+          name: ["-i", "--ignorecase"],
+          description: "Ignore case",
+        },
+        {
+          name: ["-h", "--help"],
+          description: "Print help",
+        },
+      ],
+      args: [
+        {
+          name: "needle",
+        },
+        {
+          name: "user",
+          isOptional: true,
+        },
+      ]
+    },
+    {
+      name: "lock",
+      description: "Lock the password database",
+      options: [
+        {
+          name: ["-h", "--help"],
+          description: "Print help",
+        },
+      ],
+    },
+    {
+      name: "purge",
+      description: "Remove the local copy of the password database",
+      options: [
+        {
+          name: ["-h", "--help"],
+          description: "Print help",
+        },
+      ],
+    },
+    {
+      name: "stop-agent",
+      description: "Terminate the background agent",
+      options: [
+        {
+          name: ["-h", "--help"],
+          description: "Print help",
+        },
+      ],
+    },
+    {
+      name: "gen-completions",
+      description: "Generate completion script for the given shell",
+      options: [
+        {
+          name: ["-h", "--help"],
+          description: "Print help",
+        },
+      ],
+      args: {
+        name: "shell",
+        suggestions: [
+          "bash",
+          "zsh",
+          "fish",
+          "powershell",
+          "elvish",
+          "nushell",
+          "fig",
+        ],
+      },
+    },
+    {
+      name: "help",
+      description: "Print this message or the help of the given subcommand(s)",
+      subcommands: [
+        {
+          name: "config",
+          description: "Get or set configuration options",
+          subcommands: [
+            {
+              name: "show",
+              description: "Show the values of all configuration settings",
+            },
+            {
+              name: "set",
+              description: "Set a configuration option",
+            },
+            {
+              name: "unset",
+              description: "Reset a configuration option to its default",
+            },
+          ],
+        },
+        {
+          name: "register",
+          description: "Register this device with the Bitwarden server",
+        },
+        {
+          name: "login",
+          description: "Log in to the Bitwarden server",
+        },
+        {
+          name: "unlock",
+          description: "Unlock the local Bitwarden database",
+        },
+        {
+          name: "unlocked",
+          description: "Check if the local Bitwarden database is unlocked",
+        },
+        {
+          name: "sync",
+          description: "Update the local copy of the Bitwarden database",
+        },
+        {
+          name: "list",
+          description: "List all entries in the local Bitwarden database",
+        },
+        {
+          name: "get",
+          description: "Display the password for a given entry",
+        },
+        {
+          name: "search",
+          description: "Search for entries",
+        },
+        {
+          name: "code",
+          description: "Display the authenticator code for a given entry",
+        },
+        {
+          name: "add",
+          description: "Add a new password to the database",
+        },
+        {
+          name: "generate",
+          description: "Generate a new password",
+        },
+        {
+          name: "edit",
+          description: "Modify an existing password",
+        },
+        {
+          name: "remove",
+          description: "Remove a given entry",
+        },
+        {
+          name: "history",
+          description: "View the password history for a given entry",
+        },
+        {
+          name: "lock",
+          description: "Lock the password database",
+        },
+        {
+          name: "purge",
+          description: "Remove the local copy of the password database",
+        },
+        {
+          name: "stop-agent",
+          description: "Terminate the background agent",
+        },
+        {
+          name: "gen-completions",
+          description: "Generate completion script for the given shell",
+        },
+        {
+          name: "help",
+          description: "Print this message or the help of the given subcommand(s)",
+        },
+      ],
+    },
+  ],
+  options: [
+    {
+      name: ["-h", "--help"],
+      description: "Print help",
+    },
+    {
+      name: ["-V", "--version"],
+      description: "Print version",
+    },
+  ],
+};
+
+export default completion;
+-- stderr --

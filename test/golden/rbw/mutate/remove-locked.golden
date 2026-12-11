@@ -1,0 +1,15 @@
+-- name --
+mutate/remove-locked
+-- args --
+remove
+added-folder-new-2
+-- account --
+alice
+-- setup --
+locked
+-- dialogue --
+GETPIN title="rbw" prompt="Master Password" desc="Unlock the local database for 'rbw'" error="" reply=pin
+-- exit --
+0
+-- stdout --
+-- stderr --

@@ -1,0 +1,12 @@
+-- name --
+get/uri-regex-no-match
+-- args --
+get
+https://regex.example.com
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-uri
+-- stderr --

@@ -1,0 +1,13 @@
+-- name --
+auth/unlocked-locked
+-- args --
+unlocked
+-- account --
+alice
+-- setup --
+locked
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw unlocked: agent is locked

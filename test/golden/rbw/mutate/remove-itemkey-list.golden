@@ -1,0 +1,13 @@
+-- name --
+mutate/remove-itemkey-list
+-- args --
+list
+--fields
+name,user
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw list: failed to decrypt: failed to decrypt encrypted secret: invalid mac

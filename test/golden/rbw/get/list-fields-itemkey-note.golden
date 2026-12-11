@@ -1,0 +1,13 @@
+-- name --
+get/list-fields-itemkey-note
+-- args --
+get
+itemkey-note
+--list-fields
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+notes
+-- stderr --

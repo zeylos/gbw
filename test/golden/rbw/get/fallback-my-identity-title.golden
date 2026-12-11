@@ -1,0 +1,13 @@
+-- name --
+get/fallback-my-identity-title
+-- args --
+get
+my-identity
+--field
+title
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

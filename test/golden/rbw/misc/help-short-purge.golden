@@ -1,0 +1,19 @@
+-- name --
+misc/help-short-purge
+-- args --
+purge
+-h
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+0
+-- stdout --
+Remove the local copy of the password database
+
+Usage: rbw purge
+
+Options:
+  -h, --help  Print help
+-- stderr --

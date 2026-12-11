@@ -1,0 +1,28 @@
+-- name --
+config/show-after-unset-client-cert-path
+-- args --
+config
+show
+-- account --
+alice
+-- setup --
+configured
+-- prep --
+config set client_cert_path value-client-cert-path
+config unset client_cert_path
+-- exit --
+0
+-- stdout --
+{
+  "email": "alice@example.com",
+  "sso_id": null,
+  "base_url": "<server>",
+  "identity_url": null,
+  "ui_url": null,
+  "notifications_url": null,
+  "lock_timeout": 3600,
+  "sync_interval": 3600,
+  "pinentry": "<fakepinentry>",
+  "client_cert_path": null
+}
+-- stderr --

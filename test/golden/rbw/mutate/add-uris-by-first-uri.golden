@@ -1,0 +1,12 @@
+-- name --
+mutate/add-uris-by-first-uri
+-- args --
+get
+https://a.example.com/zzz
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-added-uris
+-- stderr --

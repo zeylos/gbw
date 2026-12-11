@@ -1,0 +1,14 @@
+-- name --
+get/full-caf-n-c-d
+-- args --
+get
+Café Ünïcödé 日本語
+--full
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-unicode-é
+Username: üser
+-- stderr --

@@ -1,0 +1,13 @@
+-- name --
+mutate/generate-no-symbols-get-full
+-- args --
+get
+gen-nosym
+--full
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+<generated:gen2>
+-- stderr --

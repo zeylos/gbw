@@ -1,0 +1,12 @@
+-- name --
+get/clipboard-default
+-- args --
+get
+gitlab
+--clipboard
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

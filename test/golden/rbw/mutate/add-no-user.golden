@@ -1,0 +1,13 @@
+-- name --
+mutate/add-no-user
+-- args --
+add
+added-nouser
+-- stdin --
+pw-added-nouser
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

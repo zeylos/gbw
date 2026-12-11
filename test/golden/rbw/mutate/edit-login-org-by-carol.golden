@@ -1,0 +1,14 @@
+-- name --
+mutate/edit-login-org-by-carol
+-- args --
+edit
+org-login
+-- stdin --
+pw-org-by-carol
+carol was here
+-- account --
+carol
+-- exit --
+0
+-- stdout --
+-- stderr --

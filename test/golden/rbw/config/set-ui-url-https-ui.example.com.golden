@@ -1,0 +1,15 @@
+-- name --
+config/set-ui-url-https-ui.example.com
+-- args --
+config
+set
+ui_url
+https://ui.example.com
+-- account --
+alice
+-- setup --
+configured
+-- exit --
+0
+-- stdout --
+-- stderr --

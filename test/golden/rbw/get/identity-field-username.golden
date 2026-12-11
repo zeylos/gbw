@@ -1,0 +1,14 @@
+-- name --
+get/identity-field-username
+-- args --
+get
+my-identity
+--field
+username
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+alice-id
+-- stderr --

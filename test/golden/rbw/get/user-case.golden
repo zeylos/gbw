@@ -1,0 +1,13 @@
+-- name --
+get/user-case
+-- args --
+get
+github
+FOO
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'FOO@github': no entry found

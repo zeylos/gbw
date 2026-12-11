@@ -1,0 +1,14 @@
+-- name --
+get/fallback-my-card-hidden
+-- args --
+get
+my-card
+--field
+hidden
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+custom hidden value
+-- stderr --

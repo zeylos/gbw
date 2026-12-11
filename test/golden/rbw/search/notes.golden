@@ -1,0 +1,13 @@
+-- name --
+search/notes
+-- args --
+search
+second line
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+itemkey-note
+notes-entry
+-- stderr --

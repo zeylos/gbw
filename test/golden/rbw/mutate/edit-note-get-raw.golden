@@ -1,0 +1,32 @@
+-- name --
+mutate/edit-note-get-raw
+-- args --
+get
+my-note
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/my-note>",
+  "folder": null,
+  "name": "my-note",
+  "data": null,
+  "fields": [
+    {
+      "name": "custom-text",
+      "value": "custom text value",
+      "type": "text"
+    },
+    {
+      "name": "custom-hidden",
+      "value": "custom hidden value",
+      "type": "hidden"
+    }
+  ],
+  "notes": "new note content\nsecond note line",
+  "history": []
+}
+-- stderr --

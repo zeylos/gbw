@@ -1,0 +1,15 @@
+-- name --
+get/folder-substring
+-- args --
+get
+github
+foo
+--folder
+pers
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-github-personal-foo
+-- stderr --

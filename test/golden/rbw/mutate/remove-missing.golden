@@ -1,0 +1,12 @@
+-- name --
+mutate/remove-missing
+-- args --
+remove
+does-not-exist
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw remove: couldn't find entry for 'does-not-exist': no entry found

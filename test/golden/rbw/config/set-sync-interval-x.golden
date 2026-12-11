@@ -1,0 +1,16 @@
+-- name --
+config/set-sync-interval-x
+-- args --
+config
+set
+sync_interval
+x
+-- account --
+alice
+-- setup --
+configured
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw config set: failed to parse value for sync_interval: invalid digit found in string

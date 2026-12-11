@@ -1,0 +1,12 @@
+-- name --
+mutate/generate-diceware-get
+-- args --
+get
+gen-dice
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+<generated:gen5>
+-- stderr --

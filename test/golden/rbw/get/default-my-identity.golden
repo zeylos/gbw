@@ -1,0 +1,12 @@
+-- name --
+get/default-my-identity
+-- args --
+get
+my-identity
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+Ms Alice Q Example
+-- stderr --

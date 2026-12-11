@@ -1,0 +1,17 @@
+-- name --
+auth/login-pinentry-missing
+-- args --
+login
+-- account --
+alice
+-- setup --
+configured
+-- pinentry --
+ok
+-- prep --
+config set pinentry /nonexistent/pinentry
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw login: failed to read password from pinentry: error spawning pinentry: No such file or directory (os error 2)

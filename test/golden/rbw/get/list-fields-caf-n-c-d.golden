@@ -1,0 +1,15 @@
+-- name --
+get/list-fields-caf-n-c-d
+-- args --
+get
+Café Ünïcödé 日本語
+--list-fields
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+username
+uris
+password
+-- stderr --

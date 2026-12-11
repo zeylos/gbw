@@ -1,0 +1,8 @@
+{"type":"ack"}
+{"type":"error","error":"locked"}
+{"type":"decrypt","plaintext":"pw"}
+{"type":"decrypt","plaintext":""}
+{"type":"encrypt","cipherstring":"2.a|b|c"}
+{"type":"version","version":"0.1.0"}
+{"type":"status","status":{"profile":"work","locked":true,"logged_in":true,"last_sync":1765324800}}
+{"type":"sso_url","url":"https://vault.example.com/#/sso?state=abc"}

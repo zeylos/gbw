@@ -1,0 +1,36 @@
+-- name --
+mutate/edit-login-org-carol-get-raw
+-- args --
+get
+org-login
+--raw
+-- account --
+carol
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:org/org-login@orguser>",
+  "folder": null,
+  "name": "org-login",
+  "data": {
+    "username": "orguser",
+    "password": "pw-org-edited",
+    "totp": null,
+    "uris": [
+      {
+        "uri": "https://org.example.com",
+        "match_type": null
+      }
+    ]
+  },
+  "fields": [],
+  "notes": "org notes edited",
+  "history": [
+    {
+      "last_used_date": "<now>",
+      "password": "pw-org"
+    }
+  ]
+}
+-- stderr --

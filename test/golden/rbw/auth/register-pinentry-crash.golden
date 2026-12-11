@@ -1,0 +1,17 @@
+-- name --
+auth/register-pinentry-crash
+-- args --
+register
+-- account --
+alice
+-- setup --
+configured
+-- pinentry --
+crash
+-- pinentry-process --
+argv=["--timeout" "0" "--no-global-grab"] env=[]
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw register: failed to read client_id from pinentry: error reading pinentry output: unexpected EOF

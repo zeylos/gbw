@@ -1,0 +1,91 @@
+-- name --
+mutate/remove-added-list
+-- args --
+list
+--fields
+name,user
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+5f2d8e1a-3b4c-4d6e-8f70-1a2b3c4d5e6f	uuiduser
+Café Ünïcödé 日本語	üser
+MiXeD CaSe Name	mixed
+added-basic	added-user
+added-blank	
+added-blank-lines	
+added-crlf	
+added-empty	
+added-folder-existing	fe
+added-folder-new	fu
+added-folder-new-2	
+added-hash	
+added-locked	
+added-long	
+added-nested	
+added-noagent	
+added-one-uri	
+added-pw-only	
+added-uris	uri-user
+bad	
+empty-card	
+empty-identity	
+empty-note	
+fields-entry	fielder
+gen-dice	
+gen-locked	
+gen-named	gen-user
+gen-newfolder	
+gen-nonconf	
+gen-nosym	
+gen-numbers	nu
+gen-uri	gu
+gen-zero	
+git	gituser
+github	bar
+github	foo
+github	foo
+github	foo
+github	nofolder
+github	orguser
+gitlab	gluser
+history-entry	hist
+history-six	hist6
+itemkey-card	
+itemkey-entry	keyed
+itemkey-identity	
+itemkey-note	
+my-card	
+my-identity	
+my-note	
+name with  spaces	spacey
+nopassword-entry	nopw
+notes-entry	noter
+nouser	
+org-login	orguser
+org-reprompt-entry	orgcareful
+reprompt-entry	careful
+ssh-ed25519	
+ssh-rsa3072	
+totp-bare	totp-user
+totp-otpauth	totp-user
+totp-spaced	totp-user
+totp-steam	totp-user
+uri-barehost	u
+uri-barehost-host	u
+uri-default	u
+uri-domain	u
+uri-exact	u
+uri-host	u
+uri-hostport	u
+uri-ip	u
+uri-multi	u
+uri-never	u
+uri-port	u
+uri-regex	u
+uri-schemeless	u
+uri-startswith	u
+work-infra-server	root
+Ünï-added	üser-new
+-- stderr --

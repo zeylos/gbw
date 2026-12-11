@@ -1,0 +1,16 @@
+-- name --
+config/unset-email
+-- args --
+config
+unset
+email
+-- account --
+alice
+-- setup --
+configured
+-- prep --
+config set email value-email
+-- exit --
+0
+-- stdout --
+-- stderr --

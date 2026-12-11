@@ -1,0 +1,12 @@
+-- name --
+mutate/edit-login-org-history
+-- args --
+history
+org-login
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+<now>: pw-org
+-- stderr --

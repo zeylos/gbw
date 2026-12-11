@@ -1,0 +1,14 @@
+-- name --
+get/fallback-my-identity-address1
+-- args --
+get
+my-identity
+--field
+address1
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+custom-address1
+-- stderr --

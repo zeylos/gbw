@@ -1,0 +1,12 @@
+-- name --
+get/default-totp-otpauth
+-- args --
+get
+totp-otpauth
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-totp
+-- stderr --

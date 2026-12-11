@@ -1,0 +1,12 @@
+-- name --
+get/uri-itemkey
+-- args --
+get
+https://itemkey.example.com/page
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-itemkey
+-- stderr --

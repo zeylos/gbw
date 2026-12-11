@@ -1,0 +1,13 @@
+-- name --
+generate/nonconfusables
+-- args --
+generate
+30
+--nonconfusables
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+<generated:nonconf:30>
+-- stderr --

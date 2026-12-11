@@ -1,0 +1,36 @@
+-- name --
+search/raw-folder
+-- args --
+search
+github
+--raw
+--folder
+work
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+[
+  {
+    "id": "<id:alice/work/github@bar>",
+    "name": "github",
+    "user": "bar",
+    "folder": "work",
+    "uris": [
+      "https://github.com/login"
+    ],
+    "type": "Login"
+  },
+  {
+    "id": "<id:alice/work/github@foo>",
+    "name": "github",
+    "user": "foo",
+    "folder": "work",
+    "uris": [
+      "https://github.com/login"
+    ],
+    "type": "Login"
+  }
+]
+-- stderr --

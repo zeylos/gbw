@@ -1,0 +1,63 @@
+-- name --
+list/fields-folder-name-user
+-- args --
+list
+--fields
+folder,name,user
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+	5f2d8e1a-3b4c-4d6e-8f70-1a2b3c4d5e6f	uuiduser
+personal	Café Ünïcödé 日本語	üser
+	MiXeD CaSe Name	mixed
+	empty-card	
+	empty-identity	
+	empty-note	
+	fields-entry	fielder
+	git	gituser
+	github	nofolder
+	github	orguser
+personal	github	foo
+work	github	bar
+work	github	foo
+	gitlab	gluser
+	history-entry	hist
+	history-six	hist6
+	itemkey-card	
+	itemkey-entry	keyed
+	itemkey-identity	
+	itemkey-note	
+personal	my-card	
+	my-identity	
+	my-note	
+personal	name with  spaces	spacey
+	nopassword-entry	nopw
+	notes-entry	noter
+	nouser	
+	org-login	orguser
+	org-reprompt-entry	orgcareful
+	reprompt-entry	careful
+	ssh-ed25519	
+	ssh-rsa3072	
+	totp-bare	totp-user
+	totp-otpauth	totp-user
+	totp-spaced	totp-user
+	totp-steam	totp-user
+	uri-barehost	u
+	uri-barehost-host	u
+	uri-default	u
+	uri-domain	u
+	uri-exact	u
+	uri-host	u
+	uri-hostport	u
+	uri-ip	u
+	uri-multi	u
+	uri-never	u
+	uri-port	u
+	uri-regex	u
+	uri-schemeless	u
+	uri-startswith	u
+work/infra	work-infra-server	root
+-- stderr --

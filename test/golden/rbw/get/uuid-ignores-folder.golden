@@ -1,0 +1,14 @@
+-- name --
+get/uuid-ignores-folder
+-- args --
+get
+<id:alice/github@nofolder>
+--folder
+work
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-github-nofolder
+-- stderr --

@@ -1,0 +1,26 @@
+-- name --
+misc/help-totp
+-- args --
+totp
+--help
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+0
+-- stdout --
+Display the authenticator code for a given entry
+
+Usage: rbw code [OPTIONS] <NEEDLE> [USER]
+
+Arguments:
+  <NEEDLE>  Name, URI or UUID of the entry to display
+  [USER]    Username of the entry to display
+
+Options:
+      --folder <FOLDER>  Folder name to search in
+  -i, --ignorecase       Ignore case
+      --clipboard        Copy result to clipboard
+  -h, --help             Print help
+-- stderr --

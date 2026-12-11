@@ -1,0 +1,12 @@
+-- name --
+mutate/add-uris-by-second-uri
+-- args --
+get
+https://b.example.org/
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-added-uris
+-- stderr --

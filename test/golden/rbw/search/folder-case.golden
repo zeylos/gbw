@@ -1,0 +1,13 @@
+-- name --
+search/folder-case
+-- args --
+search
+github
+--folder
+Work
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

@@ -1,0 +1,18 @@
+-- name --
+misc/config-unknown
+-- args --
+config
+bogus
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+2
+-- stdout --
+-- stderr --
+error: unrecognized subcommand 'bogus'
+
+Usage: rbw config <COMMAND>
+
+For more information, try '--help'.

@@ -1,0 +1,12 @@
+-- name --
+mutate/generate-numbers-get
+-- args --
+get
+gen-numbers
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+<generated:gen3>
+-- stderr --

@@ -1,0 +1,13 @@
+-- name --
+get/login-field-code
+-- args --
+get
+notes-entry
+--field
+code
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

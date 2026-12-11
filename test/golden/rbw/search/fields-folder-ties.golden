@@ -1,0 +1,58 @@
+-- name --
+search/fields-folder-ties
+-- args --
+search
+e
+--fields
+folder
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+
+personal
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+personal
+
+
+personal
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+work/infra
+-- stderr --

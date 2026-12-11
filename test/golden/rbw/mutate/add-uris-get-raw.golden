@@ -1,0 +1,35 @@
+-- name --
+mutate/add-uris-get-raw
+-- args --
+get
+added-uris
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/added-uris@uri-user>",
+  "folder": null,
+  "name": "added-uris",
+  "data": {
+    "username": "uri-user",
+    "password": "pw-added-uris",
+    "totp": null,
+    "uris": [
+      {
+        "uri": "https://a.example.com/x",
+        "match_type": null
+      },
+      {
+        "uri": "https://b.example.org",
+        "match_type": null
+      }
+    ]
+  },
+  "fields": [],
+  "notes": null,
+  "history": []
+}
+-- stderr --

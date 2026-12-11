@@ -1,0 +1,15 @@
+-- name --
+get/list-fields-uri-multi
+-- args --
+get
+uri-multi
+--list-fields
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+username
+uris
+password
+-- stderr --

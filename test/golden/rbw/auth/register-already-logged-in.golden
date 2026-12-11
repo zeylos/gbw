@@ -1,0 +1,10 @@
+-- name --
+auth/register-already-logged-in
+-- args --
+register
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

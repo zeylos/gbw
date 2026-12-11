@@ -1,0 +1,17 @@
+-- name --
+get/login-field-note
+-- args --
+get
+notes-entry
+--field
+note
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+first line
+second line
+
+fourth line after a blank line
+-- stderr --

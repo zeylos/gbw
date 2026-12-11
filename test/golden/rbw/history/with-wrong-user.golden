@@ -1,0 +1,13 @@
+-- name --
+history/with-wrong-user
+-- args --
+history
+history-entry
+nobody
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw history: couldn't find entry for 'nobody@history-entry': no entry found

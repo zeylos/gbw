@@ -1,0 +1,18 @@
+-- name --
+mutate/generate-with-uri
+-- args --
+generate
+20
+gen-uri
+gu
+--uri
+https://gen.example.com
+--uri
+https://gen2.example.com
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+<generated:all:20>
+-- stderr --

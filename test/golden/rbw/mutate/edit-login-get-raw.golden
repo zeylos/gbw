@@ -1,0 +1,39 @@
+-- name --
+mutate/edit-login-get-raw
+-- args --
+get
+history-entry
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/history-entry@hist>",
+  "folder": null,
+  "name": "history-entry",
+  "data": {
+    "username": "hist",
+    "password": "edited-pw",
+    "totp": null,
+    "uris": []
+  },
+  "fields": [],
+  "notes": "edited notes\nsecond edited line",
+  "history": [
+    {
+      "last_used_date": "<now>",
+      "password": "pw-history-current"
+    },
+    {
+      "last_used_date": "2024-06-01T12:00:00.000000Z",
+      "password": "pw-history-old-2"
+    },
+    {
+      "last_used_date": "2023-01-15T08:30:00.000000Z",
+      "password": "pw-history-old-1"
+    }
+  ]
+}
+-- stderr --

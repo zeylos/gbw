@@ -1,0 +1,11 @@
+-- name --
+mutate/remove-bob
+-- args --
+remove
+bob-added
+-- account --
+bob
+-- exit --
+0
+-- stdout --
+-- stderr --

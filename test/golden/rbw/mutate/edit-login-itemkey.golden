@@ -1,0 +1,14 @@
+-- name --
+mutate/edit-login-itemkey
+-- args --
+edit
+itemkey-entry
+-- stdin --
+pw-itemkey-edited
+itemkey notes edited
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

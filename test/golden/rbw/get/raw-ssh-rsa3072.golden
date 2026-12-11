@@ -1,0 +1,25 @@
+-- name --
+get/raw-ssh-rsa3072
+-- args --
+get
+ssh-rsa3072
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/ssh-rsa3072>",
+  "folder": null,
+  "name": "ssh-rsa3072",
+  "data": {
+    "public_key": "<random:ssh-rsa3072:public_key>",
+    "fingerprint": "<random:ssh-rsa3072:fingerprint>",
+    "private_key": "<random:ssh-rsa3072:private_key>"
+  },
+  "fields": [],
+  "notes": null,
+  "history": []
+}
+-- stderr --

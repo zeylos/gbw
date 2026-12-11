@@ -1,0 +1,12 @@
+-- name --
+get/default-ssh-rsa3072
+-- args --
+get
+ssh-rsa3072
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+<random:ssh-rsa3072:public_key>
+-- stderr --

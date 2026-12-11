@@ -1,0 +1,14 @@
+-- name --
+search/org-reprompt-notes
+-- args --
+search
+org reprompt
+--fields
+name,user,type
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+org-reprompt-entry	orgcareful	Login
+-- stderr --

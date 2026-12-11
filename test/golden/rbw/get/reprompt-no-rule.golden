@@ -1,0 +1,17 @@
+-- name --
+get/reprompt-no-rule
+-- args --
+get
+reprompt-entry
+-- account --
+alice
+-- pinentry --
+none
+-- dialogue --
+GETPIN title="rbw" prompt="Master Password" desc="Accessing this entry requires the master password" error="" reply=nomatch
+-- exit --
+0
+-- stdout --
+-- stderr --
+WARN: failed to decrypt password: failed to decrypt: failed to read password from pinentry: pinentry error: no rule matches the dialogue
+entry for 'reprompt-entry' had no password

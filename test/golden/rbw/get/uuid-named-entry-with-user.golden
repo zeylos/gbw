@@ -1,0 +1,13 @@
+-- name --
+get/uuid-named-entry-with-user
+-- args --
+get
+5f2d8e1a-3b4c-4d6e-8f70-1a2b3c4d5e6f
+uuiduser
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-uuid
+-- stderr --

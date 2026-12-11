@@ -1,0 +1,20 @@
+-- name --
+mutate/add-blank-lines
+-- args --
+add
+added-blank-lines
+-- stdin --
+pw-blank-lines
+
+
+notes after blanks
+# dropped
+last
+
+
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

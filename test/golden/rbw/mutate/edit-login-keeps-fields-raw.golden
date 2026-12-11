@@ -1,0 +1,67 @@
+-- name --
+mutate/edit-login-keeps-fields-raw
+-- args --
+get
+fields-entry
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/fields-entry@fielder>",
+  "folder": null,
+  "name": "fields-entry",
+  "data": {
+    "username": "fielder",
+    "password": "pw-fields-edited",
+    "totp": null,
+    "uris": []
+  },
+  "fields": [
+    {
+      "name": "text-field",
+      "value": "text value",
+      "type": "text"
+    },
+    {
+      "name": "hidden-field",
+      "value": "hidden value",
+      "type": "hidden"
+    },
+    {
+      "name": "bool-true",
+      "value": "true",
+      "type": "boolean"
+    },
+    {
+      "name": "bool-false",
+      "value": "false",
+      "type": "boolean"
+    },
+    {
+      "name": "linked-username",
+      "value": null,
+      "type": "linked"
+    },
+    {
+      "name": "linked-password",
+      "value": null,
+      "type": "linked"
+    },
+    {
+      "name": "",
+      "value": "value of the field without name",
+      "type": "text"
+    }
+  ],
+  "notes": null,
+  "history": [
+    {
+      "last_used_date": "<now>",
+      "password": "pw-fields"
+    }
+  ]
+}
+-- stderr --

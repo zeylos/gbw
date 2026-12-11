@@ -1,0 +1,20 @@
+-- name --
+get/full-uri-multi
+-- args --
+get
+uri-multi
+--full
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-uri
+Username: u
+URI: https://multi-a.example.com
+URI: https://multi-b.example.com/b
+Match type: host
+URI: https://multi-c.example.com/c
+Match type: exact
+URI: androidapp://com.example.app
+-- stderr --

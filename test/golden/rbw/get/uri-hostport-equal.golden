@@ -1,0 +1,12 @@
+-- name --
+get/uri-hostport-equal
+-- args --
+get
+https://hostport.example.org:8080/
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-uri
+-- stderr --

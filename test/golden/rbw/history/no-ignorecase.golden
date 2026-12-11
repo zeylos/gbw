@@ -1,0 +1,12 @@
+-- name --
+history/no-ignorecase
+-- args --
+history
+HISTORY-ENTRY
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw history: couldn't find entry for 'HISTORY-ENTRY': no entry found

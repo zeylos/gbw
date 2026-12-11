@@ -1,0 +1,15 @@
+-- name --
+search/history-six
+-- args --
+search
+history
+--fields
+name,user
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+history-entry	hist
+history-six	hist6
+-- stderr --

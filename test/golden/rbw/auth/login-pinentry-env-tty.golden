@@ -1,0 +1,20 @@
+-- name --
+auth/login-pinentry-env-tty
+-- args --
+login
+-- env --
+@TTY=/dev/pts/98
+DISPLAY=:98
+XAUTHORITY=/tmp/harness-xauthority
+-- account --
+alice
+-- setup --
+configured
+-- dialogue --
+GETPIN title="rbw" prompt="Master Password" desc="Log in to 127.0.0.1" error="" reply=pin
+-- pinentry-process --
+argv=["--timeout" "0" "--ttyname" "/dev/pts/98" "--display" ":98"] env=["DISPLAY=:98" "XAUTHORITY=/tmp/harness-xauthority"]
+-- exit --
+0
+-- stdout --
+-- stderr --

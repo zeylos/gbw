@@ -1,0 +1,37 @@
+-- name --
+misc/help-edit
+-- args --
+edit
+--help
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+0
+-- stdout --
+Modify an existing password
+
+This command will open a text editor with the existing password and notes of the given entry for
+editing. The editor to use is determined  by the value of the $VISUAL or $EDITOR environment
+variables. The first line will be saved as the password and the remainder will be saved as a note.
+
+Usage: rbw edit [OPTIONS] <NEEDLE> [USER]
+
+Arguments:
+  <NEEDLE>
+          Name, URI or UUID of the entry to display
+
+  [USER]
+          Username of the entry to display
+
+Options:
+      --folder <FOLDER>
+          Folder name to search in
+
+  -i, --ignorecase
+          Ignore case
+
+  -h, --help
+          Print help (see a summary with '-h')
+-- stderr --

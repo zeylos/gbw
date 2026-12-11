@@ -1,0 +1,17 @@
+-- name --
+get/reprompt-wrong-then-right
+-- args --
+get
+reprompt-entry
+-- account --
+alice
+-- pinentry --
+wrong-then-right
+-- dialogue --
+GETPIN title="rbw" prompt="Master Password" desc="Accessing this entry requires the master password" error="" reply=pin
+GETPIN title="rbw" prompt="Master Password" desc="Accessing this entry requires the master password" error="Password is incorrect. Try again. (attempt 2/3)" reply=pin
+-- exit --
+0
+-- stdout --
+pw-reprompt
+-- stderr --

@@ -1,0 +1,16 @@
+-- name --
+config/show-profile
+-- args --
+config
+show
+-- env --
+@PROFILE=work
+-- account --
+alice
+-- setup --
+configured
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw config show: failed to load config from <tmp>/config/rbw-work/config.json: No such file or directory (os error 2)

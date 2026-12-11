@@ -1,0 +1,12 @@
+-- name --
+mutate/edit-login-by-uuid-get
+-- args --
+get
+git
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-by-uuid
+-- stderr --

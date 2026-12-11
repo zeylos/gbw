@@ -1,0 +1,19 @@
+-- name --
+misc/help-short-register
+-- args --
+register
+-h
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+0
+-- stdout --
+Register this device with the Bitwarden server
+
+Usage: rbw register
+
+Options:
+  -h, --help  Print help (see more with '--help')
+-- stderr --

@@ -1,0 +1,15 @@
+-- name --
+mutate/add-duplicate-get
+-- args --
+get
+github
+foo
+--folder
+work
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-github-work-foo
+-- stderr --

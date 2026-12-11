@@ -1,0 +1,14 @@
+-- name --
+get/identity-field-zip
+-- args --
+get
+my-identity
+--field
+zip
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+12345
+-- stderr --

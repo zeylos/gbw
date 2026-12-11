@@ -1,0 +1,24 @@
+-- name --
+misc/help-via-help-config-set
+-- args --
+help
+config
+set
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+0
+-- stdout --
+Set a configuration option
+
+Usage: rbw config set <KEY> <VALUE>
+
+Arguments:
+  <KEY>    Configuration key to set
+  <VALUE>  Value to set the configuration option to
+
+Options:
+  -h, --help  Print help
+-- stderr --

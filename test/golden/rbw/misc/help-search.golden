@@ -1,0 +1,26 @@
+-- name --
+misc/help-search
+-- args --
+search
+--help
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+0
+-- stdout --
+Search for entries
+
+Usage: rbw search [OPTIONS] <TERM>
+
+Arguments:
+  <TERM>  Search term to locate entries
+
+Options:
+      --fields <FIELDS>  Fields to display. Available options are id, name, user, folder. Multiple
+                         fields will be separated by tabs. [default: name]
+      --folder <FOLDER>  Folder name to search in
+      --raw              Display output as JSON
+  -h, --help             Print help
+-- stderr --

@@ -1,0 +1,12 @@
+-- name --
+get/uri-barehost-host-type-http
+-- args --
+get
+http://barehosthost.example.org/x
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-uri
+-- stderr --

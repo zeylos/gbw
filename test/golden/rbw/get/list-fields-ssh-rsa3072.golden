@@ -1,0 +1,14 @@
+-- name --
+get/list-fields-ssh-rsa3072
+-- args --
+get
+ssh-rsa3072
+--list-fields
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+fingerprint
+public_key
+-- stderr --

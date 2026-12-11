@@ -1,0 +1,12 @@
+-- name --
+get/uri-androidapp-not-special
+-- args --
+get
+androidapp://com.example.app
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'androidapp://com.example.app': no entry found

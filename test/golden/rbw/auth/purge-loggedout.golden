@@ -1,0 +1,12 @@
+-- name --
+auth/purge-loggedout
+-- args --
+purge
+-- account --
+alice
+-- setup --
+loggedout
+-- exit --
+0
+-- stdout --
+-- stderr --

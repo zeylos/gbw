@@ -1,0 +1,15 @@
+-- name --
+get/uri-github-with-folder
+-- args --
+get
+https://github.com/
+--folder
+work
+foo
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-github-work-foo
+-- stderr --

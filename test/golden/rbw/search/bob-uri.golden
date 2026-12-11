@@ -1,0 +1,14 @@
+-- name --
+search/bob-uri
+-- args --
+search
+mail.example.com
+--fields
+name,user
+-- account --
+bob
+-- exit --
+0
+-- stdout --
+bob-mail	bob@example.com
+-- stderr --

@@ -1,0 +1,63 @@
+-- name --
+list/fields-name-id
+-- args --
+list
+--fields
+name,id
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+5f2d8e1a-3b4c-4d6e-8f70-1a2b3c4d5e6f	<id:alice/5f2d8e1a-3b4c-4d6e-8f70-1a2b3c4d5e6f@uuiduser>
+Café Ünïcödé 日本語	<id:alice/personal/Café Ünïcödé 日本語@üser>
+MiXeD CaSe Name	<id:alice/MiXeD CaSe Name@mixed>
+empty-card	<id:alice/empty-card>
+empty-identity	<id:alice/empty-identity>
+empty-note	<id:alice/empty-note>
+fields-entry	<id:alice/fields-entry@fielder>
+git	<id:alice/git@gituser>
+github	<id:alice/github@nofolder>
+github	<id:alice/personal/github@foo>
+github	<id:alice/work/github@bar>
+github	<id:alice/work/github@foo>
+github	<id:org/github@orguser>
+gitlab	<id:alice/gitlab@gluser>
+history-entry	<id:alice/history-entry@hist>
+history-six	<id:alice/history-six@hist6>
+itemkey-card	<id:alice/itemkey-card>
+itemkey-entry	<id:alice/itemkey-entry@keyed>
+itemkey-identity	<id:alice/itemkey-identity>
+itemkey-note	<id:alice/itemkey-note>
+my-card	<id:alice/personal/my-card>
+my-identity	<id:alice/my-identity>
+my-note	<id:alice/my-note>
+name with  spaces	<id:alice/personal/name with  spaces@spacey>
+nopassword-entry	<id:alice/nopassword-entry@nopw>
+notes-entry	<id:alice/notes-entry@noter>
+nouser	<id:alice/nouser>
+org-login	<id:org/org-login@orguser>
+org-reprompt-entry	<id:org/org-reprompt-entry@orgcareful>
+reprompt-entry	<id:alice/reprompt-entry@careful>
+ssh-ed25519	<id:alice/ssh-ed25519>
+ssh-rsa3072	<id:alice/ssh-rsa3072>
+totp-bare	<id:alice/totp-bare@totp-user>
+totp-otpauth	<id:alice/totp-otpauth@totp-user>
+totp-spaced	<id:alice/totp-spaced@totp-user>
+totp-steam	<id:alice/totp-steam@totp-user>
+uri-barehost	<id:alice/uri-barehost@u>
+uri-barehost-host	<id:alice/uri-barehost-host@u>
+uri-default	<id:alice/uri-default@u>
+uri-domain	<id:alice/uri-domain@u>
+uri-exact	<id:alice/uri-exact@u>
+uri-host	<id:alice/uri-host@u>
+uri-hostport	<id:alice/uri-hostport@u>
+uri-ip	<id:alice/uri-ip@u>
+uri-multi	<id:alice/uri-multi@u>
+uri-never	<id:alice/uri-never@u>
+uri-port	<id:alice/uri-port@u>
+uri-regex	<id:alice/uri-regex@u>
+uri-schemeless	<id:alice/uri-schemeless@u>
+uri-startswith	<id:alice/uri-startswith@u>
+work-infra-server	<id:alice/work/infra/work-infra-server@root>
+-- stderr --

@@ -1,0 +1,13 @@
+-- name --
+get/custom-field-on-card
+-- args --
+get
+my-card
+--field
+text-field
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

@@ -1,0 +1,14 @@
+-- name --
+get/ssh-rsa-field-private-key
+-- args --
+get
+ssh-rsa3072
+--field
+private_key
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+<random:ssh-rsa3072:private_key>
+-- stderr --

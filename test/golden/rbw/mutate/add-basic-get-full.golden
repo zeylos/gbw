@@ -1,0 +1,17 @@
+-- name --
+mutate/add-basic-get-full
+-- args --
+get
+added-basic
+--full
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+added-pw
+Username: added-user
+
+added notes
+line two
+-- stderr --

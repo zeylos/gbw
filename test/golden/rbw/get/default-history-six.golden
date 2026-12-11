@@ -1,0 +1,12 @@
+-- name --
+get/default-history-six
+-- args --
+get
+history-six
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-history6-current
+-- stderr --

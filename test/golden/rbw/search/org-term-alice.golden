@@ -1,0 +1,12 @@
+-- name --
+search/org-term-alice
+-- args --
+search
+organization entry
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+org-login
+-- stderr --

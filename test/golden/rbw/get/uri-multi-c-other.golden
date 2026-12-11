@@ -1,0 +1,12 @@
+-- name --
+get/uri-multi-c-other
+-- args --
+get
+https://multi-c.example.com/d
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'https://multi-c.example.com/d': no entry found

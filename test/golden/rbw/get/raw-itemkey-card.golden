@@ -1,0 +1,28 @@
+-- name --
+get/raw-itemkey-card
+-- args --
+get
+itemkey-card
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/itemkey-card>",
+  "folder": null,
+  "name": "itemkey-card",
+  "data": {
+    "cardholder_name": "Key Holder",
+    "number": "5555555555554444",
+    "brand": "Mastercard",
+    "exp_month": "01",
+    "exp_year": "2031",
+    "code": "456"
+  },
+  "fields": [],
+  "notes": "card with item key",
+  "history": []
+}
+-- stderr --

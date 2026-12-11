@@ -1,0 +1,18 @@
+-- name --
+misc/code-missing-needle
+-- args --
+code
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+2
+-- stdout --
+-- stderr --
+error: the following required arguments were not provided:
+  <NEEDLE>
+
+Usage: rbw code <NEEDLE> [USER]
+
+For more information, try '--help'.

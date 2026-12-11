@@ -1,0 +1,19 @@
+-- name --
+config/unset-missing-key
+-- args --
+config
+unset
+-- account --
+alice
+-- setup --
+configured
+-- exit --
+2
+-- stdout --
+-- stderr --
+error: the following required arguments were not provided:
+  <KEY>
+
+Usage: rbw config unset <KEY>
+
+For more information, try '--help'.

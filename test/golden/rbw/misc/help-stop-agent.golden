@@ -1,0 +1,19 @@
+-- name --
+misc/help-stop-agent
+-- args --
+stop-agent
+--help
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+0
+-- stdout --
+Terminate the background agent
+
+Usage: rbw stop-agent
+
+Options:
+  -h, --help  Print help
+-- stderr --

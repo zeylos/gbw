@@ -1,0 +1,12 @@
+-- name --
+get/default-empty-note
+-- args --
+get
+empty-note
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --
+entry for 'empty-note' had no notes

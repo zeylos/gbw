@@ -1,0 +1,26 @@
+-- name --
+get/raw-totp-bare
+-- args --
+get
+totp-bare
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/totp-bare@totp-user>",
+  "folder": null,
+  "name": "totp-bare",
+  "data": {
+    "username": "totp-user",
+    "password": "pw-totp",
+    "totp": "JBSWY3DPEHPK3PXP",
+    "uris": []
+  },
+  "fields": [],
+  "notes": null,
+  "history": []
+}
+-- stderr --

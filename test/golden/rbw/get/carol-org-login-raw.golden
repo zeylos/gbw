@@ -1,0 +1,31 @@
+-- name --
+get/carol-org-login-raw
+-- args --
+get
+org-login
+--raw
+-- account --
+carol
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:org/org-login@orguser>",
+  "folder": null,
+  "name": "org-login",
+  "data": {
+    "username": "orguser",
+    "password": "pw-org",
+    "totp": null,
+    "uris": [
+      {
+        "uri": "https://org.example.com",
+        "match_type": null
+      }
+    ]
+  },
+  "fields": [],
+  "notes": "organization entry",
+  "history": []
+}
+-- stderr --

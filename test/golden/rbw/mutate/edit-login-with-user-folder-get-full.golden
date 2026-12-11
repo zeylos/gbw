@@ -1,0 +1,20 @@
+-- name --
+mutate/edit-login-with-user-folder-get-full
+-- args --
+get
+github
+foo
+--folder
+work
+--full
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-foo-work
+Username: foo
+URI: https://github.com/login
+
+notes foo work
+-- stderr --

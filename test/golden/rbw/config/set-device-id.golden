@@ -1,0 +1,16 @@
+-- name --
+config/set-device-id
+-- args --
+config
+set
+device_id
+x
+-- account --
+alice
+-- setup --
+configured
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw config set: invalid config key: device_id

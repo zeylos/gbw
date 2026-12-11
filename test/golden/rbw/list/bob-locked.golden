@@ -1,0 +1,17 @@
+-- name --
+list/bob-locked
+-- args --
+list
+-- account --
+bob
+-- setup --
+locked
+-- dialogue --
+GETPIN title="rbw" prompt="Master Password" desc="Unlock the local database for 'rbw'" error="" reply=pin
+-- exit --
+0
+-- stdout --
+bob-bank
+bob-mail
+github
+-- stderr --

@@ -1,0 +1,12 @@
+-- name --
+get/itemkey-card-by-uuid
+-- args --
+get
+<id:alice/itemkey-card>
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+5555555555554444
+-- stderr --

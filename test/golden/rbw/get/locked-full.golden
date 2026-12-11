@@ -1,0 +1,19 @@
+-- name --
+get/locked-full
+-- args --
+get
+gitlab
+--full
+-- account --
+alice
+-- setup --
+locked
+-- dialogue --
+GETPIN title="rbw" prompt="Master Password" desc="Unlock the local database for 'rbw'" error="" reply=pin
+-- exit --
+0
+-- stdout --
+pw-gitlab
+Username: gluser
+URI: https://gitlab.com
+-- stderr --

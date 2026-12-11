@@ -1,0 +1,11 @@
+-- name --
+search/card-number
+-- args --
+search
+4111
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

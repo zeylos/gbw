@@ -1,0 +1,12 @@
+-- name --
+code/not-a-login-ssh
+-- args --
+code
+ssh-ed25519
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw code: not a login entry

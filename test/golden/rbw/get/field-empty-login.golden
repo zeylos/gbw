@@ -1,0 +1,13 @@
+-- name --
+get/field-empty-login
+-- args --
+get
+itemkey-entry
+--field
+""
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

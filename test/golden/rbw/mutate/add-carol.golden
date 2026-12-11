@@ -1,0 +1,15 @@
+-- name --
+mutate/add-carol
+-- args --
+add
+carol-added
+--folder
+carolfolder
+-- stdin --
+pw-carol-added
+-- account --
+carol
+-- exit --
+0
+-- stdout --
+-- stderr --

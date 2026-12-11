@@ -1,0 +1,26 @@
+-- name --
+mutate/generate-named-bob-get-raw
+-- args --
+get
+gen-bob
+--raw
+-- account --
+bob
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:bob/gen-bob>",
+  "folder": null,
+  "name": "gen-bob",
+  "data": {
+    "username": null,
+    "password": "<generated:gen9>",
+    "totp": null,
+    "uris": []
+  },
+  "fields": [],
+  "notes": null,
+  "history": []
+}
+-- stderr --

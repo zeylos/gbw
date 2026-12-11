@@ -1,0 +1,15 @@
+-- name --
+get/bob-github-full
+-- args --
+get
+github
+--full
+-- account --
+bob
+-- exit --
+0
+-- stdout --
+pw-bob-github
+Username: bobuser
+URI: https://github.com
+-- stderr --

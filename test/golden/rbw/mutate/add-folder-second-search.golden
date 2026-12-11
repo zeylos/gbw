@@ -1,0 +1,17 @@
+-- name --
+mutate/add-folder-second-search
+-- args --
+search
+added-folder
+--fields
+name,folder
+--folder
+brandnew
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+added-folder-new	brandnew
+added-folder-new-2	brandnew
+-- stderr --

@@ -1,0 +1,12 @@
+-- name --
+search/notes-multiline-term
+-- args --
+search
+"first line\nsecond"
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+notes-entry
+-- stderr --

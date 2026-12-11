@@ -1,0 +1,12 @@
+-- name --
+get/carol-github-org
+-- args --
+get
+github
+-- account --
+carol
+-- exit --
+0
+-- stdout --
+pw-github-org
+-- stderr --

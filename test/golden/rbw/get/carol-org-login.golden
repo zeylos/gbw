@@ -1,0 +1,12 @@
+-- name --
+get/carol-org-login
+-- args --
+get
+org-login
+-- account --
+carol
+-- exit --
+0
+-- stdout --
+pw-org
+-- stderr --

@@ -1,0 +1,11 @@
+-- name --
+history/note
+-- args --
+history
+my-note
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

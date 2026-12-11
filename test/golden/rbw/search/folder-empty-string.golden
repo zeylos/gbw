@@ -1,0 +1,13 @@
+-- name --
+search/folder-empty-string
+-- args --
+search
+github
+--folder
+""
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

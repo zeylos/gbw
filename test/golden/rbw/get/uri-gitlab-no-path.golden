@@ -1,0 +1,12 @@
+-- name --
+get/uri-gitlab-no-path
+-- args --
+get
+https://gitlab.com
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-gitlab
+-- stderr --

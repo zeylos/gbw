@@ -1,0 +1,71 @@
+#!/bin/bash
+# Based on rbw's rbw-fzf (MIT, Copyright (c) 2021 by Jesse Luehrs).
+#
+# Pick a vault entry with fzf and print its password.
+# The script selects the entry by its id, so equal names do not clash.
+# The CLI escapes a tab or a newline in a name as \t or \n, so such a name shows as escaped text.
+# The script skips a row whose id is not in the id list or is not unique.
+set -euo pipefail
+
+tab=$'\t'
+# The id list is the reference: an id cannot contain a newline. A name with a newline can forge a row with the id of
+# another entry, so the script accepts a row only when its id is in the id list and occurs in one row only.
+# The script uses variables for the id counts because bash 3 (macOS) has no associative arrays.
+id_count=0
+while IFS= read -r id; do
+	[[ $id =~ ^[0-9a-fA-F-]{36}$ ]] || continue
+	printf -v "k_${id//-/_}" %s 0
+	id_count=$((id_count + 1))
+done < <(gbw list --fields id)
+
+lines=()
+while IFS= read -r line; do
+	lines+=("$line")
+	first=${line%%"$tab"*}
+	[[ $first =~ ^[0-9a-fA-F-]{36}$ ]] || continue
+	var=k_${first//-/_}
+	if [[ -n ${!var-} ]]; then
+		printf -v "$var" %s $((${!var} + 1))
+	fi
+done < <(gbw list --fields id,name,user,folder)
+
+rows=()
+for line in ${lines[@]+"${lines[@]}"}; do
+	rest=${line//[^$tab]/}
+	if [[ ${#rest} -ne 3 ]]; then
+		printf 'gbw-fzf: skip a line with a bad field count\n' >&2
+		continue
+	fi
+	id=${line%%"$tab"*}
+	rest=${line#*"$tab"}
+	name=${rest%%"$tab"*}
+	rest=${rest#*"$tab"}
+	user=${rest%%"$tab"*}
+	folder=${rest#*"$tab"}
+	var=k_${id//-/_}
+	if [[ ! $id =~ ^[0-9a-fA-F-]{36}$ || -z ${!var-} ]]; then
+		printf 'gbw-fzf: skip a line with a bad id\n' >&2
+		continue
+	fi
+	if [[ ${!var} -ne 1 ]]; then
+		printf 'gbw-fzf: skip a line with an ambiguous id\n' >&2
+		continue
+	fi
+	display=
+	for part in "$folder" "$name" "$user"; do
+		[[ -n $part ]] || continue
+		display+=${display:+/}$part
+	done
+	rows+=("$display$tab$id")
+done
+
+if [[ ${#lines[@]} -ne $id_count ]]; then
+	printf 'gbw-fzf: warning: %d lines for %d entries; %d entries are not in the list\n' "${#lines[@]}" "$id_count" "$((id_count - ${#rows[@]}))" >&2
+fi
+
+[[ ${#rows[@]} -gt 0 ]] || exit 0
+
+selection=$(printf '%s\n' "${rows[@]}" | sort | fzf --delimiter="$tab" --with-nth=1)
+id=${selection##*"$tab"}
+[[ $id =~ ^[0-9a-fA-F-]{36}$ ]] || exit 1
+exec gbw get -- "$id"

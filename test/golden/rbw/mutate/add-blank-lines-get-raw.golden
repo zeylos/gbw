@@ -1,0 +1,26 @@
+-- name --
+mutate/add-blank-lines-get-raw
+-- args --
+get
+added-blank-lines
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/added-blank-lines>",
+  "folder": null,
+  "name": "added-blank-lines",
+  "data": {
+    "username": null,
+    "password": "pw-blank-lines",
+    "totp": null,
+    "uris": []
+  },
+  "fields": [],
+  "notes": "notes after blanks\nlast",
+  "history": []
+}
+-- stderr --

@@ -1,0 +1,19 @@
+-- name --
+config/show-extra-arg
+-- args --
+config
+show
+extra
+-- account --
+alice
+-- setup --
+configured
+-- exit --
+2
+-- stdout --
+-- stderr --
+error: unexpected argument 'extra' found
+
+Usage: rbw config show
+
+For more information, try '--help'.

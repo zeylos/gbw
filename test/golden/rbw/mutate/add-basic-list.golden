@@ -1,0 +1,64 @@
+-- name --
+mutate/add-basic-list
+-- args --
+list
+--fields
+id,name,user,folder,type
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+<id:alice/5f2d8e1a-3b4c-4d6e-8f70-1a2b3c4d5e6f@uuiduser>	5f2d8e1a-3b4c-4d6e-8f70-1a2b3c4d5e6f	uuiduser		Login
+<id:alice/personal/Café Ünïcödé 日本語@üser>	Café Ünïcödé 日本語	üser	personal	Login
+<id:alice/MiXeD CaSe Name@mixed>	MiXeD CaSe Name	mixed		Login
+<id:alice/added-basic@added-user>	added-basic	added-user		Login
+<id:alice/empty-card>	empty-card			Card
+<id:alice/empty-identity>	empty-identity			Identity
+<id:alice/empty-note>	empty-note			Note
+<id:alice/fields-entry@fielder>	fields-entry	fielder		Login
+<id:alice/git@gituser>	git	gituser		Login
+<id:alice/github@nofolder>	github	nofolder		Login
+<id:alice/personal/github@foo>	github	foo	personal	Login
+<id:alice/work/github@bar>	github	bar	work	Login
+<id:alice/work/github@foo>	github	foo	work	Login
+<id:org/github@orguser>	github	orguser		Login
+<id:alice/gitlab@gluser>	gitlab	gluser		Login
+<id:alice/history-entry@hist>	history-entry	hist		Login
+<id:alice/history-six@hist6>	history-six	hist6		Login
+<id:alice/itemkey-card>	itemkey-card			Card
+<id:alice/itemkey-entry@keyed>	itemkey-entry	keyed		Login
+<id:alice/itemkey-identity>	itemkey-identity			Identity
+<id:alice/itemkey-note>	itemkey-note			Note
+<id:alice/personal/my-card>	my-card		personal	Card
+<id:alice/my-identity>	my-identity			Identity
+<id:alice/my-note>	my-note			Note
+<id:alice/personal/name with  spaces@spacey>	name with  spaces	spacey	personal	Login
+<id:alice/nopassword-entry@nopw>	nopassword-entry	nopw		Login
+<id:alice/notes-entry@noter>	notes-entry	noter		Login
+<id:alice/nouser>	nouser			Login
+<id:org/org-login@orguser>	org-login	orguser		Login
+<id:org/org-reprompt-entry@orgcareful>	org-reprompt-entry	orgcareful		Login
+<id:alice/reprompt-entry@careful>	reprompt-entry	careful		Login
+<id:alice/ssh-ed25519>	ssh-ed25519			SSH Key
+<id:alice/ssh-rsa3072>	ssh-rsa3072			SSH Key
+<id:alice/totp-bare@totp-user>	totp-bare	totp-user		Login
+<id:alice/totp-otpauth@totp-user>	totp-otpauth	totp-user		Login
+<id:alice/totp-spaced@totp-user>	totp-spaced	totp-user		Login
+<id:alice/totp-steam@totp-user>	totp-steam	totp-user		Login
+<id:alice/uri-barehost@u>	uri-barehost	u		Login
+<id:alice/uri-barehost-host@u>	uri-barehost-host	u		Login
+<id:alice/uri-default@u>	uri-default	u		Login
+<id:alice/uri-domain@u>	uri-domain	u		Login
+<id:alice/uri-exact@u>	uri-exact	u		Login
+<id:alice/uri-host@u>	uri-host	u		Login
+<id:alice/uri-hostport@u>	uri-hostport	u		Login
+<id:alice/uri-ip@u>	uri-ip	u		Login
+<id:alice/uri-multi@u>	uri-multi	u		Login
+<id:alice/uri-never@u>	uri-never	u		Login
+<id:alice/uri-port@u>	uri-port	u		Login
+<id:alice/uri-regex@u>	uri-regex	u		Login
+<id:alice/uri-schemeless@u>	uri-schemeless	u		Login
+<id:alice/uri-startswith@u>	uri-startswith	u		Login
+<id:alice/work/infra/work-infra-server@root>	work-infra-server	root	work/infra	Login
+-- stderr --

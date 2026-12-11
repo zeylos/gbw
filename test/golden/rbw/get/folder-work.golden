@@ -1,0 +1,14 @@
+-- name --
+get/folder-work
+-- args --
+get
+github
+--folder
+work
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'github': multiple entries found: bar@github, foo@github

@@ -1,0 +1,12 @@
+-- name --
+auth/stop-agent-no-config
+-- args --
+stop-agent
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+0
+-- stdout --
+-- stderr --

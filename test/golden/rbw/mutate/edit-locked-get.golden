@@ -1,0 +1,12 @@
+-- name --
+mutate/edit-locked-get
+-- args --
+get
+uri-port
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-locked-edit
+-- stderr --

@@ -1,0 +1,12 @@
+-- name --
+code/no-ignorecase
+-- args --
+code
+TOTP-BARE
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw code: couldn't find entry for 'TOTP-BARE': no entry found

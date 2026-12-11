@@ -1,0 +1,15 @@
+-- name --
+get/list-fields-gitlab
+-- args --
+get
+gitlab
+--list-fields
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+username
+uris
+password
+-- stderr --

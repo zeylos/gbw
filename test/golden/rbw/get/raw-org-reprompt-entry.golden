@@ -1,0 +1,28 @@
+-- name --
+get/raw-org-reprompt-entry
+-- args --
+get
+org-reprompt-entry
+--raw
+-- account --
+alice
+-- dialogue --
+GETPIN title="rbw" prompt="Master Password" desc="Accessing this entry requires the master password" error="" reply=pin
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:org/org-reprompt-entry@orgcareful>",
+  "folder": null,
+  "name": "org-reprompt-entry",
+  "data": {
+    "username": "orgcareful",
+    "password": "pw-org-reprompt",
+    "totp": null,
+    "uris": []
+  },
+  "fields": [],
+  "notes": "org reprompt",
+  "history": []
+}
+-- stderr --

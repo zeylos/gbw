@@ -1,0 +1,12 @@
+-- name --
+get/bob-github
+-- args --
+get
+github
+-- account --
+bob
+-- exit --
+0
+-- stdout --
+pw-bob-github
+-- stderr --

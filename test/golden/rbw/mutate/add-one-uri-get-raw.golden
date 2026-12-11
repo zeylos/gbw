@@ -1,0 +1,31 @@
+-- name --
+mutate/add-one-uri-get-raw
+-- args --
+get
+added-one-uri
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/added-one-uri>",
+  "folder": null,
+  "name": "added-one-uri",
+  "data": {
+    "username": null,
+    "password": "pw-one-uri",
+    "totp": null,
+    "uris": [
+      {
+        "uri": "https://one.example.net",
+        "match_type": null
+      }
+    ]
+  },
+  "fields": [],
+  "notes": null,
+  "history": []
+}
+-- stderr --

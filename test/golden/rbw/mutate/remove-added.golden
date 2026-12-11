@@ -1,0 +1,11 @@
+-- name --
+mutate/remove-added
+-- args --
+remove
+added-nouser
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

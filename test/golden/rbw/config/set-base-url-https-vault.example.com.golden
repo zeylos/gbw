@@ -1,0 +1,15 @@
+-- name --
+config/set-base-url-https-vault.example.com
+-- args --
+config
+set
+base_url
+https://vault.example.com/
+-- account --
+alice
+-- setup --
+configured
+-- exit --
+0
+-- stdout --
+-- stderr --

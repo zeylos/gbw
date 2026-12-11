@@ -1,0 +1,19 @@
+-- name --
+get/flags-before-needle
+-- args --
+get
+--full
+my-card
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+4111111111111111
+Expiration: 12/2030
+CVV: 123
+Name: Alice Example
+Brand: Visa
+
+card notes
+-- stderr --

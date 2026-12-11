@@ -1,0 +1,26 @@
+-- name --
+get/carol-own-entry-raw
+-- args --
+get
+carol-login
+--raw
+-- account --
+carol
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:carol/carol-login@carol>",
+  "folder": null,
+  "name": "carol-login",
+  "data": {
+    "username": "carol",
+    "password": "pw-carol",
+    "totp": null,
+    "uris": []
+  },
+  "fields": [],
+  "notes": null,
+  "history": []
+}
+-- stderr --

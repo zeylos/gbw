@@ -1,0 +1,20 @@
+-- name --
+search/fields-reordered
+-- args --
+search
+git
+--fields
+folder,user,name
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+	gituser	git
+	nofolder	github
+	orguser	github
+personal	foo	github
+work	bar	github
+work	foo	github
+	gluser	gitlab
+-- stderr --

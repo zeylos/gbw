@@ -1,0 +1,13 @@
+-- name --
+get/user-org
+-- args --
+get
+github
+orguser
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-github-org
+-- stderr --

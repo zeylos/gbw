@@ -1,0 +1,23 @@
+-- name --
+auth/2fa-login-then-lock-then-list
+-- args --
+list
+--fields
+name,user
+-- account --
+dave
+-- setup --
+configured
+-- pinentry --
+ok
+-- prep --
+pinentry=2fa-ok login
+lock
+-- dialogue --
+GETPIN title="rbw" prompt="Master Password" desc="Unlock the local database for 'rbw'" error="" reply=pin
+-- exit --
+0
+-- stdout --
+dave-login	dave
+dave-second	dave2
+-- stderr --

@@ -1,0 +1,14 @@
+-- name --
+code/with-folder-missing
+-- args --
+code
+totp-bare
+--folder
+work
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw code: couldn't find entry for 'totp-bare': no entry found

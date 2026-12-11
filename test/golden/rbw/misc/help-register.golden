@@ -1,0 +1,24 @@
+-- name --
+misc/help-register
+-- args --
+register
+--help
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+0
+-- stdout --
+Register this device with the Bitwarden server
+
+The official Bitwarden server includes bot detection to prevent brute force attacks. In order to
+avoid being detected as bot traffic, you will need to use this command to log in with your personal
+API key (instead of your password) first before regular logins will work.
+
+Usage: rbw register
+
+Options:
+  -h, --help
+          Print help (see a summary with '-h')
+-- stderr --

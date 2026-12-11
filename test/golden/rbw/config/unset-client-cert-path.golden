@@ -1,0 +1,16 @@
+-- name --
+config/unset-client-cert-path
+-- args --
+config
+unset
+client_cert_path
+-- account --
+alice
+-- setup --
+configured
+-- prep --
+config set client_cert_path value-client-cert-path
+-- exit --
+0
+-- stdout --
+-- stderr --

@@ -1,0 +1,12 @@
+-- name --
+get/default-uri-barehost
+-- args --
+get
+uri-barehost
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-uri
+-- stderr --

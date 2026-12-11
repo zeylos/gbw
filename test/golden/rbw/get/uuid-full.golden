@@ -1,0 +1,14 @@
+-- name --
+get/uuid-full
+-- args --
+get
+<id:alice/github@nofolder>
+--full
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-github-nofolder
+Username: nofolder
+-- stderr --

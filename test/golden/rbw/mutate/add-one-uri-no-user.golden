@@ -1,0 +1,15 @@
+-- name --
+mutate/add-one-uri-no-user
+-- args --
+add
+added-one-uri
+--uri
+https://one.example.net
+-- stdin --
+pw-one-uri
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

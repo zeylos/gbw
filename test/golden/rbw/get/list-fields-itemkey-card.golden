@@ -1,0 +1,19 @@
+-- name --
+get/list-fields-itemkey-card
+-- args --
+get
+itemkey-card
+--list-fields
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+number
+exp_month
+exp_year
+cvv
+cardholder
+brand
+notes
+-- stderr --

@@ -1,0 +1,14 @@
+-- name --
+search/hostport
+-- args --
+search
+hostport.example.org:8080
+--fields
+name,user,type
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+uri-hostport	u	Login
+-- stderr --

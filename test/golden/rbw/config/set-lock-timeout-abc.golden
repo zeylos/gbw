@@ -1,0 +1,16 @@
+-- name --
+config/set-lock-timeout-abc
+-- args --
+config
+set
+lock_timeout
+abc
+-- account --
+alice
+-- setup --
+configured
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw config set: failed to parse value for lock_timeout: invalid digit found in string

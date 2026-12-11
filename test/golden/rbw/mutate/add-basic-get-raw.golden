@@ -1,0 +1,26 @@
+-- name --
+mutate/add-basic-get-raw
+-- args --
+get
+added-basic
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/added-basic@added-user>",
+  "folder": null,
+  "name": "added-basic",
+  "data": {
+    "username": "added-user",
+    "password": "added-pw",
+    "totp": null,
+    "uris": []
+  },
+  "fields": [],
+  "notes": "added notes\nline two",
+  "history": []
+}
+-- stderr --

@@ -1,0 +1,13 @@
+-- name --
+misc/version-short
+-- args --
+-V
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+0
+-- stdout --
+rbw 1.15.0
+-- stderr --

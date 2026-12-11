@@ -1,0 +1,13 @@
+-- name --
+list/fields-only-unknown
+-- args --
+list
+--fields
+bogus
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw list: unknown field bogus

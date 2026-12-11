@@ -1,0 +1,12 @@
+-- name --
+code/not-a-login-note
+-- args --
+code
+my-note
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw code: not a login entry

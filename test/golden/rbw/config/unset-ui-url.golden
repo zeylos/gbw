@@ -1,0 +1,16 @@
+-- name --
+config/unset-ui-url
+-- args --
+config
+unset
+ui_url
+-- account --
+alice
+-- setup --
+configured
+-- prep --
+config set ui_url value-ui-url
+-- exit --
+0
+-- stdout --
+-- stderr --

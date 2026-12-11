@@ -1,0 +1,14 @@
+-- name --
+get/full-mixed-case-name
+-- args --
+get
+MiXeD CaSe Name
+--full
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-mixed
+Username: mixed
+-- stderr --

@@ -1,0 +1,17 @@
+-- name --
+misc/add-uri-missing-value
+-- args --
+add
+a
+--uri
+-- account --
+alice
+-- setup --
+fresh
+-- exit --
+2
+-- stdout --
+-- stderr --
+error: a value is required for '--uri <URI>' but none was supplied
+
+For more information, try '--help'.

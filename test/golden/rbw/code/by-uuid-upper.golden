@@ -1,0 +1,12 @@
+-- name --
+code/by-uuid-upper
+-- args --
+code
+<ID:alice/totp-otpauth@totp-user>
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+<totp:8>
+-- stderr --

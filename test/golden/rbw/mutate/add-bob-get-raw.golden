@@ -1,0 +1,26 @@
+-- name --
+mutate/add-bob-get-raw
+-- args --
+get
+bob-added
+--raw
+-- account --
+bob
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:bob/bob-added@bu>",
+  "folder": null,
+  "name": "bob-added",
+  "data": {
+    "username": "bu",
+    "password": "pw-bob-added",
+    "totp": null,
+    "uris": []
+  },
+  "fields": [],
+  "notes": "bob notes",
+  "history": []
+}
+-- stderr --

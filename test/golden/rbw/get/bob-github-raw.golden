@@ -1,0 +1,31 @@
+-- name --
+get/bob-github-raw
+-- args --
+get
+github
+--raw
+-- account --
+bob
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:bob/github@bobuser>",
+  "folder": null,
+  "name": "github",
+  "data": {
+    "username": "bobuser",
+    "password": "pw-bob-github",
+    "totp": null,
+    "uris": [
+      {
+        "uri": "https://github.com",
+        "match_type": null
+      }
+    ]
+  },
+  "fields": [],
+  "notes": null,
+  "history": []
+}
+-- stderr --

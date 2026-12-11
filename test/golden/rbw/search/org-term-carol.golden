@@ -1,0 +1,12 @@
+-- name --
+search/org-term-carol
+-- args --
+search
+github
+-- account --
+carol
+-- exit --
+0
+-- stdout --
+github
+-- stderr --

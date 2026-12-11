@@ -1,0 +1,12 @@
+-- name --
+history/missing
+-- args --
+history
+does-not-exist
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw history: couldn't find entry for 'does-not-exist': no entry found

@@ -1,0 +1,16 @@
+-- name --
+config/set-bogus-key
+-- args --
+config
+set
+bogus
+x
+-- account --
+alice
+-- setup --
+configured
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw config set: invalid config key: bogus

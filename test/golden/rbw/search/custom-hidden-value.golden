@@ -1,0 +1,13 @@
+-- name --
+search/custom-hidden-value
+-- args --
+search
+custom hidden value
+--fields
+name,type
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

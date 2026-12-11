@@ -1,0 +1,15 @@
+-- name --
+config/set-sso-id-myorg
+-- args --
+config
+set
+sso_id
+myorg
+-- account --
+alice
+-- setup --
+configured
+-- exit --
+0
+-- stdout --
+-- stderr --

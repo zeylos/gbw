@@ -1,0 +1,10 @@
+-- name --
+auth/purge-default
+-- args --
+purge
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

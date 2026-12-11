@@ -1,0 +1,12 @@
+-- name --
+get/uuid-prefix
+-- args --
+get
+5f2d8e1a
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-uuid
+-- stderr --

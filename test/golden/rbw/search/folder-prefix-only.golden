@@ -1,0 +1,13 @@
+-- name --
+search/folder-prefix-only
+-- args --
+search
+github
+--folder
+wor
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

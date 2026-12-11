@@ -1,0 +1,16 @@
+-- name --
+get/clipboard-list-fields
+-- args --
+get
+gitlab
+-c
+--list-fields
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+username
+uris
+password
+-- stderr --

@@ -1,0 +1,16 @@
+-- name --
+mutate/remove-bob-list
+-- args --
+list
+--fields
+name,user
+-- account --
+bob
+-- exit --
+0
+-- stdout --
+bob-bank	bob
+bob-mail	bob@example.com
+gen-bob	
+github	bobuser
+-- stderr --

@@ -1,0 +1,12 @@
+-- name --
+mutate/edit-login-keeps-totp-code
+-- args --
+code
+totp-bare
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+<totp:6>
+-- stderr --

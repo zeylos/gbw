@@ -1,0 +1,16 @@
+-- name --
+search/fields-type
+-- args --
+search
+my-
+--fields
+type
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+Card
+Identity
+Note
+-- stderr --

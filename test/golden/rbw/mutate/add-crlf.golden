@@ -1,0 +1,14 @@
+-- name --
+mutate/add-crlf
+-- args --
+add
+added-crlf
+-- stdin [escaped] --
+"pw-crlf\r\n"
+"notes-crlf\r\n"
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

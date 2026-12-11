@@ -1,0 +1,15 @@
+-- name --
+get/note-field-note
+-- args --
+get
+my-note
+--field
+note
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+secure note line 1
+secure note line 2
+-- stderr --

@@ -1,0 +1,13 @@
+-- name --
+get/login-field-totp-none
+-- args --
+get
+nouser
+--field
+totp
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

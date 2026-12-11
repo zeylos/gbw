@@ -1,0 +1,12 @@
+-- name --
+mutate/edit-login-itemkey-search
+-- args --
+search
+github
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw search: failed to decrypt: failed to decrypt encrypted secret: invalid mac

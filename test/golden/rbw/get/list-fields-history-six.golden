@@ -1,0 +1,15 @@
+-- name --
+get/list-fields-history-six
+-- args --
+get
+history-six
+--list-fields
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+username
+uris
+password
+-- stderr --

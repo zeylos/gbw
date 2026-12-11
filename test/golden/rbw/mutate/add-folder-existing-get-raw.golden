@@ -1,0 +1,26 @@
+-- name --
+mutate/add-folder-existing-get-raw
+-- args --
+get
+added-folder-existing
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/work/added-folder-existing@fe>",
+  "folder": "work",
+  "name": "added-folder-existing",
+  "data": {
+    "username": "fe",
+    "password": "pw-folder-existing",
+    "totp": null,
+    "uris": []
+  },
+  "fields": [],
+  "notes": null,
+  "history": []
+}
+-- stderr --

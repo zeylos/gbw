@@ -1,0 +1,15 @@
+-- name --
+mutate/add-uri-invalid-ok
+-- args --
+add
+bad
+--uri
+not a url
+-- stdin --
+pw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

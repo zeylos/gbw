@@ -1,0 +1,28 @@
+-- name --
+get/raw-empty-card
+-- args --
+get
+empty-card
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/empty-card>",
+  "folder": null,
+  "name": "empty-card",
+  "data": {
+    "cardholder_name": null,
+    "number": null,
+    "brand": "Visa",
+    "exp_month": null,
+    "exp_year": null,
+    "code": null
+  },
+  "fields": [],
+  "notes": null,
+  "history": []
+}
+-- stderr --

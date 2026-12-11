@@ -1,0 +1,19 @@
+-- name --
+mutate/remove-ambiguous-intact
+-- args --
+search
+github
+--fields
+id,name,user,folder
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+<id:alice/github@foo>	github	foo	
+<id:alice/github@nofolder>	github	nofolder	
+<id:alice/personal/github@foo>	github	foo	personal
+<id:alice/work/github@bar>	github	bar	work
+<id:alice/work/github@foo>	github	foo	work
+<id:org/github@orguser>	github	orguser	
+-- stderr --

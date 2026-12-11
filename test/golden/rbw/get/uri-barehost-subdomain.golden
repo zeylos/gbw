@@ -1,0 +1,12 @@
+-- name --
+get/uri-barehost-subdomain
+-- args --
+get
+https://sub.barehost.example.org/
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-uri
+-- stderr --

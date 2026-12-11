@@ -1,0 +1,14 @@
+-- name --
+get/fallback-ssh-ed25519-custom-hidden
+-- args --
+get
+ssh-ed25519
+--field
+custom-hidden
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+custom hidden value
+-- stderr --

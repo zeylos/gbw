@@ -1,0 +1,11 @@
+-- name --
+search/field-hidden-value
+-- args --
+search
+hidden value
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

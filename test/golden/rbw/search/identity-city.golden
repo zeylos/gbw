@@ -1,0 +1,11 @@
+-- name --
+search/identity-city
+-- args --
+search
+Testville
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

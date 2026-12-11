@@ -1,0 +1,39 @@
+-- name --
+get/itemkey-identity-by-uuid-raw
+-- args --
+get
+<id:alice/itemkey-identity>
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/itemkey-identity>",
+  "folder": null,
+  "name": "itemkey-identity",
+  "data": {
+    "title": null,
+    "first_name": "Key",
+    "middle_name": null,
+    "last_name": "Holder",
+    "address1": null,
+    "address2": null,
+    "address3": null,
+    "city": "Keytown",
+    "state": null,
+    "postal_code": null,
+    "country": null,
+    "phone": null,
+    "email": "key@example.com",
+    "ssn": null,
+    "license_number": null,
+    "passport_number": null,
+    "username": null
+  },
+  "fields": [],
+  "notes": "identity with item key",
+  "history": []
+}
+-- stderr --

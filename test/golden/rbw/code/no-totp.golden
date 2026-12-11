@@ -1,0 +1,12 @@
+-- name --
+code/no-totp
+-- args --
+code
+nouser
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw code: entry does not contain a totp secret

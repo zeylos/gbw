@@ -1,0 +1,36 @@
+-- name --
+mutate/edit-login-empty-stdin-get-raw
+-- args --
+get
+gitlab
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/gitlab@gluser>",
+  "folder": null,
+  "name": "gitlab",
+  "data": {
+    "username": "gluser",
+    "password": null,
+    "totp": null,
+    "uris": [
+      {
+        "uri": "https://gitlab.com",
+        "match_type": null
+      }
+    ]
+  },
+  "fields": [],
+  "notes": null,
+  "history": [
+    {
+      "last_used_date": "<now>",
+      "password": "pw-gitlab"
+    }
+  ]
+}
+-- stderr --

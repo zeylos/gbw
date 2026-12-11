@@ -1,0 +1,17 @@
+-- name --
+config/unset-sync-interval
+-- args --
+config
+unset
+sync_interval
+-- account --
+alice
+-- setup --
+configured
+-- prep --
+config set sync_interval 10
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw config unset: invalid config key: sync_interval

@@ -1,0 +1,12 @@
+-- name --
+code/substring-needle
+-- args --
+code
+totp-ot
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+<totp:8>
+-- stderr --

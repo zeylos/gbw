@@ -1,0 +1,14 @@
+-- name --
+generate/len-float
+-- args --
+generate
+1.5
+-- account --
+alice
+-- exit --
+2
+-- stdout --
+-- stderr --
+error: invalid value '1.5' for '<LEN>': invalid digit found in string
+
+For more information, try '--help'.

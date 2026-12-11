@@ -1,0 +1,14 @@
+-- name --
+get/card-field-note
+-- args --
+get
+my-card
+--field
+note
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+card notes
+-- stderr --

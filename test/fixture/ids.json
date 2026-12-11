@@ -1,0 +1,641 @@
+{
+  "ids": {
+    "03c8f8f1-dc7f-4fe4-9796-24b912ba9e7f": "alice/5f2d8e1a-3b4c-4d6e-8f70-1a2b3c4d5e6f@uuiduser",
+    "040fe3c6-528d-4d49-bc73-115d8acd120a": "alice/reprompt-entry@careful",
+    "0490c26c-f1dc-4cbd-8210-11f6cb0bc9dc": "alice/MiXeD CaSe Name@mixed",
+    "06641d2f-95fc-41a6-a1ab-edd58ec417c3": "alice/uri-never@u",
+    "068965db-e0ef-4740-9f69-0346b3800186": "alice/uri-ip@u",
+    "07eb4e3a-5d21-48d4-8ada-3af4146f2c4b": "alice/nopassword-entry@nopw",
+    "09f94fe6-7e0a-44f6-98a9-5e49fb9a76e5": "alice/history-entry@hist",
+    "0d44ec20-a6f9-46b8-9006-1daa59f04095": "alice/history-six@hist6",
+    "10610268-6e35-4c2e-a232-5002f70e48ba": "alice/uri-startswith@u",
+    "12fe59ae-b5a5-48f1-94bb-e38ee9a01f95": "org/org-reprompt-entry@orgcareful",
+    "18ac9b55-d833-46c8-9217-7a9988cd3d65": "alice/empty-card",
+    "1caa67f0-e4ac-4379-b1e1-a00f05202da8": "alice/uri-barehost@u",
+    "20e9b1dc-1076-4b67-b66d-e8422e604ab9": "alice/empty-note",
+    "24b8eec8-2462-4d2b-b2f1-16b278a6e1cd": "alice/ssh-ed25519",
+    "24fc12da-38ee-4381-9e16-e9a39cf8b37e": "alice/uri-hostport@u",
+    "26eb7de4-d78f-4673-918b-cf2062d5b47a": "carol:user",
+    "2cdfc222-ea12-4471-80fa-c2b2bd1f1c24": "alice/uri-domain@u",
+    "3453e96a-f9d5-4591-b2c2-412f8e69a929": "alice/uri-host@u",
+    "37e13ed5-e414-47f8-9841-cac0dca46d53": "alice/empty-identity",
+    "48053513-4636-4f02-a4bf-a1b7c7ade387": "bob/bob-bank@bob",
+    "49dd1c57-28d8-4207-9220-8d6e0ab41bc4": "alice:user",
+    "4c6581ef-51ee-492e-afa2-6a0618dc51ec": "alice/deleted-entry@gone",
+    "5d1ec709-a545-4b07-ae3a-85c650a2b9b7": "alice/uri-barehost-host@u",
+    "5d758793-8ccf-4750-955d-db6ce59f3186": "org/gbw-org:org",
+    "60990b7b-5826-4008-84c2-ecc583c130ac": "org/org-login@orguser",
+    "62bcb2d0-de27-4eaf-aa63-fbf9793b1049": "org/github@orguser",
+    "63c2d7cc-4c73-4b00-ad44-21b4fe29029a": "bob/github@bobuser",
+    "63dfe835-2f27-4abd-aef1-a14eda26b0a5": "alice/git@gituser",
+    "65e47111-6dec-4b56-89f5-05d04bdd964c": "alice/totp-steam@totp-user",
+    "661fdcac-ee01-47dd-a433-cda3f2670ac2": "alice/personal/github@foo",
+    "69c2819d-21e7-4a7b-a148-7ed7a40bd8a6": "bob/bob-mail@bob@example.com",
+    "6f4ed4a0-3d3b-4050-aa00-43b3f873c8d5": "alice/personal/my-card",
+    "70a88248-8689-42b5-9287-8f953f8f7859": "alice/github@nofolder",
+    "713d299c-a144-4eb7-b1c8-eb3bb1053618": "alice/itemkey-card",
+    "7498f638-0742-41d3-8998-7a4be402f88a": "alice/notes-entry@noter",
+    "7ac4add2-dde5-44fa-b696-f6cbeac21587": "alice/uri-schemeless@u",
+    "7d3361d7-a069-4357-a08b-68d1eeab889a": "alice/work/infra/work-infra-server@root",
+    "7d4b8dc5-7a05-42fe-a6cf-de2c034b532d": "dave/dave-login@dave",
+    "83ffd930-af84-4d31-859c-0912faf902ed": "dave/dave-second@dave2",
+    "8506a1bd-608f-4e40-8157-4c69562ec193": "alice/my-note",
+    "891edff3-fec4-4888-8410-9cdfe7219882": "alice/gitlab@gluser",
+    "8fd3c458-d0d2-4ad2-8a8e-8449149de99a": "alice/my-identity",
+    "93af3872-d2b9-44fe-9d45-5ec8bb98878b": "alice/personal:folder",
+    "a4e9e243-0a86-4bef-ae78-1b36f4477c15": "alice/ssh-rsa3072",
+    "a93792cf-21f8-4f0c-8b84-7772d3caac02": "carol/carol-login@carol",
+    "b044e611-d65a-4f9e-936f-473dbaa133d7": "alice/uri-exact@u",
+    "b054de0e-1a98-481b-8ac0-d0d819664f2c": "alice/uri-multi@u",
+    "b1506ad1-5517-49db-9b4c-704449202929": "alice/totp-otpauth@totp-user",
+    "b70bc7f9-f287-46f6-af62-5b2667ef3d44": "alice/work:folder",
+    "c119ed87-2523-4f52-bccf-5002d9de60c5": "bob:user",
+    "c4391599-6cdb-4880-8877-a1b71be5f80e": "alice/personal/Café Ünïcödé 日本語@üser",
+    "c69ca067-2e05-4846-b4f6-044f6636c513": "alice/work/github@foo",
+    "c7ada2fb-1fb0-45c7-b6c3-ea77342b8f38": "alice/uri-port@u",
+    "cd32eb78-648d-4040-8db0-28e6cc8e7073": "alice/nouser",
+    "cf6b7eaa-c163-45e4-846a-c67f20f74b7e": "dave:user",
+    "d105eb43-e0aa-4367-997f-6309a0ab2a1e": "alice/itemkey-note",
+    "d7abf876-96b3-4cb9-b150-f242275f100c": "alice/totp-spaced@totp-user",
+    "dc6e9521-bd9d-4c5a-b308-1edd4091a0d4": "alice/uri-default@u",
+    "dd409391-dbc5-436f-af9f-7fe9c4603657": "org/gbw-org:collection",
+    "dfe6192b-4227-4992-a494-768c8799d8c8": "alice/totp-bare@totp-user",
+    "e645c6bc-379d-497a-9969-d5d2f0a2c1dc": "alice/work/infra:folder",
+    "e786b8b9-7b69-418d-ae6f-8e0af72e467d": "alice/itemkey-identity",
+    "e8973a7e-2c8f-4847-a2d8-0e177018ee12": "alice/uri-regex@u",
+    "e9cc072c-df17-447d-9c75-b74227e9be8e": "alice/fields-entry@fielder",
+    "f58b1f92-c22f-4882-b52f-2e01ac1a5005": "alice/work/github@bar",
+    "fc3532cd-2b16-4771-85b3-afcd3bc98b7a": "alice/personal/name with  spaces@spacey",
+    "fc98f66a-383a-431c-8ce8-df79e666202b": "alice/itemkey-entry@keyed"
+  },
+  "literals": [
+    {
+      "value": "5d7587938ccf4750955ddb6ce59f3186",
+      "token": "\u003cidhex:org/gbw-org:org\u003e"
+    },
+    {
+      "value": "5D7587938CCF4750955DDB6CE59F3186",
+      "token": "\u003cIDHEX:org/gbw-org:org\u003e"
+    },
+    {
+      "value": "dd409391dbc5436faf9f7fe9c4603657",
+      "token": "\u003cidhex:org/gbw-org:collection\u003e"
+    },
+    {
+      "value": "DD409391DBC5436FAF9F7FE9C4603657",
+      "token": "\u003cIDHEX:org/gbw-org:collection\u003e"
+    },
+    {
+      "value": "49dd1c5728d8420792208d6e0ab41bc4",
+      "token": "\u003cidhex:alice:user\u003e"
+    },
+    {
+      "value": "49DD1C5728D8420792208D6E0AB41BC4",
+      "token": "\u003cIDHEX:alice:user\u003e"
+    },
+    {
+      "value": "b70bc7f9f28746f6af625b2667ef3d44",
+      "token": "\u003cidhex:alice/work:folder\u003e"
+    },
+    {
+      "value": "B70BC7F9F28746F6AF625B2667EF3D44",
+      "token": "\u003cIDHEX:alice/work:folder\u003e"
+    },
+    {
+      "value": "93af3872d2b944fe9d455ec8bb98878b",
+      "token": "\u003cidhex:alice/personal:folder\u003e"
+    },
+    {
+      "value": "93AF3872D2B944FE9D455EC8BB98878B",
+      "token": "\u003cIDHEX:alice/personal:folder\u003e"
+    },
+    {
+      "value": "e645c6bc379d497a9969d5d2f0a2c1dc",
+      "token": "\u003cidhex:alice/work/infra:folder\u003e"
+    },
+    {
+      "value": "E645C6BC379D497A9969D5D2F0A2C1DC",
+      "token": "\u003cIDHEX:alice/work/infra:folder\u003e"
+    },
+    {
+      "value": "c69ca0672e054846b4f6044f6636c513",
+      "token": "\u003cidhex:alice/work/github@foo\u003e"
+    },
+    {
+      "value": "C69CA0672E054846B4F6044F6636C513",
+      "token": "\u003cIDHEX:alice/work/github@foo\u003e"
+    },
+    {
+      "value": "f58b1f92c22f4882b52f2e01ac1a5005",
+      "token": "\u003cidhex:alice/work/github@bar\u003e"
+    },
+    {
+      "value": "F58B1F92C22F4882B52F2E01AC1A5005",
+      "token": "\u003cIDHEX:alice/work/github@bar\u003e"
+    },
+    {
+      "value": "661fdcacee0147dda433cda3f2670ac2",
+      "token": "\u003cidhex:alice/personal/github@foo\u003e"
+    },
+    {
+      "value": "661FDCACEE0147DDA433CDA3F2670AC2",
+      "token": "\u003cIDHEX:alice/personal/github@foo\u003e"
+    },
+    {
+      "value": "70a88248868942b592878f953f8f7859",
+      "token": "\u003cidhex:alice/github@nofolder\u003e"
+    },
+    {
+      "value": "70A88248868942B592878F953F8F7859",
+      "token": "\u003cIDHEX:alice/github@nofolder\u003e"
+    },
+    {
+      "value": "63dfe8352f274abdaef1a14eda26b0a5",
+      "token": "\u003cidhex:alice/git@gituser\u003e"
+    },
+    {
+      "value": "63DFE8352F274ABDAEF1A14EDA26B0A5",
+      "token": "\u003cIDHEX:alice/git@gituser\u003e"
+    },
+    {
+      "value": "891edff3fec4488884109cdfe7219882",
+      "token": "\u003cidhex:alice/gitlab@gluser\u003e"
+    },
+    {
+      "value": "891EDFF3FEC4488884109CDFE7219882",
+      "token": "\u003cIDHEX:alice/gitlab@gluser\u003e"
+    },
+    {
+      "value": "7d3361d7a0694357a08b68d1eeab889a",
+      "token": "\u003cidhex:alice/work/infra/work-infra-server@root\u003e"
+    },
+    {
+      "value": "7D3361D7A0694357A08B68D1EEAB889A",
+      "token": "\u003cIDHEX:alice/work/infra/work-infra-server@root\u003e"
+    },
+    {
+      "value": "cd32eb78648d40408db028e6cc8e7073",
+      "token": "\u003cidhex:alice/nouser\u003e"
+    },
+    {
+      "value": "CD32EB78648D40408DB028E6CC8E7073",
+      "token": "\u003cIDHEX:alice/nouser\u003e"
+    },
+    {
+      "value": "03c8f8f1dc7f4fe4979624b912ba9e7f",
+      "token": "\u003cidhex:alice/5f2d8e1a-3b4c-4d6e-8f70-1a2b3c4d5e6f@uuiduser\u003e"
+    },
+    {
+      "value": "03C8F8F1DC7F4FE4979624B912BA9E7F",
+      "token": "\u003cIDHEX:alice/5f2d8e1a-3b4c-4d6e-8f70-1a2b3c4d5e6f@uuiduser\u003e"
+    },
+    {
+      "value": "0490c26cf1dc4cbd821011f6cb0bc9dc",
+      "token": "\u003cidhex:alice/MiXeD CaSe Name@mixed\u003e"
+    },
+    {
+      "value": "0490C26CF1DC4CBD821011F6CB0BC9DC",
+      "token": "\u003cIDHEX:alice/MiXeD CaSe Name@mixed\u003e"
+    },
+    {
+      "value": "fc3532cd2b16477185b3afcd3bc98b7a",
+      "token": "\u003cidhex:alice/personal/name with  spaces@spacey\u003e"
+    },
+    {
+      "value": "FC3532CD2B16477185B3AFCD3BC98B7A",
+      "token": "\u003cIDHEX:alice/personal/name with  spaces@spacey\u003e"
+    },
+    {
+      "value": "c43915996cdb48808877a1b71be5f80e",
+      "token": "\u003cidhex:alice/personal/Café Ünïcödé 日本語@üser\u003e"
+    },
+    {
+      "value": "C43915996CDB48808877A1B71BE5F80E",
+      "token": "\u003cIDHEX:alice/personal/Café Ünïcödé 日本語@üser\u003e"
+    },
+    {
+      "value": "7498f638074241d389987a4be402f88a",
+      "token": "\u003cidhex:alice/notes-entry@noter\u003e"
+    },
+    {
+      "value": "7498F638074241D389987A4BE402F88A",
+      "token": "\u003cIDHEX:alice/notes-entry@noter\u003e"
+    },
+    {
+      "value": "09f94fe67e0a44f698a95e49fb9a76e5",
+      "token": "\u003cidhex:alice/history-entry@hist\u003e"
+    },
+    {
+      "value": "09F94FE67E0A44F698A95E49FB9A76E5",
+      "token": "\u003cIDHEX:alice/history-entry@hist\u003e"
+    },
+    {
+      "value": "e9cc072cdf17447d9c75b74227e9be8e",
+      "token": "\u003cidhex:alice/fields-entry@fielder\u003e"
+    },
+    {
+      "value": "E9CC072CDF17447D9C75B74227E9BE8E",
+      "token": "\u003cIDHEX:alice/fields-entry@fielder\u003e"
+    },
+    {
+      "value": "dc6e9521bd9d4c5ab3081edd4091a0d4",
+      "token": "\u003cidhex:alice/uri-default@u\u003e"
+    },
+    {
+      "value": "DC6E9521BD9D4C5AB3081EDD4091A0D4",
+      "token": "\u003cIDHEX:alice/uri-default@u\u003e"
+    },
+    {
+      "value": "2cdfc222ea12447180fac2b2bd1f1c24",
+      "token": "\u003cidhex:alice/uri-domain@u\u003e"
+    },
+    {
+      "value": "2CDFC222EA12447180FAC2B2BD1F1C24",
+      "token": "\u003cIDHEX:alice/uri-domain@u\u003e"
+    },
+    {
+      "value": "3453e96af9d54591b2c2412f8e69a929",
+      "token": "\u003cidhex:alice/uri-host@u\u003e"
+    },
+    {
+      "value": "3453E96AF9D54591B2C2412F8E69A929",
+      "token": "\u003cIDHEX:alice/uri-host@u\u003e"
+    },
+    {
+      "value": "106102686e354c2ea2325002f70e48ba",
+      "token": "\u003cidhex:alice/uri-startswith@u\u003e"
+    },
+    {
+      "value": "106102686E354C2EA2325002F70E48BA",
+      "token": "\u003cIDHEX:alice/uri-startswith@u\u003e"
+    },
+    {
+      "value": "b044e611d65a4f9e936f473dbaa133d7",
+      "token": "\u003cidhex:alice/uri-exact@u\u003e"
+    },
+    {
+      "value": "B044E611D65A4F9E936F473DBAA133D7",
+      "token": "\u003cIDHEX:alice/uri-exact@u\u003e"
+    },
+    {
+      "value": "e8973a7e2c8f4847a2d80e177018ee12",
+      "token": "\u003cidhex:alice/uri-regex@u\u003e"
+    },
+    {
+      "value": "E8973A7E2C8F4847A2D80E177018EE12",
+      "token": "\u003cIDHEX:alice/uri-regex@u\u003e"
+    },
+    {
+      "value": "06641d2f95fc41a6a1abedd58ec417c3",
+      "token": "\u003cidhex:alice/uri-never@u\u003e"
+    },
+    {
+      "value": "06641D2F95FC41A6A1ABEDD58EC417C3",
+      "token": "\u003cIDHEX:alice/uri-never@u\u003e"
+    },
+    {
+      "value": "b054de0e1a98481b8ac0d0d819664f2c",
+      "token": "\u003cidhex:alice/uri-multi@u\u003e"
+    },
+    {
+      "value": "B054DE0E1A98481B8AC0D0D819664F2C",
+      "token": "\u003cIDHEX:alice/uri-multi@u\u003e"
+    },
+    {
+      "value": "c7ada2fb1fb045c7b6c3ea77342b8f38",
+      "token": "\u003cidhex:alice/uri-port@u\u003e"
+    },
+    {
+      "value": "C7ADA2FB1FB045C7B6C3EA77342B8F38",
+      "token": "\u003cIDHEX:alice/uri-port@u\u003e"
+    },
+    {
+      "value": "068965dbe0ef47409f690346b3800186",
+      "token": "\u003cidhex:alice/uri-ip@u\u003e"
+    },
+    {
+      "value": "068965DBE0EF47409F690346B3800186",
+      "token": "\u003cIDHEX:alice/uri-ip@u\u003e"
+    },
+    {
+      "value": "7ac4add2dde544fab696f6cbeac21587",
+      "token": "\u003cidhex:alice/uri-schemeless@u\u003e"
+    },
+    {
+      "value": "7AC4ADD2DDE544FAB696F6CBEAC21587",
+      "token": "\u003cIDHEX:alice/uri-schemeless@u\u003e"
+    },
+    {
+      "value": "1caa67f0e4ac4379b1e1a00f05202da8",
+      "token": "\u003cidhex:alice/uri-barehost@u\u003e"
+    },
+    {
+      "value": "1CAA67F0E4AC4379B1E1A00F05202DA8",
+      "token": "\u003cIDHEX:alice/uri-barehost@u\u003e"
+    },
+    {
+      "value": "24fc12da38ee43819e16e9a39cf8b37e",
+      "token": "\u003cidhex:alice/uri-hostport@u\u003e"
+    },
+    {
+      "value": "24FC12DA38EE43819E16E9A39CF8B37E",
+      "token": "\u003cIDHEX:alice/uri-hostport@u\u003e"
+    },
+    {
+      "value": "5d1ec709a5454b07ae3a85c650a2b9b7",
+      "token": "\u003cidhex:alice/uri-barehost-host@u\u003e"
+    },
+    {
+      "value": "5D1EC709A5454B07AE3A85C650A2B9B7",
+      "token": "\u003cIDHEX:alice/uri-barehost-host@u\u003e"
+    },
+    {
+      "value": "dfe6192b42274992a494768c8799d8c8",
+      "token": "\u003cidhex:alice/totp-bare@totp-user\u003e"
+    },
+    {
+      "value": "DFE6192B42274992A494768C8799D8C8",
+      "token": "\u003cIDHEX:alice/totp-bare@totp-user\u003e"
+    },
+    {
+      "value": "d7abf87696b34cb9b150f242275f100c",
+      "token": "\u003cidhex:alice/totp-spaced@totp-user\u003e"
+    },
+    {
+      "value": "D7ABF87696B34CB9B150F242275F100C",
+      "token": "\u003cIDHEX:alice/totp-spaced@totp-user\u003e"
+    },
+    {
+      "value": "b1506ad1551749db9b4c704449202929",
+      "token": "\u003cidhex:alice/totp-otpauth@totp-user\u003e"
+    },
+    {
+      "value": "B1506AD1551749DB9B4C704449202929",
+      "token": "\u003cIDHEX:alice/totp-otpauth@totp-user\u003e"
+    },
+    {
+      "value": "65e471116dec4b5689f505d04bdd964c",
+      "token": "\u003cidhex:alice/totp-steam@totp-user\u003e"
+    },
+    {
+      "value": "65E471116DEC4B5689F505D04BDD964C",
+      "token": "\u003cIDHEX:alice/totp-steam@totp-user\u003e"
+    },
+    {
+      "value": "040fe3c6528d4d49bc73115d8acd120a",
+      "token": "\u003cidhex:alice/reprompt-entry@careful\u003e"
+    },
+    {
+      "value": "040FE3C6528D4D49BC73115D8ACD120A",
+      "token": "\u003cIDHEX:alice/reprompt-entry@careful\u003e"
+    },
+    {
+      "value": "fc98f66a383a431c8ce8df79e666202b",
+      "token": "\u003cidhex:alice/itemkey-entry@keyed\u003e"
+    },
+    {
+      "value": "FC98F66A383A431C8CE8DF79E666202B",
+      "token": "\u003cIDHEX:alice/itemkey-entry@keyed\u003e"
+    },
+    {
+      "value": "0d44ec20a6f946b890061daa59f04095",
+      "token": "\u003cidhex:alice/history-six@hist6\u003e"
+    },
+    {
+      "value": "0D44EC20A6F946B890061DAA59F04095",
+      "token": "\u003cIDHEX:alice/history-six@hist6\u003e"
+    },
+    {
+      "value": "713d299ca1444eb7b1c8eb3bb1053618",
+      "token": "\u003cidhex:alice/itemkey-card\u003e"
+    },
+    {
+      "value": "713D299CA1444EB7B1C8EB3BB1053618",
+      "token": "\u003cIDHEX:alice/itemkey-card\u003e"
+    },
+    {
+      "value": "e786b8b97b69418dae6f8e0af72e467d",
+      "token": "\u003cidhex:alice/itemkey-identity\u003e"
+    },
+    {
+      "value": "E786B8B97B69418DAE6F8E0AF72E467D",
+      "token": "\u003cIDHEX:alice/itemkey-identity\u003e"
+    },
+    {
+      "value": "d105eb43e0aa4367997f6309a0ab2a1e",
+      "token": "\u003cidhex:alice/itemkey-note\u003e"
+    },
+    {
+      "value": "D105EB43E0AA4367997F6309A0AB2A1E",
+      "token": "\u003cIDHEX:alice/itemkey-note\u003e"
+    },
+    {
+      "value": "07eb4e3a5d2148d48ada3af4146f2c4b",
+      "token": "\u003cidhex:alice/nopassword-entry@nopw\u003e"
+    },
+    {
+      "value": "07EB4E3A5D2148D48ADA3AF4146F2C4B",
+      "token": "\u003cIDHEX:alice/nopassword-entry@nopw\u003e"
+    },
+    {
+      "value": "18ac9b55d83346c892177a9988cd3d65",
+      "token": "\u003cidhex:alice/empty-card\u003e"
+    },
+    {
+      "value": "18AC9B55D83346C892177A9988CD3D65",
+      "token": "\u003cIDHEX:alice/empty-card\u003e"
+    },
+    {
+      "value": "37e13ed5e41447f89841cac0dca46d53",
+      "token": "\u003cidhex:alice/empty-identity\u003e"
+    },
+    {
+      "value": "37E13ED5E41447F89841CAC0DCA46D53",
+      "token": "\u003cIDHEX:alice/empty-identity\u003e"
+    },
+    {
+      "value": "20e9b1dc10764b67b66de8422e604ab9",
+      "token": "\u003cidhex:alice/empty-note\u003e"
+    },
+    {
+      "value": "20E9B1DC10764B67B66DE8422E604AB9",
+      "token": "\u003cIDHEX:alice/empty-note\u003e"
+    },
+    {
+      "value": "4c6581ef51ee492eafa26a0618dc51ec",
+      "token": "\u003cidhex:alice/deleted-entry@gone\u003e"
+    },
+    {
+      "value": "4C6581EF51EE492EAFA26A0618DC51EC",
+      "token": "\u003cIDHEX:alice/deleted-entry@gone\u003e"
+    },
+    {
+      "value": "6f4ed4a03d3b4050aa0043b3f873c8d5",
+      "token": "\u003cidhex:alice/personal/my-card\u003e"
+    },
+    {
+      "value": "6F4ED4A03D3B4050AA0043B3F873C8D5",
+      "token": "\u003cIDHEX:alice/personal/my-card\u003e"
+    },
+    {
+      "value": "8fd3c458d0d24ad28a8e8449149de99a",
+      "token": "\u003cidhex:alice/my-identity\u003e"
+    },
+    {
+      "value": "8FD3C458D0D24AD28A8E8449149DE99A",
+      "token": "\u003cIDHEX:alice/my-identity\u003e"
+    },
+    {
+      "value": "8506a1bd608f4e4081574c69562ec193",
+      "token": "\u003cidhex:alice/my-note\u003e"
+    },
+    {
+      "value": "8506A1BD608F4E4081574C69562EC193",
+      "token": "\u003cIDHEX:alice/my-note\u003e"
+    },
+    {
+      "value": "24b8eec824624d2bb2f116b278a6e1cd",
+      "token": "\u003cidhex:alice/ssh-ed25519\u003e"
+    },
+    {
+      "value": "24B8EEC824624D2BB2F116B278A6E1CD",
+      "token": "\u003cIDHEX:alice/ssh-ed25519\u003e"
+    },
+    {
+      "value": "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtz\nc2gtZWQyNTUxOQAAACDe+ey+y9Fn9bWXw7Pa2Y2re1Nnw3LIQ+eDzRFaNznOZwAA\nAJiq+C5+qvgufgAAAAtzc2gtZWQyNTUxOQAAACDe+ey+y9Fn9bWXw7Pa2Y2re1Nn\nw3LIQ+eDzRFaNznOZwAAAEDeZ+WCTLg0/AzNm5tvl3Q7/vXMcfKlVofX97u63YUg\n7N757L7L0Wf1tZfDs9rZjat7U2fDcshD54PNEVo3Oc5nAAAAEGdidy1zZWVkLWVk\nMjU1MTkBAgMEBQ==\n-----END OPENSSH PRIVATE KEY-----\n",
+      "token": "\u003crandom:ssh-ed25519:private_key\u003e"
+    },
+    {
+      "value": "-----BEGIN OPENSSH PRIVATE KEY-----\\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtz\\nc2gtZWQyNTUxOQAAACDe+ey+y9Fn9bWXw7Pa2Y2re1Nnw3LIQ+eDzRFaNznOZwAA\\nAJiq+C5+qvgufgAAAAtzc2gtZWQyNTUxOQAAACDe+ey+y9Fn9bWXw7Pa2Y2re1Nn\\nw3LIQ+eDzRFaNznOZwAAAEDeZ+WCTLg0/AzNm5tvl3Q7/vXMcfKlVofX97u63YUg\\n7N757L7L0Wf1tZfDs9rZjat7U2fDcshD54PNEVo3Oc5nAAAAEGdidy1zZWVkLWVk\\nMjU1MTkBAgMEBQ==\\n-----END OPENSSH PRIVATE KEY-----\\n",
+      "token": "\u003crandom:ssh-ed25519:private_key\u003e"
+    },
+    {
+      "value": "a4e9e2430a864befae781b36f4477c15",
+      "token": "\u003cidhex:alice/ssh-rsa3072\u003e"
+    },
+    {
+      "value": "A4E9E2430A864BEFAE781B36F4477C15",
+      "token": "\u003cIDHEX:alice/ssh-rsa3072\u003e"
+    },
+    {
+      "value": "-----BEGIN OPENSSH PRIVATE KEY-----\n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\n-----END OPENSSH PRIVATE KEY-----\n",
+      "token": "\u003crandom:ssh-rsa3072:private_key\u003e"
+    },
+    {
+      "value": "-----BEGIN OPENSSH PRIVATE KEY-----\\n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\\n-----END OPENSSH PRIVATE KEY-----\\n",
+      "token": "\u003crandom:ssh-rsa3072:private_key\u003e"
+    },
+    {
+      "value": "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQDAywRJnz9xY1hrALqkfy8Y5FnZVATIbuAKjcKuisOipk8aSCAvMbf2Ekdrfssu3atA2Pdl9cvL12CWbIpSohGNobFXpuiZJtb9B/2QzQOp77INcaQXLquIUuV5AHynZBOyD4+pq/pA2zpNTH3yoigpem3oAP+SgKwk+hAmXIASSVHN1z091ZlZ/WcHhEog+Gu8ZpWRRZVPXccaokDqfr8Kg5r+y0wQyb3fiBlZbV7qNVktHV1+KIEwm9NJBLIwKLkyHEncq69zfzHucdNH/LPjHa/knY3CfMwFngwZm38d9zJjmKoMkwH96kbHvursDMyIDTIvGe23NLSxgjP8eMaceDSvy95H77mGnXmDZG5C/69sTrFkdfpZ5Zf8qBOFHhiOBlRcam0TgKFjxlNqux8yMEEpkeb0j+nqSj5Ci0r9hTT3D9pmDgfy9Z5fOF7/hlbhSp4SazlRsCNMYpONxfS4kITS2Ue51rHRuVLei0Z0qAo3qtqTPOo6Tdmdvn42Sgk=",
+      "token": "\u003crandom:ssh-rsa3072:public_key\u003e"
+    },
+    {
+      "value": "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQDAywRJnz9xY1hrALqkfy8Y5FnZVATIbuAKjcKuisOipk8aSCAvMbf2Ekdrfssu3atA2Pdl9cvL12CWbIpSohGNobFXpuiZJtb9B/2QzQOp77INcaQXLquIUuV5AHynZBOyD4+pq/pA2zpNTH3yoigpem3oAP+SgKwk+hAmXIASSVHN1z091ZlZ/WcHhEog+Gu8ZpWRRZVPXccaokDqfr8Kg5r+y0wQyb3fiBlZbV7qNVktHV1+KIEwm9NJBLIwKLkyHEncq69zfzHucdNH/LPjHa/knY3CfMwFngwZm38d9zJjmKoMkwH96kbHvursDMyIDTIvGe23NLSxgjP8eMaceDSvy95H77mGnXmDZG5C/69sTrFkdfpZ5Zf8qBOFHhiOBlRcam0TgKFjxlNqux8yMEEpkeb0j+nqSj5Ci0r9hTT3D9pmDgfy9Z5fOF7/hlbhSp4SazlRsCNMYpONxfS4kITS2Ue51rHRuVLei0Z0qAo3qtqTPOo6Tdmdvn42Sgk=",
+      "token": "\u003crandom:ssh-rsa3072:public_key\u003e"
+    },
+    {
+      "value": "SHA256:0v+/j7I1lbKGeV1coCDsYCteIRU/99DWFgscFn1PukI",
+      "token": "\u003crandom:ssh-rsa3072:fingerprint\u003e"
+    },
+    {
+      "value": "SHA256:0v+/j7I1lbKGeV1coCDsYCteIRU/99DWFgscFn1PukI",
+      "token": "\u003crandom:ssh-rsa3072:fingerprint\u003e"
+    },
+    {
+      "value": "60990b7b5826400884c2ecc583c130ac",
+      "token": "\u003cidhex:org/org-login@orguser\u003e"
+    },
+    {
+      "value": "60990B7B5826400884C2ECC583C130AC",
+      "token": "\u003cIDHEX:org/org-login@orguser\u003e"
+    },
+    {
+      "value": "62bcb2d0de274eafaa63fbf9793b1049",
+      "token": "\u003cidhex:org/github@orguser\u003e"
+    },
+    {
+      "value": "62BCB2D0DE274EAFAA63FBF9793B1049",
+      "token": "\u003cIDHEX:org/github@orguser\u003e"
+    },
+    {
+      "value": "12fe59aeb5a548f194bbe38ee9a01f95",
+      "token": "\u003cidhex:org/org-reprompt-entry@orgcareful\u003e"
+    },
+    {
+      "value": "12FE59AEB5A548F194BBE38EE9A01F95",
+      "token": "\u003cIDHEX:org/org-reprompt-entry@orgcareful\u003e"
+    },
+    {
+      "value": "c119ed8725234f52bccf5002d9de60c5",
+      "token": "\u003cidhex:bob:user\u003e"
+    },
+    {
+      "value": "C119ED8725234F52BCCF5002D9DE60C5",
+      "token": "\u003cIDHEX:bob:user\u003e"
+    },
+    {
+      "value": "63c2d7cc4c734b00ad4421b4fe29029a",
+      "token": "\u003cidhex:bob/github@bobuser\u003e"
+    },
+    {
+      "value": "63C2D7CC4C734B00AD4421B4FE29029A",
+      "token": "\u003cIDHEX:bob/github@bobuser\u003e"
+    },
+    {
+      "value": "4805351346364f02a4bfa1b7c7ade387",
+      "token": "\u003cidhex:bob/bob-bank@bob\u003e"
+    },
+    {
+      "value": "4805351346364F02A4BFA1B7C7ADE387",
+      "token": "\u003cIDHEX:bob/bob-bank@bob\u003e"
+    },
+    {
+      "value": "69c2819d21e74a7ba1487ed7a40bd8a6",
+      "token": "\u003cidhex:bob/bob-mail@bob@example.com\u003e"
+    },
+    {
+      "value": "69C2819D21E74A7BA1487ED7A40BD8A6",
+      "token": "\u003cIDHEX:bob/bob-mail@bob@example.com\u003e"
+    },
+    {
+      "value": "26eb7de4d78f4673918bcf2062d5b47a",
+      "token": "\u003cidhex:carol:user\u003e"
+    },
+    {
+      "value": "26EB7DE4D78F4673918BCF2062D5B47A",
+      "token": "\u003cIDHEX:carol:user\u003e"
+    },
+    {
+      "value": "a93792cf21f84f0c8b847772d3caac02",
+      "token": "\u003cidhex:carol/carol-login@carol\u003e"
+    },
+    {
+      "value": "A93792CF21F84F0C8B847772D3CAAC02",
+      "token": "\u003cIDHEX:carol/carol-login@carol\u003e"
+    },
+    {
+      "value": "cf6b7eaac16345e4846ac67f20f74b7e",
+      "token": "\u003cidhex:dave:user\u003e"
+    },
+    {
+      "value": "CF6B7EAAC16345E4846AC67F20F74B7E",
+      "token": "\u003cIDHEX:dave:user\u003e"
+    },
+    {
+      "value": "7d4b8dc57a0542fea6cfde2c034b532d",
+      "token": "\u003cidhex:dave/dave-login@dave\u003e"
+    },
+    {
+      "value": "7D4B8DC57A0542FEA6CFDE2C034B532D",
+      "token": "\u003cIDHEX:dave/dave-login@dave\u003e"
+    },
+    {
+      "value": "83ffd930af844d31859c0912faf902ed",
+      "token": "\u003cidhex:dave/dave-second@dave2\u003e"
+    },
+    {
+      "value": "83FFD930AF844D31859C0912FAF902ED",
+      "token": "\u003cIDHEX:dave/dave-second@dave2\u003e"
+    }
+  ]
+}

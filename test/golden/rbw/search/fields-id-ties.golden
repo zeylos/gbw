@@ -1,0 +1,20 @@
+-- name --
+search/fields-id-ties
+-- args --
+search
+git
+--fields
+id
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+<id:alice/git@gituser>
+<id:alice/github@nofolder>
+<id:alice/personal/github@foo>
+<id:alice/work/github@bar>
+<id:alice/work/github@foo>
+<id:org/github@orguser>
+<id:alice/gitlab@gluser>
+-- stderr --

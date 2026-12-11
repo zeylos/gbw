@@ -1,0 +1,51 @@
+-- name --
+get/raw-history-six
+-- args --
+get
+history-six
+--raw
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+{
+  "id": "<id:alice/history-six@hist6>",
+  "folder": null,
+  "name": "history-six",
+  "data": {
+    "username": "hist6",
+    "password": "pw-history6-current",
+    "totp": null,
+    "uris": []
+  },
+  "fields": [],
+  "notes": null,
+  "history": [
+    {
+      "last_used_date": "2024-06-06T06:06:06.000000Z",
+      "password": "pw-h6-6"
+    },
+    {
+      "last_used_date": "2024-05-05T05:05:05.000000Z",
+      "password": "pw-h6-5"
+    },
+    {
+      "last_used_date": "2024-04-04T04:04:04.000000Z",
+      "password": "pw-h6-4"
+    },
+    {
+      "last_used_date": "2024-03-03T03:03:03.000000Z",
+      "password": "pw-h6-3"
+    },
+    {
+      "last_used_date": "2024-02-02T02:02:02.000000Z",
+      "password": "pw-h6-2"
+    },
+    {
+      "last_used_date": "2024-01-01T01:01:01.000000Z",
+      "password": "pw-h6-1"
+    }
+  ]
+}
+-- stderr --

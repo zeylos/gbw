@@ -1,0 +1,14 @@
+-- name --
+get/full-git
+-- args --
+get
+git
+--full
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+pw-git
+Username: gituser
+-- stderr --

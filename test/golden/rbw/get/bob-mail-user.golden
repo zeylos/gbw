@@ -1,0 +1,13 @@
+-- name --
+get/bob-mail-user
+-- args --
+get
+bob-mail
+bob@example.com
+-- account --
+bob
+-- exit --
+0
+-- stdout --
+pw-bob-mail
+-- stderr --

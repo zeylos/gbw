@@ -1,0 +1,14 @@
+-- name --
+get/fallback-my-identity-clipboard
+-- args --
+get
+my-identity
+--field
+custom-text
+-c
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --

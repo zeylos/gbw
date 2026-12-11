@@ -1,0 +1,13 @@
+-- name --
+get/user-on-unique-name-wrong
+-- args --
+get
+gitlab
+wrong
+-- account --
+alice
+-- exit --
+1
+-- stdout --
+-- stderr --
+rbw get: couldn't find entry for 'wrong@gitlab': no entry found

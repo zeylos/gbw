@@ -1,0 +1,15 @@
+-- name --
+mutate/add-unicode
+-- args --
+add
+Ünï-added
+üser-new
+-- stdin --
+pä55wörd-日本
+nötes ünï
+-- account --
+alice
+-- exit --
+0
+-- stdout --
+-- stderr --
