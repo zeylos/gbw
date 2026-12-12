@@ -65,13 +65,6 @@ archives:
           group: root
           mode: 0755
           mtime: "{{ .CommitDate }}"
-      - src: contrib/*
-        dst: contrib/
-        info:
-          owner: root
-          group: root
-          mode: 0644
-          mtime: "{{ .CommitDate }}"
       - src: completions/*
         dst: completions/
         info:
@@ -90,3 +83,204 @@ changelog:
 
 release:
   prerelease: auto
+
+nfpms:
+  - id: gbw
+    package_name: gbw
+    ids: [gbw]
+    formats: [deb, rpm]
+    # GitHub changes "~" to "." in an asset name, and checksums.txt then does not match.
+    file_name_template: '{{ replace .ConventionalFileName "~" "-" }}'
+    vendor: gbw contributors
+    maintainer: Bastien Ogier <b.ogier@protonmail.com>
+    homepage: https://github.com/zeylos/gbw
+    description: |-
+      Command-line client for Bitwarden and Vaultwarden
+      gbw is a command-line client for Bitwarden and Vaultwarden.
+      It is a Go implementation of the feature set of rbw.
+    license: MIT
+    section: utils
+    priority: optional
+    bindir: /usr/bin
+    mtime: "{{ .CommitDate }}"
+    recommends:
+      - pinentry
+    suggests:
+      - wl-clipboard
+      - xclip
+      - xsel
+      - fzf
+      - rofi
+      - libsecret
+    overrides:
+      deb:
+        recommends:
+          - pinentry-curses | pinentry
+        suggests:
+          - wl-clipboard
+          - xclip
+          - xsel
+          - fzf
+          - rofi
+          - libsecret-tools
+    rpm:
+      buildhost: localhost
+    contents:
+      - src: bin/gbw-fzf
+        dst: /usr/bin/gbw-fzf
+        file_info:
+          owner: root
+          group: root
+          mode: 0755
+          mtime: "{{ .CommitDate }}"
+      - src: bin/gbw-rofi
+        dst: /usr/bin/gbw-rofi
+        file_info:
+          owner: root
+          group: root
+          mode: 0755
+          mtime: "{{ .CommitDate }}"
+      - src: bin/gbw-pinentry-keyring
+        dst: /usr/bin/gbw-pinentry-keyring
+        file_info:
+          owner: root
+          group: root
+          mode: 0755
+          mtime: "{{ .CommitDate }}"
+      - src: bin/git-credential-gbw
+        dst: /usr/bin/git-credential-gbw
+        file_info:
+          owner: root
+          group: root
+          mode: 0755
+          mtime: "{{ .CommitDate }}"
+      - src: completions/gbw.bash
+        dst: /usr/share/bash-completion/completions/gbw
+        file_info:
+          owner: root
+          group: root
+          mode: 0644
+          mtime: "{{ .CommitDate }}"
+      - src: completions/gbw.fish
+        dst: /usr/share/fish/vendor_completions.d/gbw.fish
+        file_info:
+          owner: root
+          group: root
+          mode: 0644
+          mtime: "{{ .CommitDate }}"
+      - src: completions/gbw.zsh
+        dst: /usr/share/zsh/vendor-completions/_gbw
+        packager: deb
+        file_info:
+          owner: root
+          group: root
+          mode: 0644
+          mtime: "{{ .CommitDate }}"
+      - src: completions/gbw.zsh
+        dst: /usr/share/zsh/site-functions/_gbw
+        packager: rpm
+        file_info:
+          owner: root
+          group: root
+          mode: 0644
+          mtime: "{{ .CommitDate }}"
+      - dst: /usr/share/doc/gbw
+        type: dir
+        file_info:
+          owner: root
+          group: root
+          mode: 0755
+          mtime: "{{ .CommitDate }}"
+      - src: LICENSE
+        dst: /usr/share/doc/gbw/LICENSE
+        packager: deb
+        file_info:
+          owner: root
+          group: root
+          mode: 0644
+          mtime: "{{ .CommitDate }}"
+      - src: LICENSE
+        dst: /usr/share/doc/gbw/copyright
+        packager: deb
+        file_info:
+          owner: root
+          group: root
+          mode: 0644
+          mtime: "{{ .CommitDate }}"
+      - src: LICENSE
+        dst: /usr/share/doc/gbw/LICENSE
+        type: license
+        packager: rpm
+        file_info:
+          owner: root
+          group: root
+          mode: 0644
+          mtime: "{{ .CommitDate }}"
+      - src: README.md
+        dst: /usr/share/doc/gbw/README.md
+        packager: deb
+        file_info:
+          owner: root
+          group: root
+          mode: 0644
+          mtime: "{{ .CommitDate }}"
+      - src: README.md
+        dst: /usr/share/doc/gbw/README.md
+        type: doc
+        packager: rpm
+        file_info:
+          owner: root
+          group: root
+          mode: 0644
+          mtime: "{{ .CommitDate }}"
+      - src: DEVIATIONS.md
+        dst: /usr/share/doc/gbw/DEVIATIONS.md
+        packager: deb
+        file_info:
+          owner: root
+          group: root
+          mode: 0644
+          mtime: "{{ .CommitDate }}"
+      - src: DEVIATIONS.md
+        dst: /usr/share/doc/gbw/DEVIATIONS.md
+        type: doc
+        packager: rpm
+        file_info:
+          owner: root
+          group: root
+          mode: 0644
+          mtime: "{{ .CommitDate }}"
+      - src: CHANGELOG.md
+        dst: /usr/share/doc/gbw/CHANGELOG.md
+        packager: deb
+        file_info:
+          owner: root
+          group: root
+          mode: 0644
+          mtime: "{{ .CommitDate }}"
+      - src: CHANGELOG.md
+        dst: /usr/share/doc/gbw/CHANGELOG.md
+        type: doc
+        packager: rpm
+        file_info:
+          owner: root
+          group: root
+          mode: 0644
+          mtime: "{{ .CommitDate }}"
+      - src: docs/SECURITY.md
+        dst: /usr/share/doc/gbw/SECURITY.md
+        packager: deb
+        file_info:
+          owner: root
+          group: root
+          mode: 0644
+          mtime: "{{ .CommitDate }}"
+      - src: docs/SECURITY.md
+        dst: /usr/share/doc/gbw/SECURITY.md
+        type: doc
+        packager: rpm
+        file_info:
+          owner: root
+          group: root
+          mode: 0644
+          mtime: "{{ .CommitDate }}"

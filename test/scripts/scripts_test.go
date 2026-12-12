@@ -108,17 +108,6 @@ while IFS= read -r line; do
 	esac
 done
 `,
-	"pass": `
-rec pass "$@"
-case $1 in
-git) cat "$FAKE/pass.list" ;;
-show)
-	shift
-	[ "$1" != -- ] || shift
-	lookup pass.map "$1" || exit 1
-	;;
-esac
-`,
 }
 
 type call struct {
@@ -188,7 +177,7 @@ func (e *env) write(name, content string) {
 	}
 }
 
-// mapEntry adds a canned reply for the fake gbw get (or for pass show).
+// mapEntry adds a canned reply for the fake gbw get.
 func (e *env) mapEntry(mapFile, key, reply string) {
 	e.t.Helper()
 	e.n++
@@ -300,7 +289,7 @@ func (e *env) noMarker() {
 
 func TestSyntax(t *testing.T) {
 	e := newEnv(t)
-	for _, s := range []string{"git-credential-gbw", "gbw-fzf", "gbw-rofi", "gbw-pinentry-keyring", "pass-import"} {
+	for _, s := range []string{"git-credential-gbw", "gbw-fzf", "gbw-rofi", "gbw-pinentry-keyring"} {
 		path := repoFile(t, "bin", s)
 		interp := shebangInterpreter(t, path)
 		if _, err := os.Stat(interp); err != nil {
@@ -318,7 +307,7 @@ func TestSyntax(t *testing.T) {
 			t.Errorf("%s: mode %v is not executable for all or is world-writable", s, st.Mode().Perm())
 		}
 		data, _ := os.ReadFile(path)
-		if !strings.Contains(string(data), "Based on rbw's "+strings.Replace(s, "gbw", "rbw", 1)+" (MIT, Copyright (c) 2021 by Jesse Luehrs)") && s != "pass-import" {
+		if !strings.Contains(string(data), "Based on rbw's "+strings.Replace(s, "gbw", "rbw", 1)+" (MIT, Copyright (c) 2021 by Jesse Luehrs)") {
 			t.Errorf("%s: header missing", s)
 		}
 	}
@@ -330,7 +319,7 @@ func TestShellcheck(t *testing.T) {
 	if err != nil {
 		t.Skip("shellcheck not installed")
 	}
-	for _, s := range []string{"git-credential-gbw", "gbw-fzf", "gbw-rofi", "gbw-pinentry-keyring", "pass-import"} {
+	for _, s := range []string{"git-credential-gbw", "gbw-fzf", "gbw-rofi", "gbw-pinentry-keyring"} {
 		if out, err := exec.Command(sc, repoFile(t, "bin", s)).CombinedOutput(); err != nil {
 			t.Errorf("shellcheck %s:\n%s", s, out)
 		}
@@ -798,62 +787,6 @@ func TestPinentryKeyring(t *testing.T) {
 			t.Errorf("code %d out %q", code, out)
 		}
 	})
-}
-
-func TestPassImport(t *testing.T) {
-	e := newEnv(t)
-	files := []string{
-		"web/github.com/alice.gpg",
-		"mail/bob.gpg",
-		"a/b/c/d.gpg",
-		"-dash/$(touch MARKER)/us er.gpg",
-		".gpg-id",
-		`"quoted\ttab.gpg"`,
-	}
-	e.write("pass.list", strings.Join(files, "\n")+"\n")
-	e.mapEntry("pass.map", "web/github.com/alice", "pw1\nnote line\n")
-	e.mapEntry("pass.map", "mail/bob", "pw2\n")
-	e.mapEntry("pass.map", "a/b/c/d", "pw3\n")
-	e.mapEntry("pass.map", "-dash/$(touch MARKER)/us er", "pw4\n")
-
-	out, stderr, code := e.run("pass-import", "", []string{"VISUAL=vi"})
-	if code != 0 {
-		t.Fatalf("code %d stderr %q", code, stderr)
-	}
-	e.noMarker()
-	if !strings.Contains(stderr, "skip a path that git quotes") {
-		t.Errorf("stderr %q", stderr)
-	}
-	if !strings.HasPrefix(out, "web/github.com/alice\n") {
-		t.Errorf("stdout %q", out)
-	}
-	pc := e.callsOf("pass")
-	e.wantArgs(pc[0], "git", "-c", "core.quotePath=false", "ls-files")
-	e.wantArgs(pc[1], "show", "--", "web/github.com/alice")
-
-	type want struct {
-		args  []string
-		stdin string
-	}
-	wants := []want{
-		{[]string{"add", "--uri=github.com", "--folder=web", "--", "github.com", "alice"}, "pw1\nnote line\n"},
-		{[]string{"add", "--", "mail", "bob"}, "pw2\n"},
-		{[]string{"add", "--folder=a/b", "--", "c", "d"}, "pw3\n"},
-		{[]string{"add", "--folder=-dash", "--", "$(touch MARKER)", "us er"}, "pw4\n"},
-	}
-	var adds []call
-	for _, c := range e.callsOf("gbw") {
-		adds = append(adds, c)
-	}
-	if len(adds) != len(wants) {
-		t.Fatalf("%d gbw calls, want %d: %q", len(adds), len(wants), adds)
-	}
-	for i, w := range wants {
-		e.wantArgs(adds[i], w.args...)
-		if adds[i].stdin != w.stdin {
-			t.Errorf("add %d stdin %q, want %q", i, adds[i].stdin, w.stdin)
-		}
-	}
 }
 
 // forgedList is the output of `gbw list` when the name of the entry id1 holds a line break and a forged row with

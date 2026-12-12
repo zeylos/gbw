@@ -16,6 +16,27 @@ gbw is a command-line client for Bitwarden and Vaultwarden. It is a Go implement
 
 ## Install
 
+### Linux packages
+
+The releases page has a `.deb` package and an `.rpm` package for amd64 and arm64 on Linux. Verify the package with `checksums.txt`, as for the archives below. In the file name, `<arch>` is `amd64` or `arm64` for a `.deb`, and `x86_64` or `aarch64` for an `.rpm`. Then install the package:
+
+```
+sudo apt install ./gbw_<version>_<arch>.deb
+sudo dnf install ./gbw-<version>-1.<arch>.rpm
+```
+
+A Debian system can also use `sudo dpkg -i ./gbw_<version>_<arch>.deb`. The package has no hard dependency. It installs:
+
+- `gbw` and the helper scripts `gbw-fzf`, `gbw-rofi`, `gbw-pinentry-keyring`, and `git-credential-gbw` in `/usr/bin/`,
+- the completions for bash, zsh, and fish,
+- `LICENSE`, `README.md`, `DEVIATIONS.md`, `CHANGELOG.md`, and `SECURITY.md` in `/usr/share/doc/gbw/`. The `.deb` package also installs `LICENSE` as `/usr/share/doc/gbw/copyright`.
+
+The package recommends a pinentry program. It suggests `wl-clipboard`, `xclip`, `xsel`, `fzf`, `rofi`, and the package with `secret-tool`. The package has no signature. The GitHub CLI verifies the build provenance attestation of a package:
+
+```
+gh attestation verify ./gbw_<version>_<arch>.deb --repo zeylos/gbw
+```
+
 ### Release archives
 
 Download the archive for your system from the [releases page](https://github.com/zeylos/gbw/releases). The systems are Linux and macOS, on amd64 and arm64. In the archive name, `<os>` is `linux` or `darwin`. Verify the archive with the checksum file:
@@ -26,7 +47,7 @@ sha256sum -c --ignore-missing checksums.txt
 
 On macOS, use `shasum -a 256 -c --ignore-missing checksums.txt`.
 
-Each archive has a build provenance attestation. The GitHub CLI verifies it:
+Each archive and each package has a build provenance attestation. The GitHub CLI verifies it:
 
 ```
 gh attestation verify gbw_<version>_<os>_<arch>.tar.gz --repo zeylos/gbw
@@ -35,7 +56,7 @@ gh attestation verify gbw_<version>_<os>_<arch>.tar.gz --repo zeylos/gbw
 Each `gbw_<version>_<os>_<arch>.tar.gz` archive extracts into one directory with the same name. The directory holds:
 
 - the `gbw` binary,
-- `bin/` (the optional helper scripts) and `contrib/` (the udev rule for security keys),
+- `bin/` (the optional helper scripts),
 - `completions/` for bash, zsh, and fish,
 - `LICENSE`, `README.md`, `DEVIATIONS.md`, `CHANGELOG.md`, and `docs/SECURITY.md`.
 
@@ -155,7 +176,7 @@ gbw supports these methods: authenticator app, YubiKey OTP, email, and WebAuthn 
 - When a method fails (for example, three wrong codes), gbw tries the next method.
 - `gbw config set two_factor_order authenticator,webauthn` sets an own order. The names are `authenticator`, `yubikey`, `email`, and `webauthn`.
 - WebAuthn: the key must be a USB key. You must touch it. gbw asks for the key PIN only when the key itself demands it (the key option `alwaysUv`). Without that demand, gbw never asks for the PIN. A server that sets `userVerification: required` is refused.
-- WebAuthn works on Linux only in this version. The user must have write access to the `/dev/hidraw*` node of the key. The example rules file is `contrib/70-gbw-fido.rules`. The better way is the udev rules of the distribution (packages `libfido2`, `libu2f-udev`, or `systemd`).
+- WebAuthn works on Linux only in this version. The user must have write access to the `/dev/hidraw*` node of the key. The udev rules of the distribution give this access: systemd with `60-fido-id.rules` and `70-uaccess.rules`, or on some distributions the package `libfido2` or `libu2f-udev`. The systemd rules give access only to the user of the active local session. Over SSH, or without systemd-logind, add the user to the group of the udev rule, for example `plugdev`.
 - The relying party must match the web vault host. If it does not, set `webauthn_origin`. gbw refuses a challenge for another site.
 - Not supported: new-device email codes, remember-me tokens, and Duo. For passkey login see the section "Passkey login and unlock".
 
@@ -193,7 +214,7 @@ gbw never creates a passkey itself.
 What you need:
 
 - A FIDO2 security key on USB, with a PIN set, and with PRF support (`hmac-secret`). The passkey must be a resident key: the web vault makes it so.
-- Linux. The key function is not available on macOS. The user must have access to the `/dev/hidraw*` node of the key (see `contrib/70-gbw-fido.rules`).
+- Linux. The key function is not available on macOS. The user must have access to the `/dev/hidraw*` node of the key (the udev rules of the distribution give it: systemd with `60-fido-id.rules` and `70-uaccess.rules`, or on some distributions the package `libfido2` or `libu2f-udev`).
 - A server with passkey login: Bitwarden cloud, or Vaultwarden after 1.37.5 (today the image `vaultwarden/server:testing`). Vaultwarden 1.37.5 gives the error "the server does not support passkey login". The rpId is the host of `DOMAIN`: it must not be an IP address.
 
 ```
@@ -323,7 +344,6 @@ The directory `bin/` has gbw versions of the rbw helper scripts. They need `gbw`
 | `bin/gbw-fzf` | Pick an entry with `fzf` and print its password. | `fzf` |
 | `bin/gbw-rofi` | Pick an entry with `rofi` and copy its password. | `rofi`, `xclip` |
 | `bin/gbw-pinentry-keyring` | A pinentry program that stores the master password in the Secret Service keyring. | `secret-tool` |
-| `bin/pass-import` | Imports a `pass` store into the vault with `gbw add`. | `pass` |
 
 `bin/gbw-pinentry-keyring` stores the master password in the keyring. It trades security for convenience. It is optional. Read the note in the header of the script before you use it.
 

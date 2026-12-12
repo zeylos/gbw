@@ -1,6 +1,6 @@
 # Releasing gbw
 
-The release workflow builds the four archives and `checksums.txt`, publishes the release on GitHub, and adds a build provenance attestation for each archive. A tag push publishes the release with no manual step.
+The release workflow builds the four archives, the four packages (`.deb` and `.rpm`), and `checksums.txt`. It publishes the release on GitHub. It adds a build provenance attestation for each archive and package. A tag push publishes the release with no manual step.
 
 The tag must be on `main`. The `verify` job of the workflow fails when the tag commit is not in the history of `main`. The `verify` job also runs `make check`, `make vuln`, and the CHANGELOG check. The `release` job runs only when `verify` passes.
 
@@ -14,7 +14,7 @@ The tag must be on `main`. The `verify` job of the workflow fails when the tag c
 6. Create the tag on this commit: `git tag -a vX.Y.Z -m "gbw X.Y.Z"`.
 7. Push the tag: `git push origin vX.Y.Z`.
 8. Wait for the `release` workflow. It fails when `CHANGELOG.md` has no section for the tag.
-9. Open the release. Check the notes, the four archives, and `checksums.txt`.
+9. Open the release. Check the notes, the four archives, the four packages, and `checksums.txt`.
 
 ## Pre-release
 
@@ -24,7 +24,7 @@ The final release `vX.Y.Z` needs its own complete section `## [X.Y.Z]`. The work
 
 ## Local test
 
-`make snapshot` generates the completions and builds all archives into `dist/` with no tag and no upload. The `.goreleaser.yaml` file has no `before` hook: `scripts/completions.sh` makes the `completions/` directory, and the release workflow, the CI job `release-build`, and `make snapshot` call it before GoReleaser. Remove `dist/` and `completions/` after the test.
+`make snapshot` generates the completions and builds all archives and all packages into `dist/` with no tag and no upload. The `.goreleaser.yaml` file has no `before` hook: `scripts/completions.sh` makes the `completions/` directory, and the release workflow, the CI job `release-build`, and `make snapshot` call it before GoReleaser. Remove `dist/` and `completions/` after the test.
 
 ## Failed release
 

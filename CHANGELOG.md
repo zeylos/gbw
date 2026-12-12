@@ -6,6 +6,17 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-12
+
+### Added
+
+- The release has a `.deb` package and an `.rpm` package for Linux on amd64 and arm64.
+
+### Removed
+
+- The release no longer contains the helper script `bin/pass-import`.
+- The release no longer contains the example udev rule `contrib/70-gbw-fido.rules`. The udev rules of systemd (`60-fido-id.rules`, `70-uaccess.rules`) already give access to a FIDO key.
+
 ## [0.1.0] - 2026-12-11
 
 First release. gbw is a command-line client for Bitwarden and Vaultwarden. It is a Go implementation of the feature set of rbw 1.15.0.
