@@ -20,4 +20,10 @@ if [ -n "$cgo" ]; then
 	status=1
 fi
 
+deps=$(go list -deps ./cmd/gbw)
+if grep -qE 'spf13/cobra/doc|go-md2man|blackfriday' <<<"$deps"; then
+	echo "check-deps: ./cmd/gbw links the man page generator" >&2
+	status=1
+fi
+
 exit "$status"

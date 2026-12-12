@@ -42,6 +42,13 @@ func (a *Agent) SetRemoveForTest(f func(string) error) {
 // SyncRunsForTest counts the background syncs that ended, with or without an error.
 func (a *Agent) SyncRunsForTest() int64 { return a.syncRuns.Load() }
 
+// SessionTickArmedForTest is true while the timer of the automatic logout waits on the clock.
+func (a *Agent) SessionTickArmedForTest() bool {
+	a.sess.mu.Lock()
+	defer a.sess.mu.Unlock()
+	return a.sess.tick != nil
+}
+
 // SyncLockHeldForTest is true while a sync or a logout holds the sync mutex, for example while it waits for the db lock.
 func (a *Agent) SyncLockHeldForTest() bool {
 	if a.syncMu.TryLock() {

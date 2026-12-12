@@ -1,13 +1,13 @@
 # gbw security notes
 
-This file describes what gbw protects, what it does not protect, and which rules the code follows. [DEVIATIONS.md](../DEVIATIONS.md) lists the differences from rbw.
+This file describes what gbw protects, what it does not protect, and which rules the code follows. [DEVIATIONS.md](DEVIATIONS.md) lists the differences from rbw.
 
 ## Threat model
 
 | Attacker | What gbw does | What gbw cannot do |
 |---|---|---|
 | Other local user | The directories have mode 0700 and an owner check. The sockets, the files, and the pid file have mode 0600. The agent checks the user id of each peer. | Nothing, when the file system and the kernel are correct. |
-| Other process of the same user | The agent and the CLI have no core dumps and no ptrace. Long-lived keys are in `mlock` memory. The agent never returns item keys or organization keys. The reprompt asks for the master password for each connection, shows the entry and the requesting process, and pauses reprompt dialogues after three cancelled, empty, or wrong answers. | A process of the same user can use the agent socket, read the cache, and read the memory of the shell. Go makes short-lived heap copies of secrets. |
+| Other process of the same user | The agent and the CLI have no core dumps and no ptrace. Long-lived keys are in `mmap` memory with `mlock`. The agent never returns item keys or organization keys. The reprompt asks for the master password for each connection, shows the entry and the requesting process, and pauses reprompt dialogues after three cancelled, empty, or wrong answers. | A process of the same user can use the agent socket, read the cache, and read the memory of the shell. Go makes short-lived heap copies of secrets. |
 | Hostile or compromised server | gbw checks every key that the server sends, skips malformed entries, never follows a redirect, limits the size and the time of each call, and cleans every server text. A server cannot change the reprompt flags without a sync. | The server knows the public key of the user. It can add an organization with a key of its own choice. gbw warns once. The server can send a notification that locks the agent or starts a sync (at most one sync each 2 seconds). |
 | Network attacker | TLS 1.3 with a post-quantum key exchange. A broken handshake never falls back silently. | An attacker on the path can make a connection fail. |
 | Lost laptop (disk at rest) | See the next section. The key `logout_timeout` deletes the cache after a time without use. With `unlock_method` `passkey`, the cache holds no KDF parameters and no protected key. | A weak master password, in the default mode: the cache holds the KDF parameters and the protected key. |
@@ -62,6 +62,8 @@ What it does not protect:
 
 The tokens in the cache let a thief use the API of the account until the user logs out or revokes the device. They do not open the vault: the keys stay encrypted. Run `gbw purge` to delete the cache.
 
+gbw writes the config, the device id, and the cache atomically. It does not follow symbolic links for these files.
+
 The MAC of the cache covers the whole file except the two tokens. The tokens change while the agent is locked, and they are not a trust input.
 
 ## Agent trust rules
@@ -72,7 +74,12 @@ The MAC of the cache covers the whole file except the two tokens. The tokens cha
 - Unverified cache. If the cache MAC is absent or wrong and no sync succeeded, no read works: every decrypt and every SSH key request fails with an error that says that the cache is not verified. A later successful sync ends the state.
 - Writes. In offline mode and with an unverified cache, the agent refuses every `encrypt` request with an `entry_id` and every `encrypt` request with an `org_id`. An unverified cache can hold an item key or an entry that an attacker chose, and the agent must not encrypt new data under it. `encrypt` with no `entry_id` and no `org_id` uses the user key, and it stays allowed. The `status` action reports the states in the fields `untrusted` (both states), `offline`, and `unverified`. The write commands (`add`, `edit`, `generate <name>`, `remove`) ask the agent to sync first. They refuse to write while no sync succeeds.
 - Index. The agent resolves each `decrypt` request through its own index of the cipherstrings. It refuses unknown texts and item keys. It takes the key and the organization from the index, never from the request.
-- Lock. A lock destroys the keys, drops the index and the approvals, cancels pending prompts, and clears the clipboard.
+- Keys. The agent holds the master key and the vault keys in protected memory. The CLI never sees them.
+- Input. The MAC of every encrypted value is mandatory. Malformed input from the server, a socket, pinentry, or the db never causes a panic.
+- Socket. The agent limits the size of requests and uses read timeouts.
+- Environment. The agent starts with an allowlist of environment variables.
+- Clipboard. The agent clears the clipboard after `clipboard_timeout`, on lock, and on `stop-agent`, when the text did not change.
+- Lock. The agent locks after `lock_timeout`. A lock destroys the keys, drops the index and the approvals, cancels pending prompts, and clears the clipboard.
 
 ## TLS policy
 
@@ -87,7 +94,7 @@ The MAC of the cache covers the whole file except the two tokens. The tokens cha
 
 ## Master password reprompt
 
-The agent is the only source of the reprompt flags. For a flagged entry, the agent asks for the master password for every field except name, folder, user name, URIs, card brand, the first and last name of an identity, and the public key and fingerprint of an SSH key. One approval covers one connection, one entry, and one lock period. A refusal is remembered for the connection.
+The agent is the only source of the reprompt flags. For a flagged entry, the agent asks for the master password for every field except name, folder, user name, URIs, card brand, the first and last name of an identity, and the public key and fingerprint of an SSH key. One approval covers one connection, one entry, and one lock period. A refusal is remembered for the connection. A CLI command uses one connection, so a command that reads several flagged entries gives one prompt for each entry. With `--all-profiles`, each profile asks on its own.
 
 `list` never asks for the password. `search` does not match the notes and the field values of a flagged entry.
 

@@ -420,6 +420,8 @@ func TestLogoutDuringLoginLeavesNoDB(t *testing.T) {
 	res := make(chan ipc.Response, 1)
 	go func() { res <- e.do(ipc.Action{Type: ipc.ActionLogin}) }()
 	waitFor(t, func() bool { _, err := e.state(); return err == nil })
+	// The agent saves the state before it arms the timer. A clock that advances in between fires nothing.
+	waitFor(t, e.a.SessionTickArmedForTest)
 	adv := make(chan struct{})
 	go func() { e.clk.Advance(600 * time.Second); close(adv) }()
 	waitFor(t, e.a.SyncLockHeldForTest)

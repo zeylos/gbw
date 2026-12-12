@@ -32,6 +32,9 @@ type Global struct {
 	AllProfiles    bool   `json:"all_profiles,omitempty"`
 }
 
+// GlobalKeys returns the keys of gbw.json.
+func GlobalKeys() []string { return []string{"default_profile", "all_profiles"} }
+
 // LoadGlobal reads gbw.json. A missing file gives the zero value.
 func LoadGlobal() (Global, error) {
 	path, err := dirs.GlobalConfigFile()
@@ -46,7 +49,7 @@ func LoadGlobal() (Global, error) {
 		return Global{}, err
 	}
 	var g Global
-	if err := config.CheckKeys(data, []string{"default_profile", "all_profiles"}); err != nil {
+	if err := config.CheckKeys(data, GlobalKeys()); err != nil {
 		return Global{}, fmt.Errorf("%s: %w", path, err)
 	}
 	if err := json.Unmarshal(data, &g); err != nil {

@@ -1,8 +1,29 @@
-# Testing gbw
+# Contributing to gbw
+
+## Development
+
+| Command | Use |
+|---|---|
+| `make check` | `vet`, the dependency check, and the unit tests |
+| `make test`, `make test-race` | Tests. Use `make test`: it sets `CGO_ENABLED=0`. Plain `go test ./...` also works. |
+| `make fuzz` | Fuzz tests of the parsers (`FUZZTIME=30s` by default) |
+| `make deps` | Checks `go list -m all` against `scripts/deps-allowlist.txt`, and checks that no package uses cgo |
+| `make vuln` | `govulncheck` |
+| `make snapshot` | Makes the completions and the man pages, and builds the release archives into `dist/` with GoReleaser, with no tag and no upload |
+| `make release-check` | Checks `.goreleaser.yaml` |
+| `make oracle` | Builds rbw 1.15.0 in Docker |
+| `make vaultwarden-up`, `make vaultwarden-down` | Local Vaultwarden server 1.37.5 on port 8000 |
+| `make vaultwarden-passkey-up`, `make vaultwarden-passkey-down` | Local Vaultwarden `testing` image with passkey login on port 8001 |
+| `make golden` | Records the rbw output into `test/golden/rbw/` |
+| `make diff` | Compares rbw and gbw against Vaultwarden |
+
+The tests for the parity use three sources. The real rbw binary ran every scenario against Vaultwarden and wrote the golden files. The offline tests run gbw against a Go mock server and compare it with the golden files. The differential test runs rbw and gbw side by side, and it allows only the differences that `test/diff/deviations*.go` lists.
+
+## Testing
 
 All commands run from the repository root. The Makefile sets `CGO_ENABLED=0`. Only `make test-race` turns cgo on, for the test run, because the race detector needs it. The shipped binary has no cgo.
 
-## Test layers
+### Test layers
 
 | Layer | What it checks | How to run |
 |---|---|---|
@@ -22,7 +43,7 @@ The darwin build check is `make build-darwin`. The tests run on Linux only. `mak
 
 Set `GBW_GOLDEN=config,auth/login` to run only some golden groups of `TestGolden`. Use `GBW_GOLDEN=all` for every group.
 
-## Test environment
+### Test environment
 
 The differential and live tests need Docker with host networking.
 
@@ -31,7 +52,7 @@ The differential and live tests need Docker with host networking.
 3. Run `test/docker/vaultwarden.sh up`, then `test/docker/vaultwarden.sh wait`. Use `reset` for an empty server.
 4. The script `vaultwarden.sh` calls `docker-compose`. Containers use `network_mode: host`.
 
-## Passkey test server
+### Passkey test server
 
 Vaultwarden 1.37.5 has no passkey login. The second container runs the image `vaultwarden/server:testing`. The compose file `test/docker/compose.yaml` pins it by digest (the tag `testing` on 2026-12-10). Settings: `ROCKET_ADDRESS=127.0.0.1`, `ROCKET_PORT=8001`, `DOMAIN=http://localhost:8001` (the rpId is the host of `DOMAIN`; an IP address turns the feature off), volatile storage, and the same rate limits as the first container.
 
@@ -48,7 +69,7 @@ Notes on the test hosts:
 - A new loopback connection can hang on some hosts. The test HTTP clients retry a request that gets no response header, up to three times.
 - The WebAuthn tests do not need `/dev/hidraw*` or `/dev/uhid`. They use a software authenticator (`internal/testutil/softauthn`) behind a fake HID transport.
 
-## Golden files
+### Golden files
 
 `make golden` records the rbw output again. It resets and seeds Vaultwarden, writes `test/fixture/`, and rewrites `test/golden/rbw/`. It takes about 4 to 5 minutes. Run it only when the rbw version or a scenario changes.
 
@@ -56,10 +77,51 @@ Notes on the test hosts:
 
 To compare gbw in the differential test, set `GBW_BIN=<path to gbw>`. Without it, `TestDiff` skips and only `TestOracle` (rbw against the goldens) runs.
 
-## Deviations
+### Deviations
 
-[DEVIATIONS.md](../DEVIATIONS.md) lists each difference between gbw and rbw. The code `test/diff/deviations*.go` lists the differences that the differential test accepts. Each entry names a row of DEVIATIONS.md (a test checks that each entry names `DEVIATIONS.md`). Add a deviation entry only together with a row in DEVIATIONS.md.
+[docs/DEVIATIONS.md](docs/DEVIATIONS.md) lists each difference between gbw and rbw. The code `test/diff/deviations*.go` lists the differences that the differential test accepts. Each entry names a row of DEVIATIONS.md (a test checks that each entry names `DEVIATIONS.md`). Add a deviation entry only together with a row in DEVIATIONS.md.
 
-## Dependency allowlist
+### Dependency allowlist
 
 `scripts/deps-allowlist.txt` lists the allowed modules. `make deps` fails for a module that is not in the list and for a package with cgo files.
+
+## Releasing
+
+The release workflow builds the four archives, the four packages (`.deb` and `.rpm`), and `checksums.txt`. It publishes the release on GitHub. It adds a build provenance attestation for each archive and package. A tag push publishes the release with no manual step.
+
+The tag must be on `main`. The `verify` job of the workflow fails when the tag commit is not in the history of `main`. The `verify` job also runs `make check`, `make vuln`, and the CHANGELOG check. The `release` job runs only when `verify` passes.
+
+### Steps
+
+1. Run `make check` and `make release-check`.
+2. In `CHANGELOG.md`, rename `## [Unreleased]` to `## [X.Y.Z] - YYYY-MM-DD`. Add a new empty `## [Unreleased]` section above it.
+3. Update the link references at the end of `CHANGELOG.md`.
+4. Commit the change and push it to `main`.
+5. Check that CI is green on the commit.
+6. Create the tag on this commit: `git tag -a vX.Y.Z -m "gbw X.Y.Z"`.
+7. Push the tag: `git push origin vX.Y.Z`.
+8. Wait for the `release` workflow. It fails when `CHANGELOG.md` has no section for the tag.
+9. Open the release. Check the notes, the four archives, the four packages, and `checksums.txt`.
+
+### Pre-release
+
+A tag with a suffix, such as `vX.Y.Z-rc.N`, becomes a pre-release. The tag needs its own `## [X.Y.Z-rc.N]` section in `CHANGELOG.md`.
+
+The final release `vX.Y.Z` needs its own complete section `## [X.Y.Z]`. The workflow does not use the section of the pre-release.
+
+### Local test
+
+`make snapshot` generates the completions and the man pages, and builds all archives and all packages into `dist/` with no tag and no upload. The `.goreleaser.yaml` file has no `before` hook: `scripts/completions.sh` makes the `completions/` directory, `scripts/man.sh` makes the `man/` directory, and the release workflow, the CI job `release-build`, and `make snapshot` call them before GoReleaser. Remove `dist/`, `completions/`, and `man/` after the test.
+
+The file `docs/CONFIGURATION.md` is the source of the configuration sections of `gbw(1)`. Its tables must keep two columns, or the columns Key, Default, and Meaning.
+
+### Failed release
+
+If the workflow failed before it published the release, and nobody fetched the tag:
+
+1. Delete the release, if a partial release exists.
+2. Delete the tag: `git push --delete origin vX.Y.Z` and `git tag -d vX.Y.Z`.
+3. Correct the problem.
+4. Start again at the CHANGELOG step (step 2).
+
+Do not reuse a tag that has a published release or that someone fetched. The Go module proxy keeps each tag that it has seen. Release the next patch version or the next rc version instead.

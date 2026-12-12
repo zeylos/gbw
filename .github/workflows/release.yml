@@ -61,6 +61,8 @@ jobs:
       - run: go mod verify
       - name: Generate the completions
         run: scripts/completions.sh
+      - name: Generate the man pages
+        run: scripts/man.sh
       - name: Extract the release notes
         run: scripts/release-notes.sh "${GITHUB_REF_NAME}" > "${RUNNER_TEMP}/release-notes.md"
       - uses: goreleaser/goreleaser-action@a4f02ab5355a589de60d917a659ce617ed19b3de # v7.3.0

@@ -5,4 +5,5 @@
 .env
 /test/oracle/
 /completions/
+/man/
 CLAUDE.local.md

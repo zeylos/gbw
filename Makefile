@@ -37,6 +37,7 @@ check: vet deps test
 
 snapshot:
 	scripts/completions.sh
+	scripts/man.sh
 	go run github.com/goreleaser/goreleaser/v2@$(GORELEASER_VERSION) release --snapshot --clean --skip=publish
 
 release-check:

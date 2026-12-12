@@ -10,10 +10,17 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ### Added
 
+- The release has man pages: `gbw(1)` and one page for each command. The packages install them in `/usr/share/man/man1/`. The archives hold them in `man/`.
 - The release has a `.deb` package and an `.rpm` package for Linux on amd64 and arm64.
+
+### Changed
+
+- The documents `INSTALL.md`, `CONFIGURATION.md`, and `FEATURES.md` hold the long texts of `README.md`. `DEVIATIONS.md` is now in `docs/`.
+- `CONTRIBUTING.md` holds the development, test, and release steps. It replaces `docs/TESTING.md` and `docs/RELEASING.md`.
 
 ### Removed
 
+- The packages and the archives no longer contain `DEVIATIONS.md` and `SECURITY.md`. The documents are in `docs/` of the repository.
 - The release no longer contains the helper script `bin/pass-import`.
 - The release no longer contains the example udev rule `contrib/70-gbw-fido.rules`. The udev rules of systemd (`60-fido-id.rules`, `70-uaccess.rules`) already give access to a FIDO key.
 
@@ -23,7 +30,7 @@ First release. gbw is a command-line client for Bitwarden and Vaultwarden. It is
 
 ### Added
 
-- Same commands, flags, output formats, and exit codes as rbw 1.15.0. [DEVIATIONS.md](DEVIATIONS.md) lists each difference.
+- Same commands, flags, output formats, and exit codes as rbw 1.15.0. [DEVIATIONS.md](docs/DEVIATIONS.md) lists each difference.
 - One binary with no cgo. The background agent is the hidden command `gbw agent`.
 - Helper scripts in `bin/`: `git-credential-gbw`, `gbw-fzf`, `gbw-rofi`, `gbw-pinentry-keyring`, and `pass-import`.
 - Shell completions for bash, zsh, fish, and powershell.

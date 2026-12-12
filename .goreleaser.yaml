@@ -39,20 +39,7 @@ archives:
           group: root
           mode: 0644
           mtime: "{{ .CommitDate }}"
-      - src: DEVIATIONS.md
-        info:
-          owner: root
-          group: root
-          mode: 0644
-          mtime: "{{ .CommitDate }}"
       - src: CHANGELOG.md
-        info:
-          owner: root
-          group: root
-          mode: 0644
-          mtime: "{{ .CommitDate }}"
-      - src: docs/SECURITY.md
-        dst: docs/SECURITY.md
         info:
           owner: root
           group: root
@@ -67,6 +54,13 @@ archives:
           mtime: "{{ .CommitDate }}"
       - src: completions/*
         dst: completions/
+        info:
+          owner: root
+          group: root
+          mode: 0644
+          mtime: "{{ .CommitDate }}"
+      - src: man/*
+        dst: man/
         info:
           owner: root
           group: root
@@ -233,23 +227,6 @@ nfpms:
           group: root
           mode: 0644
           mtime: "{{ .CommitDate }}"
-      - src: DEVIATIONS.md
-        dst: /usr/share/doc/gbw/DEVIATIONS.md
-        packager: deb
-        file_info:
-          owner: root
-          group: root
-          mode: 0644
-          mtime: "{{ .CommitDate }}"
-      - src: DEVIATIONS.md
-        dst: /usr/share/doc/gbw/DEVIATIONS.md
-        type: doc
-        packager: rpm
-        file_info:
-          owner: root
-          group: root
-          mode: 0644
-          mtime: "{{ .CommitDate }}"
       - src: CHANGELOG.md
         dst: /usr/share/doc/gbw/CHANGELOG.md
         packager: deb
@@ -267,18 +244,9 @@ nfpms:
           group: root
           mode: 0644
           mtime: "{{ .CommitDate }}"
-      - src: docs/SECURITY.md
-        dst: /usr/share/doc/gbw/SECURITY.md
-        packager: deb
-        file_info:
-          owner: root
-          group: root
-          mode: 0644
-          mtime: "{{ .CommitDate }}"
-      - src: docs/SECURITY.md
-        dst: /usr/share/doc/gbw/SECURITY.md
-        type: doc
-        packager: rpm
+      # nfpm cannot expand a glob for "type: doc", so the rpm does not mark the man pages as documentation.
+      - src: man/*.1.gz
+        dst: /usr/share/man/man1/
         file_info:
           owner: root
           group: root
