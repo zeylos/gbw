@@ -15,6 +15,24 @@ import (
 	"time"
 )
 
+var spawned sync.Map // testing.TB -> *sync.WaitGroup
+
+// spawn runs f in a goroutine that ends before the test ends; each f must be bounded in time.
+func spawn(t testing.TB, f func()) {
+	wg := new(sync.WaitGroup)
+	if v, loaded := spawned.LoadOrStore(t, wg); loaded {
+		wg = v.(*sync.WaitGroup)
+	} else {
+		// Each test waits for Obtain, so every Add runs before the cleanup waits.
+		t.Cleanup(func() { wg.Wait(); spawned.Delete(t) })
+	}
+	wg.Add(1)
+	go func() {
+		defer wg.Done()
+		f()
+	}()
+}
+
 var portCounter atomic.Int32
 
 // nextPort returns a port of the range 19300-19379 for one test server.

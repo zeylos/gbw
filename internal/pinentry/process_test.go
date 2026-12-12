@@ -393,7 +393,10 @@ func TestProgramHangsUntilDeadline(t *testing.T) {
 func TestContextCancel(t *testing.T) {
 	prog, out := helperProgram(t, "hang")
 	ctx, cancel := context.WithCancel(context.Background())
+	pidsRead := make(chan struct{})
+	t.Cleanup(func() { <-pidsRead })
 	go func() {
+		defer close(pidsRead)
 		readPids(t, out)
 		cancel()
 	}()

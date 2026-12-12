@@ -23,7 +23,7 @@ const marker = "MARKERCODE0123456789"
 func browser(t testing.TB, port int, f func(q url.Values, port int)) func(string) error {
 	return func(u string) error {
 		q := ssoParams(t, u)
-		go f(q, port)
+		spawn(t, func() { f(q, port) })
 		return nil
 	}
 }
@@ -66,7 +66,7 @@ func TestBrowserURLMatchesRbwFormat(t *testing.T) {
 	o.OpenBrowser = func(u string) error {
 		got = u
 		q := ssoParams(t, u)
-		go callback(t, "")(q, port)
+		spawn(t, func() { callback(t, "")(q, port) })
 		return nil
 	}
 	r := wait(t, run(context.Background(), o))
@@ -97,7 +97,10 @@ func TestPortSelection(t *testing.T) {
 	var addr net.Addr
 	o, _ := opts(t, b, callback(t, ""))
 	o.Ports = []int{a, b}
-	o.OpenBrowser = func(u string) error { go callback(t, "")(ssoParams(t, u), b); return nil }
+	o.OpenBrowser = func(u string) error {
+		spawn(t, func() { callback(t, "")(ssoParams(t, u), b) })
+		return nil
+	}
 	o.listen = func(n, ad string) (net.Listener, error) {
 		if busy[ad] {
 			return nil, errors.New("address in use")
@@ -350,7 +353,9 @@ func TestObtainServesBothListeners(t *testing.T) {
 	o.OpenBrowser = func(u string) error {
 		q := ssoParams(t, u)
 		// The second listener stands for [::1]: the request reaches the handler of the first.
-		go get(t, b, "/?code="+marker+"&state="+url.QueryEscape(q.Get("state")), fmt.Sprintf("localhost:%d", a))
+		spawn(t, func() {
+			get(t, b, "/?code="+marker+"&state="+url.QueryEscape(q.Get("state")), fmt.Sprintf("localhost:%d", a))
+		})
 		return nil
 	}
 	r := wait(t, run(context.Background(), o))
@@ -368,6 +373,8 @@ func TestMethodsAndHosts(t *testing.T) {
 	port := nextPort()
 	ready := make(chan url.Values, 1)
 	done := make(chan struct{})
+	release := sync.OnceFunc(func() { close(done) })
+	defer release()
 	o, _ := opts(t, port, func(q url.Values, port int) {
 		ready <- q
 		<-done
@@ -390,7 +397,7 @@ func TestMethodsAndHosts(t *testing.T) {
 	if s, _, _ := get(t, port, "/?code=x&state="+st, fmt.Sprintf("127.0.0.1:%d", port)); s != 200 {
 		t.Fatalf("127.0.0.1 host: %d", s)
 	}
-	close(done)
+	release()
 	if r := wait(t, ch); r.err != nil || r.res.Code != "x" {
 		t.Fatalf("%+v", r)
 	}
@@ -492,7 +499,7 @@ func TestOnURLGetsTheURLBeforeTheBrowser(t *testing.T) {
 	o.OpenBrowser = func(u string) error {
 		order = append(order, "open")
 		urlOpened = u
-		go callback(t, "")(ssoParams(t, u), port)
+		spawn(t, func() { callback(t, "")(ssoParams(t, u), port) })
 		return nil
 	}
 	r := wait(t, run(context.Background(), o))
@@ -510,7 +517,7 @@ func TestBrowserFailureWithOnURLContinues(t *testing.T) {
 	o, l := opts(t, port, nil)
 	o.OnURL = func(u string) error {
 		urlGot = u
-		go callback(t, "")(ssoParams(t, u), port)
+		spawn(t, func() { callback(t, "")(ssoParams(t, u), port) })
 		return nil
 	}
 	o.OpenBrowser = func(string) error { return errors.New("no such program") }
@@ -557,10 +564,10 @@ func TestBrowserFailureWithOnURLKeepsStateCheck(t *testing.T) {
 	port := nextPort()
 	o, _ := opts(t, port, nil)
 	o.OnURL = func(u string) error {
-		go func() {
+		spawn(t, func() {
 			get(t, port, "/?code="+marker+"&state=wrong", "")
 			callback(t, "")(ssoParams(t, u), port)
-		}()
+		})
 		return nil
 	}
 	o.OpenBrowser = func(string) error { return errors.New("no such program") }
@@ -580,7 +587,7 @@ func TestStateAndVerifier(t *testing.T) {
 		o.OpenBrowser = func(u string) error {
 			q := ssoParams(t, u)
 			state = q.Get("state")
-			go callback(t, "")(q, port)
+			spawn(t, func() { callback(t, "")(q, port) })
 			return nil
 		}
 		r := wait(t, run(context.Background(), o))
@@ -621,7 +628,7 @@ func TestLogHygieneAndResponses(t *testing.T) {
 	o.OpenBrowser = func(u string) error {
 		q := ssoParams(t, u)
 		state = q.Get("state")
-		go func() {
+		spawn(t, func() {
 			get(t, port, "/?code=<script>alert(1)</script>&state=zzz", "")
 			st, hd, body := get(t, port, "/?code="+marker+"&state="+state, "")
 			if st != 200 {
@@ -638,7 +645,7 @@ func TestLogHygieneAndResponses(t *testing.T) {
 			if strings.Contains(body, marker) || strings.Contains(body, state) {
 				t.Error("response reflects request content")
 			}
-		}()
+		})
 		return nil
 	}
 	r := wait(t, run(context.Background(), o))
@@ -733,7 +740,7 @@ func TestDefaultPorts(t *testing.T) {
 		q := ssoParams(t, u)
 		ru, _ := url.Parse(q.Get("redirectUri"))
 		port, _ = strconv.Atoi(ru.Port())
-		go callback(t, "")(q, port)
+		spawn(t, func() { callback(t, "")(q, port) })
 		return nil
 	}
 	r := wait(t, run(context.Background(), o))
