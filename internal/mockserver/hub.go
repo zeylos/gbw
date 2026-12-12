@@ -190,9 +190,8 @@ func (s *Server) serveHub(w http.ResponseWriter, r *http.Request) {
 	s.hub.mu.Lock()
 	opt := s.hub.opt
 	s.hub.mu.Unlock()
-	// The connection counts and receives pushes only after the handshake reply, so a test push cannot overtake it.
+	// The caller holds hub.mu, so a push cannot overtake the handshake reply or miss the new connection.
 	register := func() {
-		s.hub.mu.Lock()
 		if s.hub.conns == nil {
 			s.hub.conns = map[*Account]map[*hubConn]struct{}{}
 			s.hub.pings = map[*Account]int{}
@@ -201,7 +200,6 @@ func (s *Server) serveHub(w http.ResponseWriter, r *http.Request) {
 			s.hub.conns[acct] = map[*hubConn]struct{}{}
 		}
 		s.hub.conns[acct][c] = struct{}{}
-		s.hub.mu.Unlock()
 	}
 	defer func() {
 		s.hub.mu.Lock()
@@ -247,14 +245,18 @@ func (s *Server) serveHub(w http.ResponseWriter, r *http.Request) {
 			if msg != hubInitialRequest {
 				continue
 			}
+			s.hub.mu.Lock()
 			if !opt.NoHandshakeReply {
 				reply := hubInitialReply
 				if opt.HandshakeReply != nil {
 					reply = opt.HandshakeReply
 				}
-				ws.Write(ctx, websocket.MessageBinary, reply)
+				wctx, wcancel := context.WithTimeout(ctx, 5*time.Second)
+				ws.Write(wctx, websocket.MessageBinary, reply)
+				wcancel()
 			}
 			register()
+			s.hub.mu.Unlock()
 		case websocket.MessageBinary:
 			if bytes.Equal(data, hubPing) {
 				s.hub.mu.Lock()

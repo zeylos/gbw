@@ -108,21 +108,26 @@ func TestSaveModeAndNoTempLeft(t *testing.T) {
 	if len(ents) != 1 {
 		t.Fatalf("leftover files: %v", ents)
 	}
-	// A failed save keeps the old file.
+}
+
+func TestSaveRestoresDirMode(t *testing.T) {
+	dir := filepath.Join(t.TempDir(), "cache")
+	path := filepath.Join(dir, "x.json")
+	if err := sample().Save(path); err != nil {
+		t.Fatal(err)
+	}
+	// Save repairs the directory mode first, so a 0500 directory does not block it.
 	if err := os.Chmod(dir, 0o500); err != nil {
 		t.Fatal(err)
 	}
-	defer os.Chmod(dir, 0o700)
-	d := sample()
-	d.Entries = nil
-	if os.Geteuid() != 0 {
-		if err := d.Save(path); err == nil {
-			t.Fatal("save into a read-only dir succeeded")
-		}
-	}
-	got, err := db.Load(path)
-	if err != nil || len(got.Entries) != 5 {
+	if err := sample().Save(path); err != nil {
 		t.Fatal(err)
+	}
+	if st, _ := os.Stat(dir); st.Mode().Perm() != 0o700 {
+		t.Fatalf("dir mode %v", st.Mode())
+	}
+	if ents, _ := os.ReadDir(dir); len(ents) != 1 {
+		t.Fatalf("files: %v", ents)
 	}
 }
 

@@ -270,7 +270,12 @@ func TestSignalRCloseMessage(t *testing.T) {
 	r := e.start()
 	msg := mockserver.HubLengthPrefixed(mt.Append(nil, mt.Arr(mt.Int(7), mt.Str("going\nown\x1b[2J"))))
 	e.srv.NotifyRaw(e.acct, msg)
-	err := <-r.done
+	var err error
+	select {
+	case err = <-r.done:
+	case <-time.After(5 * time.Second):
+		t.Fatal("Run did not return")
+	}
 	if err == nil || !strings.Contains(err.Error(), "going") || strings.ContainsAny(err.Error(), "\x1b\n") {
 		t.Fatalf("%v", err)
 	}

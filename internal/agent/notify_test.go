@@ -130,9 +130,7 @@ func TestNotificationReconnectAtNextSync(t *testing.T) {
 	e.hubUp()
 	e.srv.HubDrop(e.acct)
 	waitFor(t, func() bool { return strings.Contains(e.logs.text(), "notifications connection ended") })
-	if e.srv.HubConnections(e.acct) != 0 {
-		t.Fatal("connection still open")
-	}
+	waitFor(t, func() bool { return e.srv.HubConnections(e.acct) == 0 })
 	time.Sleep(300 * time.Millisecond)
 	if n := len(e.srv.RequestsTo("GET", "/notifications/hub")); n != 1 {
 		t.Fatalf("%d hub requests: a tight reconnect loop", n)

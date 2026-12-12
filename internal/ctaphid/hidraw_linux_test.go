@@ -115,6 +115,7 @@ func TestEnumerateUnreadableAndMissing(t *testing.T) {
 		if got, err := SystemEnumerator().Devices(); err != nil || len(got) != 0 {
 			t.Fatalf("%v %v", err, got)
 		}
+		must(t, os.Chmod(p, 0o444))
 	}
 	if got, err := SystemEnumerator().Devices(); err != nil || len(got) != 1 {
 		t.Fatalf("%v %v", err, got)

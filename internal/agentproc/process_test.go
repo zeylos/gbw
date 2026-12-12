@@ -5,6 +5,7 @@ import (
 	"context"
 	"errors"
 	"fmt"
+	"io/fs"
 	"os"
 	"os/exec"
 	"path/filepath"
@@ -51,6 +52,10 @@ func TestMain(m *testing.M) {
 			return
 		}
 		defer os.RemoveAll(buildDir)
+		if buildDir, err = filepath.EvalSymlinks(buildDir); err != nil {
+			fmt.Fprintln(os.Stderr, err)
+			return
+		}
 		moduleDir, _ = filepath.Abs("../..")
 		gbwBin = filepath.Join(buildDir, "gbw")
 		otherBin = filepath.Join(buildDir, "gbw-other")
@@ -102,12 +107,13 @@ func agentPIDs() []int {
 		if err != nil {
 			continue
 		}
-		exe, err := os.Readlink("/proc/" + e.Name() + "/exe")
+		// The agent is not dumpable, so a non-root user cannot read /proc/<pid>/exe.
+		cmdline, err := os.ReadFile("/proc/" + e.Name() + "/cmdline")
 		if err != nil {
 			continue
 		}
-		exe = strings.TrimSuffix(exe, " (deleted)")
-		if exe == gbwBin || exe == otherBin {
+		argv0, _, _ := strings.Cut(string(cmdline), "\x00")
+		if argv0 == gbwBin || argv0 == otherBin {
 			if b, _ := os.ReadFile("/proc/" + e.Name() + "/stat"); bytes.Contains(b, []byte(") Z ")) {
 				continue
 			}
@@ -136,8 +142,16 @@ func startable(t *testing.T) (dirs.Paths, agentproc.EnsureOptions) {
 		ctx, cancel := context.WithTimeout(context.Background(), 10*time.Second)
 		defer cancel()
 		_ = agentproc.Stop(ctx, paths)
+		b, err := os.ReadFile(paths.PIDFile())
+		if err != nil {
+			return
+		}
+		pid, err := strconv.Atoi(strings.TrimSpace(string(b)))
+		if err != nil {
+			return
+		}
 		for _, p := range agentPIDs() {
-			if b, _ := os.ReadFile(fmt.Sprintf("/proc/%d/environ", p)); bytes.Contains(b, []byte(paths.Runtime[:len(paths.Runtime)-len("/gbw/profiles/p")])) {
+			if p == pid {
 				syscall.Kill(p, syscall.SIGKILL)
 			}
 		}
@@ -377,17 +391,26 @@ func TestDaemonProcessAttributes(t *testing.T) {
 	if sid, err := unix.Getsid(pid); err != nil || sid != pid {
 		t.Fatalf("session id %d (err %v), want %d", sid, err, pid)
 	}
-	if cwd, _ := os.Readlink(proc + "cwd"); cwd != "/" {
-		t.Fatalf("cwd %q", cwd)
-	}
-	if in, _ := os.Readlink(proc + "fd/0"); in != "/dev/null" {
-		t.Fatalf("stdin %q", in)
-	}
-	if out, _ := os.Readlink(proc + "fd/1"); out != paths.AgentStdout() {
-		t.Fatalf("stdout %q", out)
-	}
-	if e, _ := os.Readlink(proc + "fd/2"); e != paths.AgentStderr() {
-		t.Fatalf("stderr %q", e)
+	// A non-dumpable process makes cwd, fd and environ readable by root only.
+	inspect := os.Geteuid() == 0
+	if inspect {
+		if cwd, _ := os.Readlink(proc + "cwd"); cwd != "/" {
+			t.Fatalf("cwd %q", cwd)
+		}
+		if in, _ := os.Readlink(proc + "fd/0"); in != "/dev/null" {
+			t.Fatalf("stdin %q", in)
+		}
+		if out, _ := os.Readlink(proc + "fd/1"); out != paths.AgentStdout() {
+			t.Fatalf("stdout %q", out)
+		}
+		if e, _ := os.Readlink(proc + "fd/2"); e != paths.AgentStderr() {
+			t.Fatalf("stderr %q", e)
+		}
+	} else {
+		if _, err := os.Readlink(proc + "exe"); !errors.Is(err, fs.ErrPermission) {
+			t.Fatalf("exe readlink error %v, want a permission error (agent must not be dumpable)", err)
+		}
+		t.Log("not root: the cwd, fd and environ checks need root")
 	}
 	for _, p := range []string{paths.AgentStdout(), paths.AgentStderr(), paths.PIDFile()} {
 		if fi, err := os.Stat(p); err != nil || fi.Mode().Perm() != 0o600 {
@@ -397,20 +420,22 @@ func TestDaemonProcessAttributes(t *testing.T) {
 	if b, _ := os.ReadFile(paths.AgentStdout()); !strings.HasPrefix(string(b), "marker\n") {
 		t.Fatalf("agent.out was truncated: %q", b)
 	}
-	env, err := os.ReadFile(proc + "environ")
-	if err != nil {
-		t.Fatal(err)
-	}
-	vars := strings.Split(string(env), "\x00")
-	for _, bad := range []string{"LD_PRELOAD=", "SSH_AUTH_SOCK=", "GODEBUG=", "SECRET_TOKEN="} {
-		for _, v := range vars {
-			if strings.HasPrefix(v, bad) {
-				t.Fatalf("agent environment has %s", bad)
+	if inspect {
+		env, err := os.ReadFile(proc + "environ")
+		if err != nil {
+			t.Fatal(err)
+		}
+		vars := strings.Split(string(env), "\x00")
+		for _, bad := range []string{"LD_PRELOAD=", "SSH_AUTH_SOCK=", "GODEBUG=", "SECRET_TOKEN="} {
+			for _, v := range vars {
+				if strings.HasPrefix(v, bad) {
+					t.Fatalf("agent environment has %s", bad)
+				}
 			}
 		}
-	}
-	if !contains(vars, "GOTRACEBACK=none") || !contains(vars, "HOME="+os.Getenv("HOME")) {
-		t.Fatalf("agent environment %q", vars)
+		if !contains(vars, "GOTRACEBACK=none") || !contains(vars, "HOME="+os.Getenv("HOME")) {
+			t.Fatalf("agent environment %q", vars)
+		}
 	}
 	// Dumpable cannot be read as root (the /proc owner is root anyway), so
 	// the test reads the core file limit that HardenProcess sets in the same call.

@@ -311,8 +311,11 @@ func TestSyntax(t *testing.T) {
 			t.Errorf("%s -n %s: %v\n%s", interp, s, err, out)
 		}
 		st, err := os.Stat(path)
-		if err != nil || st.Mode().Perm() != 0o755 {
-			t.Errorf("%s: mode is not 755", s)
+		// A checkout with umask 002 gives mode 775.
+		if err != nil {
+			t.Errorf("%s: %v", s, err)
+		} else if st.Mode().Perm()&0o113 != 0o111 {
+			t.Errorf("%s: mode %v is not executable for all or is world-writable", s, st.Mode().Perm())
 		}
 		data, _ := os.ReadFile(path)
 		if !strings.Contains(string(data), "Based on rbw's "+strings.Replace(s, "gbw", "rbw", 1)+" (MIT, Copyright (c) 2021 by Jesse Luehrs)") && s != "pass-import" {
