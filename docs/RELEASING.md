@@ -1,6 +1,6 @@
 # Releasing gbw
 
-The release workflow builds the four archives and `checksums.txt`, makes a draft release on GitHub, and adds a build provenance attestation for each archive. A maintainer publishes the draft by hand.
+The release workflow builds the four archives and `checksums.txt`, publishes the release on GitHub, and adds a build provenance attestation for each archive. A tag push publishes the release with no manual step.
 
 The tag must be on `main`. The `verify` job of the workflow fails when the tag commit is not in the history of `main`. The `verify` job also runs `make check`, `make vuln`, and the CHANGELOG check. The `release` job runs only when `verify` passes.
 
@@ -14,8 +14,7 @@ The tag must be on `main`. The `verify` job of the workflow fails when the tag c
 6. Create the tag on this commit: `git tag -a vX.Y.Z -m "gbw X.Y.Z"`.
 7. Push the tag: `git push origin vX.Y.Z`.
 8. Wait for the `release` workflow. It fails when `CHANGELOG.md` has no section for the tag.
-9. Open the draft release. Check the notes, the four archives, and `checksums.txt`.
-10. Publish the draft.
+9. Open the release. Check the notes, the four archives, and `checksums.txt`.
 
 ## Pre-release
 
@@ -29,11 +28,11 @@ The final release `vX.Y.Z` needs its own complete section `## [X.Y.Z]`. The work
 
 ## Failed release
 
-If nobody fetched the tag:
+If the workflow failed before it published the release, and nobody fetched the tag:
 
-1. Delete the draft release.
+1. Delete the release, if a partial release exists.
 2. Delete the tag: `git push --delete origin vX.Y.Z` and `git tag -d vX.Y.Z`.
 3. Correct the problem.
 4. Start again at the CHANGELOG step (step 2).
 
-Do not reuse a tag that was published or that someone fetched. The Go module proxy keeps each tag that it has seen. Release the next patch version or the next rc version instead.
+Do not reuse a tag that has a published release or that someone fetched. The Go module proxy keeps each tag that it has seen. Release the next patch version or the next rc version instead.
